@@ -1,0 +1,96 @@
+<!DOCTYPE html><html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Articolul pentru Substack – companiile de stat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
+<style>
+/* VOICE: unealtă de lucru, calmă. IDEA: masa de redacție – trei pași de copiere, apoi articolul cum ajunge în Substack.
+   PICTURE: articolul însuși, cu graficele lui. COLOUR and TYPE: alb, albastru #1c5cab; Inter pentru interfață, Source Serif 4 pentru text.
+   LAYOUT: o coloană de 780px. */
+:root{color-scheme:light dark;--fundal:light-dark(#f4f6f9,#101317);--panou:light-dark(#fff,#191d23);--text:light-dark(#15181d,#eef1f5);--text-2:light-dark(#586172,#a4adba);--linie:light-dark(#dfe3ea,#2b313a);--accent:light-dark(#1c5cab,#86b6ef);--bun:light-dark(#137a4e,#5cc596)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--fundal);color:var(--text);font:15px/1.5 Inter,system-ui,sans-serif}
+.pagina{max-width:780px;margin:0 auto;padding:32px max(16px,4vw) 64px;display:grid;gap:18px}
+header h1{margin:0;font-size:26px;letter-spacing:-.02em}header p{margin:6px 0 0;color:var(--text-2)}
+a{color:var(--accent)}
+.pas{display:grid;gap:10px;padding:18px 20px;background:var(--panou);border:1px solid var(--linie);border-radius:14px}
+.pas-cap{display:flex;align-items:center;gap:10px}.pas-cap h2{margin:0;font-size:16px}
+.nr{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--accent);color:var(--panou);font-size:13px;font-weight:700}
+.camp{padding:10px 12px;border:1px solid var(--linie);border-radius:10px;background:var(--fundal);font-family:"Source Serif 4",Georgia,serif;font-size:17px;line-height:1.45;user-select:all}
+.camp.mare{font-size:21px;font-weight:700}
+.rand{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+button{font:inherit;font-weight:600;font-size:14px;padding:10px 16px;min-height:44px;border-radius:999px;border:1px solid var(--linie);background:var(--panou);color:var(--text);cursor:pointer}
+button:hover{border-color:var(--accent);color:var(--accent)}button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button.principal{background:var(--accent);border-color:var(--accent);color:var(--panou);font-size:15px}
+.stare{font-size:13.5px;color:var(--bun);font-weight:600;min-height:1.2em}
+.pas ol{margin:0;padding-left:20px;display:grid;gap:4px;color:var(--text-2)}
+.imagini{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.imagini a{display:grid;gap:6px;font-size:12.5px;text-decoration:none;color:var(--text-2)}
+.imagini img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;border-radius:8px;border:1px solid var(--linie)}
+.eticheta{font-size:13px;font-weight:600;color:var(--text-2);margin:14px 0 0}
+#articol{padding:28px clamp(18px,5vw,44px) 36px;background:var(--panou);border:1px solid var(--linie);border-radius:14px;font-family:"Source Serif 4",Georgia,serif;font-size:18.5px;line-height:1.65}
+#articol .t{margin:0 0 6px;font-size:32px;line-height:1.15;text-wrap:balance}#articol .s{margin:0 0 22px;font-size:19px;color:var(--text-2)}
+#articol h2{font-size:25px;line-height:1.25;margin:34px 0 10px}#articol p{margin:0 0 16px;max-width:68ch}
+#articol figure{margin:22px 0}#articol figure img{display:block;width:100%;height:auto;border-radius:6px}
+#articol figcaption{margin-top:6px;font-family:Inter,sans-serif;font-size:13.5px;color:var(--text-2);text-align:center}
+@media(max-width:560px){#articol{font-size:17px}#articol .t{font-size:26px}}
+</style></head><body><div class="pagina">
+<header><h1>Articolul pentru Substack</h1><p>Trei copieri: titlul, subtitlul și textul, fiecare în câmpul lui din editorul Substack. Imaginile vin de pe site-ul de pe GitHub Pages, deci copiază textul după ce site-ul e publicat.</p></header>
+<section class="pas"><div class="pas-cap"><span class="nr">1</span><h2>Titlul</h2></div><div class="camp mare" id="titlu">Ce companii are statul și de câte are nevoie</div><div class="rand"><button type="button" data-c="titlu">Copiază titlul</button><span class="stare" role="status"></span></div></section>
+<section class="pas"><div class="pas-cap"><span class="nr">2</span><h2>Subtitlul</h2></div><div class="camp" id="subtitlu">Am pus pe o hartă 37 de companii mari ale statului: care sunt strategice, unde lucrează, cine câștigă, cine pierde și care s-ar putea comasa. Datele și metoda sunt deschise, ca oricine să le poată verifica.</div><div class="rand"><button type="button" data-c="subtitlu">Copiază subtitlul</button><span class="stare" role="status"></span></div></section>
+<section class="pas"><div class="pas-cap"><span class="nr">3</span><h2>Textul, cu graficele</h2></div>
+<div class="rand"><button type="button" class="principal" id="cpArt">Copiază articolul</button><span class="stare" role="status"></span></div>
+<ol><li>În Substack, creează o postare nouă și dă clic în corpul articolului.</li><li>Lipește (Ctrl+V, pe Mac ⌘V). Vin titlurile, legăturile și cele cinci imagini.</li><li>Dacă vreo imagine nu apare, deschide-o de mai jos, salveaz-o și trage-o în editor, în locul ei.</li><li>În setările postării, pune coperta ca imagine de previzualizare.</li></ol>
+<p class="eticheta">Imaginile, pe site</p><div class="imagini"><a href="https://mihaiandreicut.github.io/stat-stat/img/articol/coperta.jpg" target="_blank" rel="noopener"><img src="../img/articol/coperta.jpg" alt=""><span>coperta.jpg</span></a><a href="https://mihaiandreicut.github.io/stat-stat/img/articol/castiga-pierde.jpg" target="_blank" rel="noopener"><img src="../img/articol/castiga-pierde.jpg" alt=""><span>castiga-pierde.jpg</span></a><a href="https://mihaiandreicut.github.io/stat-stat/img/articol/strategice.jpg" target="_blank" rel="noopener"><img src="../img/articol/strategice.jpg" alt=""><span>strategice.jpg</span></a><a href="https://mihaiandreicut.github.io/stat-stat/img/articol/harta.jpg" target="_blank" rel="noopener"><img src="../img/articol/harta.jpg" alt=""><span>harta.jpg</span></a><a href="https://mihaiandreicut.github.io/stat-stat/img/articol/comasare-drumuri.jpg" target="_blank" rel="noopener"><img src="../img/articol/comasare-drumuri.jpg" alt=""><span>comasare-drumuri.jpg</span></a><a href="https://mihaiandreicut.github.io/stat-stat/img/articol/comasare-aeroporturi.jpg" target="_blank" rel="noopener"><img src="../img/articol/comasare-aeroporturi.jpg" alt=""><span>comasare-aeroporturi.jpg</span></a><a href="https://mihaiandreicut.github.io/stat-stat/img/articol/harta-clasificare.jpg" target="_blank" rel="noopener"><img src="../img/articol/harta-clasificare.jpg" alt=""><span>harta-clasificare.jpg</span></a></div></section>
+<p class="eticheta">Articolul, cum ajunge în Substack</p>
+<article id="articol"><h1 class="t">Ce companii are statul și de câte are nevoie</h1><p class="s"><em>Am pus pe o hartă 37 de companii mari ale statului: care sunt strategice, unde lucrează, cine câștigă, cine pierde și care s-ar putea comasa. Datele și metoda sunt deschise, ca oricine să le poată verifica.</em></p><div id="corp"><p>Statul român are peste 1.300 de companii. Agenția care le monitorizează, AMEPIP, număra 1.346 de întreprinderi publice la 31 martie 2026. Cele mai multe sunt ale primăriilor și consiliilor județene, iar la nivel central rămân în jur de 230. Despre ele se vorbește mult, de obicei când una pierde bani sau când Guvernul vrea să vândă o parte din alta. Mai rar se vede imaginea întreagă.</p>
+<p>Am încercat să o pun într-un singur loc. Am luat 37 dintre cele mai mari companii controlate de la București și am adunat pentru fiecare cine o deține, ce face, unde lucrează, cât a câștigat sau a pierdut și cât valorează la bursă, dacă e listată. Apoi am pus două întrebări: care dintre ele sunt cu adevărat strategice și care s-ar putea comasa.</p>
+<p>Rezultatul e o hartă interactivă, deschisă oricui: <a href="https://mihaiandreicut.github.io/stat-stat/">mihaiandreicut.github.io/stat-stat</a>. Datele și metoda sunt publice pe <a href="https://github.com/mihaiandreicut/stat-stat">GitHub</a>, ca oricine să le poată verifica și corecta.</p>
+
+<h2>Profitul vine din trei firme de energie</h2>
+<figure><img src="../img/articol/castiga-pierde.jpg" data-remote="https://mihaiandreicut.github.io/stat-stat/img/articol/castiga-pierde.jpg" alt="Profitul net al companiilor de stat, de la cel mai mare câștig la cea mai mare pierdere"><figcaption>Profitul net, în miliarde de lei. Albastru: strategice esențiale; portocaliu: necesare, dar ineficiente; roșu: de lichidat.</figcaption></figure>
+<p>Hidroelectrica, Romgaz și Nuclearelectrica au făcut împreună 8,88 miliarde de lei profit net în 2025. Hidroelectrica singură a avut 3,34 miliarde și a fost cea mai profitabilă companie din țară. După ele vin, la distanță, Electrica, Transgaz, CEC Bank și Aeroporturi București.</p>
+<p>La celălalt capăt sunt transporturile. CFR SA, compania care administrează calea ferată, a pierdut 432 de milioane de lei în ultimul an raportat, CFR Marfă 329 de milioane, TAROM 288 de milioane în 2025. O bună parte din diferență vine din piață: energia s-a vândut scump în ultimii ani, iar trenurile și avioanele de stat concurează cu operatori privați mai suple, iar subvențiile nu le acoperă costurile.</p>
+<p>Asta are o consecință simplă. Bugetul depinde de dividendele câtorva firme de energie, iar dacă prețul energiei scade, scade și contribuția lor. Restul portofoliului nu poate compensa.</p>
+
+<h2>Care sunt strategice și care nu</h2>
+<figure><img src="../img/articol/strategice.jpg" data-remote="https://mihaiandreicut.github.io/stat-stat/img/articol/strategice.jpg" alt="Cele 37 de companii, împărțite în strategice, în decizie și nestrategice"><figcaption>Cele 37 de companii din hartă, după clasificare.</figcaption></figure>
+<p>În decembrie 2025, Guvernul a propus o grilă cu cinci categorii. Companiile strategice esențiale sunt infrastructură critică, fără un înlocuitor privat, cu impact asupra securității naționale. Cele necesare, dar ineficiente au un rol public important, dar performanță slabă. Comercialele concurează pe piață fără un rol public. Neviabilele pierd constant bani fără o justificare. Ultima categorie e a companiilor care fac același lucru și ar putea fuziona.</p>
+<p>Grila a fost aplicată nominal doar celor 22 de companii din proiectul-pilot de reformă, prezentat în aprilie 2026. Pe hartă le-am marcat „oficial”. Pe celelalte le-am încadrat eu, după aceleași criterii, și am spus de fiecare dată de ce.</p>
+<p>Ies 25 de companii strategice, 2 care așteaptă o decizie și 10 nestrategice. Strategice sunt rețelele (Transgaz, Transelectrica, Conpet), producția de energie (Hidroelectrica, Nuclearelectrica, Romgaz), drumurile, calea ferată, portul și aeroportul din București, controlul traficului aerian și industria de apărare. Opt dintre ele au rol public, dar merg prost: CFR Călători, Metrorex, TAROM, complexurile energetice din Oltenia și Valea Jiului, Poșta Română, Aeroportul Timișoara și Unifarm.</p>
+<p>Nestrategice sunt băncile (CEC Bank, Exim), Loteria, Salrom, Cupru Min și Antibiotice, care concurează pe piață, apoi cele trei companii unde statul e doar acționar minoritar (Electrica, OMV Petrom, Rompetrol Rafinare) și CFR Marfă, propusă pentru lichidare. Unele încadrări se pot discuta. Salrom, de exemplu, e pentru mine o companie comercială, dar PSD a numit-o printre cele pe care statul nu ar trebui să le vândă.</p>
+
+<h2>Sediile sunt la București, averea e în țară</h2>
+<figure><img src="../img/articol/harta.jpg" data-remote="https://mihaiandreicut.github.io/stat-stat/img/articol/harta.jpg" alt="Harta României cu sediile companiilor de stat și punctele lor de lucru"><figcaption>Cercurile sunt sediile, simbolurile mici sunt punctele de lucru: centrale, fabrici, mine și saline, porturi, sucursale.</figcaption></figure>
+<p>Pe hartă, 21 dintre cele 37 de sedii sunt în București. Dar activele sunt în altă parte: hidrocentralele de pe Dunăre, Argeș, Lotru și Bistrița, centrala de la Cernavodă și fabrica de combustibil nuclear de la Mioveni, câmpurile de gaze din Transilvania, termocentralele din Gorj și Valea Jiului, fabricile Romarm de la Cugir, Sadu, Mija sau Zărnești, salinele de la Slănic, Praid, Ocnele Mari și Cacica, porturile de la Constanța, Midia și Mangalia.</p>
+<p>Fiecare companie are pe site o fișă cu punctele ei de lucru. Le-am trecut doar pe cele principale, nu toate.</p>
+
+<h2>Ce s-ar putea comasa</h2>
+<p>Statul are uneori două sau trei companii care fac aproape același lucru. Ca să le găsesc, am dat fiecărei companii un profil pe trei dimensiuni: domeniul (energie, transport, apărare), resursa sau modul (gaze, rutier, aerian) și funcția (producție, operare, administrarea infrastructurii). Apoi am măsurat, pentru fiecare pereche, cât din profil au în comun. Resursa contează 50%, funcția 40%, domeniul 10%. Am lăsat deoparte companiile unde statul e minoritar și pe cele în lichidare.</p>
+<p>Peste pragul de 50% au ieșit 15 perechi. Doar o parte merită comasate.</p>
+<figure><img src="../img/articol/comasare-drumuri.jpg" data-remote="https://mihaiandreicut.github.io/stat-stat/img/articol/comasare-drumuri.jpg" alt="Propunerea de comasare a CNAIR cu CNIR"><figcaption>CNAIR și CNIR: aceeași rețea, același client, două companii.</figcaption></figure>
+<p><strong>Recomand: CNAIR cu CNIR.</strong> Statul are o companie care administrează drumurile naționale și una care construiește autostrăzile noi. În 2026, ministerul a mutat prin ordin cinci proiecte mari de la prima la a doua, CNAIR a atacat ordinul în instanță, iar Curtea de Apel l-a suspendat. Între timp, CNAIR cerea sute de angajări. O singură companie, cu o divizie separată pentru proiectele mari, ar opri disputa.</p>
+<figure><img src="../img/articol/comasare-aeroporturi.jpg" data-remote="https://mihaiandreicut.github.io/stat-stat/img/articol/comasare-aeroporturi.jpg" alt="Propunerea unui grup național de aeroporturi"><figcaption>Aeroporturi București și Aeroportul Timișoara au același profil.</figcaption></figure>
+<p><strong>Recomand: un grup național de aeroporturi.</strong> Aeroporturi București, una dintre cele mai profitabile companii ale statului, ar putea prelua pachetul statului la Timișoara, care a trecut pe pierdere în 2024. Există precedent: compania din București s-a născut chiar din fuziunea Otopeni cu Băneasa. Aș face un holding, nu o absorbție, ca fiecare aeroport să-și păstreze bugetul și tarifele.</p>
+<p><strong>De analizat: un grup aerospațial</strong> din Romaero, Avioane Craiova și IAR Brașov, care fac aeronave și mentenanță pentru același client, Ministerul Apărării. Doar că Romaero e în insolvență, iar Avioane Craiova a avut garanția executată pentru întârzieri. Decizia ar trebui luată după ce Romaero iese din insolvență și cu acordul acționarilor minoritari. <strong>Tot de analizat: Complexul Energetic Oltenia cu Valea Jiului</strong>, ambele pe cărbune și cu unități de închis. Problema e că CE Oltenia are deja un plan de restructurare aprobat de Comisia Europeană, pe care o comasare l-ar putea complica.</p>
+<p><strong>Nu recomand</strong> celelalte cinci, deși au profiluri apropiate. Romgaz nu poate fuziona cu Transgaz, nici CFR SA cu CFR Călători, pentru că regulile europene cer ca cine produce sau operează să fie separat de cine administrează rețeaua. TAROM nu poate sta în aceeași firmă cu aeroporturile, care trebuie să trateze egal toate companiile aeriene, iar ROMATSA, care dirijează traficul aerian, e certificată separat. CEC Bank și Exim ar putea fuziona tehnic, dar asta ar amâna listarea CEC. Antibiotice, listată și profitabilă, ar prelua pierderile Unifarm pe banii acționarilor ei minoritari.</p>
+
+<h2>Ce valorează la bursă</h2>
+<p>Companiile listate pe care statul le controlează valorau la 27 noiembrie 2026 aproximativ 194 de miliarde de lei. Partea statului e de 143 de miliarde, din care Hidroelectrica singură aduce 66 de miliarde. Guvernul a analizat în 2026 vânzarea unor pachete minoritare la Hidroelectrica, Romgaz și Transgaz și listarea CEC Bank, cu statul păstrând controlul. Pe site sunt toate, cu capitalizarea și raportul preț/profit.</p>
+
+<h2>Ce urmează</h2>
+<p>Harta nu e completă. Acoperă 37 de companii, nu 1.346, iar unele încadrări și toate scorurile de suprapunere sunt alegerile mele. Le-am făcut vizibile tocmai ca să poată fi contestate. Dacă lucrezi într-una dintre aceste companii sau știi o cifră mai bună, scrie-mi sau deschide o corectură pe GitHub.</p>
+<p>Harta: <a href="https://mihaiandreicut.github.io/stat-stat/">mihaiandreicut.github.io/stat-stat</a><br>Datele și codul: <a href="https://github.com/mihaiandreicut/stat-stat">github.com/mihaiandreicut/stat-stat</a></p>
+<p><em>Surse: BVB (componența BET-NG, 27.11.2026), AMEPIP (raportul Q1 2026), Guvernul României (grila din decembrie 2025 și raportul-pilot din aprilie 2026), rapoartele anuale ale companiilor, OCDE (guvernanța întreprinderilor de stat din România) și presa economică.</em></p>
+</div></article>
+</div>
+<script>
+{
+const st=(b,m)=>{const s=b.parentElement.querySelector('.stare');s.textContent=m;setTimeout(()=>s.textContent='',3500)};
+document.querySelectorAll('[data-c]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.c).textContent);st(b,'Copiat')}catch(e){st(b,'Selectează textul și copiază-l manual')}}));
+document.getElementById('cpArt').addEventListener('click',async e=>{const b=e.currentTarget;const c=document.getElementById('corp').cloneNode(true);
+ c.querySelectorAll('img[data-remote]').forEach(i=>{i.src=i.dataset.remote;i.removeAttribute('data-remote')});
+ const h=c.innerHTML,t=c.innerText;
+ try{await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([h],{type:'text/html'}),'text/plain':new Blob([t],{type:'text/plain'})})]);st(b,'Copiat, cu formatare și imagini')}
+ catch(err){try{const r=document.createRange();r.selectNodeContents(document.getElementById('corp'));const s=getSelection();s.removeAllRanges();s.addRange(r);st(b,'Textul e selectat: apasă Ctrl+C (⌘C)')}catch(x){st(b,'Selectează textul manual')}}});
+}
+</script></body></html>

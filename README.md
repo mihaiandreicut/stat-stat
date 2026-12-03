@@ -23,6 +23,10 @@ Hartă interactivă a principalelor companii de stat: ce sunt, cui aparțin, car
 |---|---|---|
 | [![Perechile de companii cu profil apropiat și verdictul pentru fiecare](img/capturi/comasari.jpg)](https://mihaiandreicut.github.io/stat-stat/#comasari) | [![Fișa Hidroelectrica, cu punctele de lucru](img/capturi/fisa.jpg)](https://mihaiandreicut.github.io/stat-stat/#harta) | [![Pagina pe telefon](img/capturi/telefon.jpg)](https://mihaiandreicut.github.io/stat-stat/) |
 
+| Propunerile pentru fiecare companie | Noile companii |
+|---|---|
+| [![Ce s-ar face cu fiecare dintre cele 37 de companii](img/capturi/propuneri.jpg)](https://mihaiandreicut.github.io/stat-stat/#propuneri) | [![Cele zece companii noi și portofoliul după reformă](img/capturi/noi.jpg)](https://mihaiandreicut.github.io/stat-stat/#noi) |
+
 Capturile sunt din 3 decembrie 2026.
 
 ## Ce e în proiect
@@ -40,7 +44,7 @@ O singură pagină, `index.html`, cu opt vederi (legături directe prin `#statis
 
 Fiecare companie are o fișă (dialog) cu clasificarea și motivul ei, cifrele, punctele de lucru și o hartă mică.
 
-Datele sunt în `date/companii.json` și `date/companii.csv`. Site static, fără build la rulare: se deschide direct sau prin GitHub Pages.
+Datele sunt în `date/companii.json` și `date/companii.csv`. Articolul pentru Substack, cu titlul, subtitlul și textul gata de copiat, e în `articol/` ([pe site](https://mihaiandreicut.github.io/stat-stat/articol/)); textul simplu e în `articol/corp.html`, iar imaginile în `img/articol/`. Site static, fără build la rulare: se deschide direct sau prin GitHub Pages.
 
 ## Cum se reface
 
