@@ -1,38 +1,38 @@
-id,companie,minister,sector,clasificare,oficial,stat_pct,profit_net_mld_lei,an,capitalizare_mld_lei,simbol,sediu,lat,lon,puncte_de_lucru
-H2O,Hidroelectrica,Energie,Energie electrică,ESE,False,80.06,3.34,2025,82.76,H2O,București,44.43,26.1,Porțile de Fier I; Porțile de Fier II; Vidraru; Lotru-Ciunget; Stejaru (Bicaz); Mărișelu; Râul Mare-Retezat
-SNG,Romgaz,Energie,Gaze naturale,ESE,False,70.01,3.14,2025,69.38,SNG,Mediaș,46.16,24.35,CTE Iernut; Sucursala Târgu Mureș; Depozitul Bilciurești; Neptun Deep (offshore)
-SNN,Nuclearelectrica,Energie,Energie electrică,ESE,False,82.49,2.4,2025,17.62,SNN,București,44.43,26.1,CNE Cernavodă; Fabrica de Combustibil Nuclear Mioveni
-EL,Electrica,Energie,Distribuție/furnizare,MIN,False,49.78,1.22,2025,16.91,EL,București,44.43,26.1,
-SNP,OMV Petrom,Energie,Petrol & gaze,MIN,False,20.7,,,79.82,SNP,București,44.43,26.1,
-COTE,Conpet,Energie,Transport țiței,ESE,False,58.72,,,0.64,COTE,Ploiești,44.94,26.02,Regiunea Moinești; Stația Constanța
-OIL,Oil Terminal,Energie,Terminal petrolier,ESE,True,87.75,,,0.39,OIL,Constanța,44.18,28.63,Terminalul petrolier Constanța
-RRC,Rompetrol Rafinare,Energie,Rafinare,MIN,False,44.7,,,17.13,RRC,Năvodari,44.32,28.61,
-CEO,Complexul Energetic Oltenia,Energie,Energie (cărbune),NEC,False,77.2,,,,,Târgu Jiu,45.04,23.27,Termocentrala Turceni; Termocentrala Rovinari; Termocentrala Ișalnița; Exploatări de lignit Motru
-CEVJ,Complexul Energetic Valea Jiului,Energie,Energie (cărbune),NEC,False,100,,,,,Petroșani,45.41,23.37,Termocentrala Paroșeni; Mina Lupeni; Mina Livezeni
-ELCEN,Electrocentrale București,Energie,Termoficare,ESE,True,100,,,,,București,44.43,26.1,
-TGN,Transgaz,SGG,Transport gaze,ESE,False,58.51,0.9,2025,15.26,TGN,Mediaș,46.16,24.35,Isaccea – interconectare Ucraina; Negru Vodă – interconectare Bulgaria; Stația de comprimare Podișor (BRUA)
-TEL,Transelectrica,SGG,Transport energie,ESE,False,58.69,0.36,2025,7.28,TEL,București,44.43,26.1,Sucursala Bacău; Sucursala Cluj; Sucursala Constanța; Sucursala Craiova; Sucursala Pitești; Sucursala Sibiu; Sucursala Timișoara
-CNAB,Aeroporturi București,Transporturi,Aeroporturi,ESE,False,100,0.79,2025,,,Otopeni,44.57,26.08,Aeroportul Băneasa
-TAROM,TAROM,Transporturi,Aviație,NEC,True,97,-0.288,2025,,,Otopeni,44.57,26.08,
-CFR,CFR SA (infrastructură),Transporturi,Feroviar,ESE,True,100,-0.432,ult. an,,,București,44.43,26.1,Regionala Craiova; Regionala Timișoara; Regionala Cluj; Regionala Brașov; Regionala Iași; Regionala Galați; Regionala Constanța
-CFRC,CFR Călători,Transporturi,Feroviar,NEC,True,100,-0.043,2025,,,București,44.43,26.1,Reparații locomotive SCRL Brașov
-CFRM,CFR Marfă,Transporturi,Feroviar,EXIT,True,100,-0.329,ult. an,,,București,44.43,26.1,
-MTRX,Metrorex,Transporturi,Metrou,NEC,True,100,-0.057,2025 est.,,,București,44.43,26.1,
-CNAIR,CNAIR,Transporturi,Drumuri,ESE,False,100,,,,,București,44.43,26.1,DRDP Craiova; DRDP Timișoara; DRDP Cluj; DRDP Brașov; DRDP Iași; DRDP Constanța
-CNIR,CNIR,Transporturi,Drumuri,ESE,False,100,,,,,Brașov,45.65,25.6,
-APMC,Portul Constanța (APMC),Transporturi,Porturi,ESE,False,80,,,,,Constanța,44.17,28.65,Portul Midia; Portul Mangalia
-ROMATSA,ROMATSA,Transporturi,Trafic aerian,ESE,False,100,,,,,București,44.43,26.1,Centrul Arad; Centrul Constanța
-TSR,Aeroportul Timișoara,Transporturi,Aeroporturi,NEC,False,80,,,,,Timișoara,45.81,21.34,
-ROMARM,Romarm,Economie,Apărare,ESE,False,100,,,,,București,44.43,26.1,Uzina Mecanică Cugir; Uzina Mecanică Sadu; Uzina Mecanică Mija; Pirochim Victoria; Uzina Mecanică Plopeni; Uzina Automecanică Moreni; Tohan Zărnești; Arsenal Reșița
-RORX,Romaero,Economie,Aeronautică,DEC,True,56.7,,,,RORX,București,44.43,26.1,
-IAR,IAR Brașov,Economie,Aeronautică,ESE,False,75.4,,,,IARV,Ghimbav,45.66,25.51,Fabrica de elicoptere Ghimbav
-AVCR,Avioane Craiova,Economie,Aeronautică,DEC,True,80.9,,,,,Craiova,44.32,23.8,Fabrica de avioane Ghercești
-SALROM,Salrom,Economie,Minerit (sare),COM,False,51,,,,,București,44.43,26.1,Salina Slănic; Salina Praid; Salina Ocnele Mari; Salina Cacica; Salina Târgu Ocna; Salina Ocna Dej
-CUPRU,Cupru Min Abrud,Economie,Minerit (cupru),COM,False,100,,,,,Abrud,46.27,23.06,Cariera Roșia Poieni
-POSTA,Poșta Română,Economie,Poștă/logistică,NEC,False,93.5,,,,,București,44.43,26.1,
-CEC,CEC Bank,Finanțe,Bancar,COM,False,100,0.815,2025,,,București,44.43,26.1,
-EXIM,Exim Banca Românească,Finanțe,Bancar,COM,False,95.4,,,,,București,44.43,26.1,
-LOTO,Loteria Română,Finanțe,Jocuri de noroc,COM,False,100,,,,,București,44.43,26.1,
-ATB,Antibiotice Iași,Sănătate,Farma,COM,False,53,,,,ATB,Iași,47.16,27.59,Fabrica Antibiotice Iași
-UNIF,Unifarm,Sănătate,Distribuție medicamente,NEC,False,100,,,,,București,44.43,26.1,
-RSV,Romsilva,Mediu,Silvicultură,ESE,False,100,,,,,București,44.43,26.1,
+id,companie,minister,sector,clasificare,oficial,propunere,detaliu_propunere,stat_pct,profit_net_mld_lei,an,capitalizare_mld_lei,simbol,sediu,lat,lon,puncte_de_lucru
+H2O,Hidroelectrica,Energie,Energie electrică,ESE,False,LIS,"Statul păstrează controlul și vinde la bursă încă 5–10%. Banii merg în investiții noi: pompaj, retehnologizări, eolian.",80.06,3.34,2025,82.76,H2O,București,44.43,26.1,Porțile de Fier I; Porțile de Fier II; Vidraru; Lotru-Ciunget; Stejaru (Bicaz); Mărișelu; Râul Mare-Retezat
+SNG,Romgaz,Energie,Gaze naturale,ESE,False,LIS,"Ofertă secundară de 5–7%, după ce Neptun Deep intră în producție și valoarea companiei crește.",70.01,3.14,2025,69.38,SNG,Mediaș,46.16,24.35,CTE Iernut; Sucursala Târgu Mureș; Depozitul Bilciurești; Neptun Deep (offshore)
+SNN,Nuclearelectrica,Energie,Energie electrică,ESE,False,PAS,"Rămâne integral în controlul statului. Prioritate: retehnologizarea Unității 1 și noile reactoare, pe bani din profit și credite BEI.",82.49,2.4,2025,17.62,SNN,București,44.43,26.1,CNE Cernavodă; Fabrica de Combustibil Nuclear Mioveni
+EL,Electrica,Energie,Distribuție/furnizare,MIN,False,FIN,"Statul rămâne investitor financiar (49,78%) și încasează dividende; nu are nevoie de control.",49.78,1.22,2025,16.91,EL,București,44.43,26.1,
+SNP,OMV Petrom,Energie,Petrol & gaze,MIN,False,FIN,"Investiție financiară: păstrează pachetul de 20,7% pentru dividende și drepturile din Neptun Deep.",20.7,,,79.82,SNP,București,44.43,26.1,
+COTE,Conpet,Energie,Transport țiței,ESE,False,PAS,"Păstrare. Pe termen mediu, de analizat integrarea în Transgaz: ambele operează conducte, iar Conpet e mic.",58.72,,,0.64,COTE,Ploiești,44.94,26.02,Regiunea Moinești; Stația Constanța
+OIL,Oil Terminal,Energie,Terminal petrolier,ESE,True,PAS,"Infrastructură critică: investiții în capacitate în portul Constanța, management profesionist.",87.75,,,0.39,OIL,Constanța,44.18,28.63,Terminalul petrolier Constanța
+RRC,Rompetrol Rafinare,Energie,Rafinare,MIN,False,VAN,"Pachet minoritar fără control, într-o companie cu dispute vechi cu acționarul majoritar. De vândut sau schimbat pe active, la un preț corect.",44.7,,,17.13,RRC,Năvodari,44.32,28.61,
+CEO,Complexul Energetic Oltenia,Energie,Energie (cărbune),NEC,False,REO,"Separare într-o filială a grupurilor și minelor care se închid, după calendarul de decarbonare. Partea rămasă: gaze și regenerabile pe amplasamentele existente.",77.2,,,,,Târgu Jiu,45.04,23.27,Termocentrala Turceni; Termocentrala Rovinari; Termocentrala Ișalnița; Exploatări de lignit Motru
+CEVJ,Complexul Energetic Valea Jiului,Energie,Energie (cărbune),NEC,False,INC,"Închidere etapizată a minelor, după calendarul aprobat; centrala Paroșeni și personalul trec în filiala de închidere a CE Oltenia.",100,,,,,Petroșani,45.41,23.37,Termocentrala Paroșeni; Mina Lupeni; Mina Livezeni
+ELCEN,Electrocentrale București,Energie,Termoficare,ESE,True,REO,"Integrare cu Termoenergetica (Primăria Capitalei) într-un singur operator de termoficare pentru București: producția și distribuția, în aceeași mână.",100,,,,,București,44.43,26.1,
+TGN,Transgaz,SGG,Transport gaze,ESE,False,LIS,"Ofertă de ~5% după ce Neptun Deep e conectat. De analizat preluarea Conpet, ca operator unic al conductelor.",58.51,0.9,2025,15.26,TGN,Mediaș,46.16,24.35,Isaccea – interconectare Ucraina; Negru Vodă – interconectare Bulgaria; Stația de comprimare Podișor (BRUA)
+TEL,Transelectrica,SGG,Transport energie,ESE,False,PAS,"Păstrare și investiții în rețea și interconectări; tarifele să acopere investițiile, nu doar profitul permis.",58.69,0.36,2025,7.28,TEL,București,44.43,26.1,Sucursala Bacău; Sucursala Cluj; Sucursala Constanța; Sucursala Craiova; Sucursala Pitești; Sucursala Sibiu; Sucursala Timișoara
+CNAB,Aeroporturi București,Transporturi,Aeroporturi,ESE,False,COM,"Devine holdingul aeroporturilor statului (preia Timișoara), apoi IPO pentru un pachet minoritar după rezolvarea litigiului.",100,0.79,2025,,,Otopeni,44.57,26.08,Aeroportul Băneasa
+TAROM,TAROM,Transporturi,Aviație,NEC,True,RES,"Redresare pe planul aprobat de Comisia Europeană. Dacă nu ajunge la profit, un partener privat strategic, cu statul minoritar.",97,-0.288,2025,,,Otopeni,44.57,26.08,
+CFR,CFR SA (infrastructură),Transporturi,Feroviar,ESE,True,RES,"Contract de performanță cu statul, absorbția filialelor mici (Telecomunicații CFR, Tipografica Filaret), achiziții centralizate.",100,-0.432,ult. an,,,București,44.43,26.1,Regionala Craiova; Regionala Timișoara; Regionala Cluj; Regionala Brașov; Regionala Iași; Regionala Galați; Regionala Constanța
+CFRC,CFR Călători,Transporturi,Feroviar,NEC,True,RES,"Redresare operațională: contract de serviciu public pe trasee și indicatori, reînnoirea flotei, reducerea personalului administrativ.",100,-0.043,2025,,,București,44.43,26.1,Reparații locomotive SCRL Brașov
+CFRM,CFR Marfă,Transporturi,Feroviar,EXIT,True,INC,"Lichidare ordonată; vagoanele și locomotivele bune se vând sau trec la noul operator, iar datoriile se închid.",100,-0.329,ult. an,,,București,44.43,26.1,
+MTRX,Metrorex,Transporturi,Metrou,NEC,True,RES,"Redresare, apoi transfer către Primăria Capitalei, ca metroul să fie planificat împreună cu STB și restul transportului urban.",100,-0.057,2025 est.,,,București,44.43,26.1,
+CNAIR,CNAIR,Transporturi,Drumuri,ESE,False,COM,"Comasare cu CNIR: o singură companie de drumuri, cu o divizie separată pentru proiectele mari.",100,,,,,București,44.43,26.1,DRDP Craiova; DRDP Timișoara; DRDP Cluj; DRDP Brașov; DRDP Iași; DRDP Constanța
+CNIR,CNIR,Transporturi,Drumuri,ESE,False,COM,"Devine divizia de investiții a companiei de drumuri comasate, cu echipa păstrată.",100,,,,,Brașov,45.65,25.6,
+APMC,Portul Constanța (APMC),Transporturi,Porturi,ESE,False,LIS,"Listarea unui pachet minoritar, cu statul majoritar; banii în adâncirea canalelor și terminale noi.",80,,,,,Constanța,44.17,28.65,Portul Midia; Portul Mangalia
+ROMATSA,ROMATSA,Transporturi,Trafic aerian,ESE,False,PAS,"Rămâne separată și integral de stat, cum cer regulile europene pentru navigația aeriană.",100,,,,,București,44.43,26.1,Centrul Arad; Centrul Constanța
+TSR,Aeroportul Timișoara,Transporturi,Aeroporturi,NEC,False,COM,"Intră în holdingul Aeroporturi București, cu buget și tarife proprii.",80,,,,,Timișoara,45.81,21.34,
+ROMARM,Romarm,Economie,Apărare,ESE,False,REO,Consolidarea filialelor într-un grup cu management unic și contracte multianuale cu Armata; IPO pentru Uzina Cugir în 2027–2028.,100,,,,,București,44.43,26.1,Uzina Mecanică Cugir; Uzina Mecanică Sadu; Uzina Mecanică Mija; Pirochim Victoria; Uzina Mecanică Plopeni; Uzina Automecanică Moreni; Tohan Zărnești; Arsenal Reșița
+RORX,Romaero,Economie,Aeronautică,DEC,True,COM,"Intră în grupul aerospațial după ieșirea din insolvență, cu acordul acționarilor minoritari.",56.7,,,,RORX,București,44.43,26.1,
+IAR,IAR Brașov,Economie,Aeronautică,ESE,False,COM,"Nucleul unui grup aerospațial de stat, împreună cu Romaero și Avioane Craiova.",75.4,,,,IARV,Ghimbav,45.66,25.51,Fabrica de elicoptere Ghimbav
+AVCR,Avioane Craiova,Economie,Aeronautică,DEC,True,COM,"Intră în grupul aerospațial; producția IAR-99 se mută acolo unde există capacitate, iar activele nefolosite se vând.",80.9,,,,,Craiova,44.32,23.8,Fabrica de avioane Ghercești
+SALROM,Salrom,Economie,Minerit (sare),COM,False,LIS,Listare la bursă cu statul păstrând 51%; banii în modernizarea salinelor și turism.,51,,,,,București,44.43,26.1,Salina Slănic; Salina Praid; Salina Ocnele Mari; Salina Cacica; Salina Târgu Ocna; Salina Ocna Dej
+CUPRU,Cupru Min Abrud,Economie,Minerit (cupru),COM,False,LIS,"Parteneriat sau listare pentru investiții: cuprul e materie primă critică pentru UE, iar statul păstrează majoritatea.",100,,,,,Abrud,46.27,23.06,Cariera Roșia Poieni
+POSTA,Poșta Română,Economie,Poștă/logistică,NEC,False,RES,Restructurarea rețelei de oficii și trecerea pe curierat și servicii digitale; listare doar după ce ajunge la profit stabil.,93.5,,,,,București,44.43,26.1,
+CEC,CEC Bank,Finanțe,Bancar,COM,False,LIS,"IPO pentru un pachet minoritar, statul păstrând controlul; cel mai pregătit candidat.",100,0.815,2025,,,București,44.43,26.1,
+EXIM,Exim Banca Românească,Finanțe,Bancar,COM,False,PAS,"Rămâne separată, cu mandatul de garanții și asigurări pentru export; fără comasare cu CEC.",95.4,,,,,București,44.43,26.1,
+LOTO,Loteria Română,Finanțe,Jocuri de noroc,COM,False,LIS,"Listare sau concesionarea operării, cu statul păstrând licența și o parte din venituri.",100,,,,,București,44.43,26.1,
+ATB,Antibiotice Iași,Sănătate,Farma,COM,False,VAN,"Piață concurențială, fără rol public: statul își poate reduce treptat pachetul prin bursă.",53,,,,ATB,Iași,47.16,27.59,Fabrica Antibiotice Iași
+UNIF,Unifarm,Sănătate,Distribuție medicamente,NEC,False,INC,"Restructurare cu termen de doi ani; dacă pierderile continuă, lichidare, iar stocurile de urgență trec la rezervele de stat.",100,,,,,București,44.43,26.1,
+RSV,Romsilva,Mediu,Silvicultură,ESE,False,REO,Separarea administrării pădurilor statului (serviciu public) de exploatarea și vânzarea lemnului (activitate comercială).,100,,,,,București,44.43,26.1,

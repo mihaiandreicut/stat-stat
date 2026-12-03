@@ -2,13 +2,14 @@
 
 Hartă interactivă a principalelor companii de stat: ce sunt, cui aparțin, care sunt strategice și care nu, unde au sediile și punctele de lucru, cât câștigă sau pierd, cât valorează cele listate la bursă și care s-ar putea comasa.
 
-**Site: [mihaiandreicut.github.io/stat-stat](https://mihaiandreicut.github.io/stat-stat/)** · [Statistici](https://mihaiandreicut.github.io/stat-stat/#statistici) · [Strategice sau nu](https://mihaiandreicut.github.io/stat-stat/#strategice) · [Pe ministere](https://mihaiandreicut.github.io/stat-stat/#structura) · [Hartă](https://mihaiandreicut.github.io/stat-stat/#harta) · [Comasări](https://mihaiandreicut.github.io/stat-stat/#comasari) · [Bursă](https://mihaiandreicut.github.io/stat-stat/#bursa)
+**Site: [mihaiandreicut.github.io/stat-stat](https://mihaiandreicut.github.io/stat-stat/)** · [Statistici](https://mihaiandreicut.github.io/stat-stat/#statistici) · [Strategice sau nu](https://mihaiandreicut.github.io/stat-stat/#strategice) · [Pe ministere](https://mihaiandreicut.github.io/stat-stat/#structura) · [Hartă](https://mihaiandreicut.github.io/stat-stat/#harta) · [Comasări](https://mihaiandreicut.github.io/stat-stat/#comasari) · [Propuneri](https://mihaiandreicut.github.io/stat-stat/#propuneri) · [Bursă](https://mihaiandreicut.github.io/stat-stat/#bursa)
 
 | | |
 |---|---|
 | **1.346** întreprinderi publice monitorizate de AMEPIP | **8,88 mld. lei** profit net 2025 la Hidroelectrica, Romgaz și Nuclearelectrica |
 | **143,3 mld. lei** valoarea de bursă a pachetelor statului în companiile listate pe care le controlează | **25 din 37** companii mari sunt strategice; 10 nu sunt |
 | **15** perechi de companii cu profil suprapus peste 50% | **2** comasări recomandate, **2** de analizat, **5** nerecomandate |
+| **37 → 26** companii în portofoliul central, după propuneri | **3** închideri, **8** listări, **7** comasări, **5** restructurări |
 
 ## Cum arată
 
@@ -26,13 +27,14 @@ Capturile sunt din 3 decembrie 2026.
 
 ## Ce e în proiect
 
-O singură pagină, `index.html`, cu șase vederi (legături directe prin `#statistici`, `#strategice`, `#structura`, `#harta`, `#comasari`, `#bursa`):
+O singură pagină, `index.html`, cu șapte vederi (legături directe prin `#statistici`, `#strategice`, `#structura`, `#harta`, `#comasari`, `#propuneri`, `#bursa`):
 
 - **Statistici** — cifrele oficiale despre tot portofoliul (AMEPIP, raportul Guvernului) și analiza celor 37 de companii: câte sunt strategice, unde se face profitul, cine câștigă și cine pierde, mixul pe ministere, valoarea de bursă a pachetelor statului.
 - **Strategice sau nu** — grila Guvernului din decembrie 2025 (strategic esențial, necesar dar ineficient, comercial, neviabil, suprapus), aplicată fiecărei companii. Încadrările din raportul-pilot de reformă (aprilie 2026) sunt marcate „oficial”; restul sunt ale autorului, după aceleași criterii.
 - **Pe ministere** — companiile grupate pe autoritatea tutelară, cu căutare și ordonare.
 - **Hartă** — sediile și principalele puncte de lucru (centrale, fabrici, mine și saline, porturi, sucursale regionale), colorate după minister sau după clasificare.
 - **Comasări** — scorul de suprapunere tematică pentru fiecare pereche de companii controlate de stat (domeniu 10%, resursă sau mod 50%, funcție 40%), cu prag reglabil și verdict argumentat pentru fiecare pereche peste 50%.
+- **Propuneri** — ce s-ar putea face cu fiecare dintre cele 37 de companii: păstrare și investiții, listare de pachete minoritare, comasare, reorganizare, restructurare, investiție financiară, vânzare sau închidere, cu motivul pentru fiecare. Sunt propunerile autorului, pornind de la clasificare, de la comasări și de la raportul-pilot al Guvernului.
 - **Bursă** — companiile cu acționariat de stat listate la BVB: participația statului, capitalizarea, valoarea pachetului statului, profitul 2025, P/E și lista de listări analizate de Guvern.
 
 Fiecare companie are o fișă (dialog) cu clasificarea și motivul ei, cifrele, punctele de lucru și o hartă mică.

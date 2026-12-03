@@ -122,7 +122,7 @@ footer{padding:36px 0 48px}footer ol{font-size:13px;color:var(--mute);padding-le
 
 <main class="wrap">
 <nav class="tabs" aria-label="Vederi">
-<a href="#statistici" data-v="statistici">Statistici</a><a href="#strategice" data-v="strategice">Strategice sau nu</a><a href="#structura" data-v="structura">Pe ministere</a><a href="#harta" data-v="harta">Hartă</a><a href="#comasari" data-v="comasari">Comasări</a><a href="#bursa" data-v="bursa">Bursă</a>
+<a href="#statistici" data-v="statistici">Statistici</a><a href="#strategice" data-v="strategice">Strategice sau nu</a><a href="#structura" data-v="structura">Pe ministere</a><a href="#harta" data-v="harta">Hartă</a><a href="#comasari" data-v="comasari">Comasări</a><a href="#propuneri" data-v="propuneri">Propuneri</a><a href="#bursa" data-v="bursa">Bursă</a>
 </nav>
 
 <section class="view" id="v-statistici">
@@ -172,6 +172,14 @@ footer{padding:36px 0 48px}footer ol{font-size:13px;color:var(--mute);padding-le
 <div id="merg" class="g2"></div>
 </section>
 
+<section class="view" id="v-propuneri">
+<h2>Ce aș face cu fiecare companie</h2>
+<p class="sub">O propunere pentru fiecare dintre cele 37 de companii: ce păstrează statul, ce listează, ce comasează, ce restructurează și ce închide. Pornește de la clasificare, de la comasări și de la deciziile deja luate în raportul-pilot al Guvernului; restul sunt propunerile mele.</p>
+<div class="facts" id="pfacts"></div>
+<div class="card pad" style="margin-bottom:16px"><h3>Pe scurt</h3><div class="stack" id="pbar" style="height:22px;margin:12px 0 8px"></div><div id="pleg" style="display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px"></div></div>
+<div class="g2" id="pcols"></div>
+</section>
+
 <section class="view" id="v-bursa">
 <h2>Listate la BVB</h2>
 <p class="sub">Capitalizare = acțiuni × prețul de referință din indicele BET-NG la 27.11.2026. Bara portocalie arată pachetul statului. Apasă pe un rând pentru fișă.</p>
@@ -215,6 +223,14 @@ const CLS={ESE:{n:'Strategic esențial',c:'#2563eb',g:'S',d:'Infrastructură cri
  COM:{n:'Comercial',c:'#0891b2',g:'N',d:'Operează pe piață concurențială, fără rol public. Intervenție: listare, PPP, atragere de capital privat.'},
  MIN:{n:'Participație minoritară',c:'#64748b',g:'N',d:'Statul nu controlează compania; e un investitor financiar.'},
  EXIT:{n:'Neviabil – ieșire din portofoliu',c:'#dc2626',g:'N',d:'Pierderi constante fără rol public justificat. Intervenție: lichidare ordonată și valorificarea activelor.'}};
+const ACT={PAS:{n:'Păstrare și investiții',c:'#2563eb',d:'Companii strategice care merg bine: statul le păstrează și le cere investiții.'},
+ LIS:{n:'Listare de pachete minoritare',c:'#0891b2',d:'Statul păstrează controlul, dar aduce investitori privați prin bursă.'},
+ COM:{n:'Comasare',c:'#7c3aed',d:'Companii care fac același lucru și ar funcționa mai bine împreună.'},
+ REO:{n:'Reorganizare',c:'#d97706',d:'Separarea activităților care nu merg împreună sau mutarea lor acolo unde se potrivesc.'},
+ RES:{n:'Restructurare',c:'#ea580c',d:'Rol public necesar, dar cu pierderi: plan de redresare cu termene.'},
+ FIN:{n:'Investiție financiară',c:'#64748b',d:'Statul e minoritar și încasează dividende, fără să conducă.'},
+ VAN:{n:'Vânzare sau ieșire treptată',c:'#0f766e',d:'Fără rol public sau fără control: statul își poate vinde pachetul.'},
+ INC:{n:'Închidere sau lichidare',c:'#dc2626',d:'Activitatea se oprește ordonat, iar activele utile se valorifică.'}};
 const GRP={S:{n:'Strategice',d:'au rol public sau sunt infrastructură critică',c:'#2563eb'},D:{n:'În decizie',d:'rolul lor nu e stabilit',c:'#7c3aed'},N:{n:'Nestrategice',d:'pot fi listate, vândute sau închise',c:'#0891b2'}};
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 const f1=v=>v==null?'—':v.toLocaleString('ro-RO',{minimumFractionDigits:Math.abs(v)>=10?1:2,maximumFractionDigits:Math.abs(v)>=10?1:2});
@@ -260,6 +276,7 @@ function open(id){const c=byId(id);if(!c)return;const k=CLS[c.cls],m=MIN[c.min];
  document.getElementById('dM').innerHTML=`<path d="${G.ro}" fill="rgba(255,255,255,.1)" stroke="rgba(255,255,255,.5)" stroke-width="5"/>`+c.sites.map(x=>sym(x.t,x.xy[0],x.xy[1],k.c,18)).join('')+`<circle cx="${c.xy[0]}" cy="${c.xy[1]}" r="26" fill="${m.c}" stroke="#fff" stroke-width="6"/>`;
  const kv=[[pct(c.stat),'deținut de stat'+(c.minority?' (minoritar)':'')],[c.profit!=null?sg(c.profit)+' mld':'—','profit net'+(c.an?' ('+c.an+')':'')],[c.cap?f1(c.cap)+' mld':'—','capitalizare BVB'],[c.sv?f1(c.sv)+' mld':'—','pachetul statului'],[c.pe?c.pe.toLocaleString('ro-RO',{maximumFractionDigits:1}):'—','P/E'],[c.tick||'nelistată','simbol bursier']];
  document.getElementById('dBody').innerHTML=`<p class="why" style="--c:${k.c}"><b>De ce ${esc(k.n.toLowerCase())}:</b> ${esc(c.why)}</p>
+${c.plan?`<p class="why" style="--c:${ACT[c.act].c};margin-top:10px"><b>Propunerea mea – ${esc(ACT[c.act].n.toLowerCase())}:</b> ${esc(c.plan)}</p>`:''}
  <div class="kv">${kv.map(x=>`<div><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join('')}</div>
  <p style="margin:0 0 8px">${esc(c.note)}</p>
  <p class="note" style="margin:0">Sediu: ${esc(c.loc[2])}${c.cand?' · Pe lista de listare':''}${c.of?' · Încadrare din raportul-pilot al Guvernului':' · Încadrare proprie, după grila Guvernului'}</p>
@@ -394,8 +411,27 @@ document.getElementById('cands').innerHTML=CANDS.map(c=>`<div class="card cand">
    (loose.length?`<div class="card pad" style="border-top:5px solid ${VD.X.c}"><span class="badge" style="--c:${VD.X.c}">${loose.length} perechi neevaluate</span><h3 style="margin:10px 0 8px">Sub pragul de 50%, apar doar când cobori cursorul</h3>${loose.map(pairRow).join('')}<p class="note">Profil apropiat, dar nu am analizat comasarea lor. Exemple: Transgaz și Conpet (ambele operează conducte), Salrom și Cupru Min (ambele minerit).</p></div>`:'')||'<p class="sub">Nicio pereche peste prag.</p>';}
  thr.addEventListener('input',render);render();}
 
+/* ---------- Propuneri ---------- */
+{const cnt={};C.forEach(c=>cnt[c.act]=(cnt[c.act]||0)+1);
+ const OUT=C.filter(c=>c.act==='INC'||c.act==='VAN').map(c=>c.id).concat(['MTRX','ELCEN','TSR','CNIR','RORX','AVCR']);
+ const left=C.length-new Set(OUT).size;
+ const lossFix=C.filter(c=>['INC','RES','REO','COM'].includes(c.act)&&c.profit<0).reduce((a,c)=>a+c.profit,0);
+ const lis=C.filter(c=>c.act==='LIS').length;
+ document.getElementById('pfacts').innerHTML=[
+  [C.length+' → '+left,'companii în portofoliul central după comasări, închideri, vânzări și transferul a două companii către Primăria Capitalei'],
+  [cnt.INC+' închideri','CFR Marfă, Complexul Energetic Valea Jiului (etapizat) și Unifarm, dacă nu își revine în doi ani'],
+  [lis+' listări','pachete minoritare sau IPO-uri, cu statul păstrând controlul'],
+  [f1(-lossFix)+' mld lei','pierderi anuale ale companiilor pe care le restructurez, reorganizez, comasez sau închid']
+ ].map(f=>`<div class="card fact"><b>${f[0]}</b><span>${f[1]}</span></div>`).join('');
+ const K=Object.keys(ACT).filter(k=>cnt[k]);
+ document.getElementById('pbar').innerHTML=K.map(k=>`<i style="width:${cnt[k]/C.length*100}%;background:${ACT[k].c}" title="${esc(ACT[k].n)}: ${cnt[k]}"></i>`).join('');
+ document.getElementById('pleg').innerHTML=K.map(k=>`<span style="white-space:nowrap"><i class="dot" style="--c:${ACT[k].c}"></i> ${esc(ACT[k].n)} <b>${cnt[k]}</b></span>`).join('');
+ document.getElementById('pcols').innerHTML=K.map(k=>{const L=C.filter(c=>c.act===k).sort((a,b)=>(b.profit??0)-(a.profit??0));
+  return `<div class="card col" style="--c:${ACT[k].c};overflow:hidden"><div class="pad" style="padding-bottom:6px"><h3>${esc(ACT[k].n)}<span>${L.length} ${L.length===1?'companie':'companii'}</span></h3><p class="note" style="margin:2px 0 0">${esc(ACT[k].d)}</p></div>`+
+  L.map(c=>`<button class="row" data-open="${c.id}"><span><b>${esc(c.n)}</b> <span class="badge" style="--c:${CLS[c.cls].c};font-size:11px;padding:1px 8px">${esc(CLS[c.cls].n)}</span></span><span class="v">${pv(c)}</span><span class="s" style="color:var(--ink);font-size:14px">${esc(c.plan)}</span></button>`).join('')+'</div>'}).join('');}
+
 /* ---------- Rutare ---------- */
-const V=['statistici','strategice','structura','harta','comasari','bursa'];
+const V=['statistici','strategice','structura','harta','comasari','propuneri','bursa'];
 function route(){const v=V.includes(location.hash.slice(1))?location.hash.slice(1):'statistici';
  document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
  document.querySelectorAll('nav.tabs a').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))}

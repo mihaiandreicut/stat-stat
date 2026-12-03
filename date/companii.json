@@ -1,6 +1,8 @@
 [
  {
   "id": "H2O",
+  "act": "LIS",
+  "plan": "Statul păstrează controlul și vinde la bursă încă 5–10%. Banii merg în investiții noi: pompaj, retehnologizări, eolian.",
   "sites": [
    {
     "xy": [
@@ -88,6 +90,8 @@
  },
  {
   "id": "SNG",
+  "act": "LIS",
+  "plan": "Ofertă secundară de 5–7%, după ce Neptun Deep intră în producție și valoarea companiei crește.",
   "sites": [
    {
     "xy": [
@@ -151,6 +155,8 @@
  },
  {
   "id": "SNN",
+  "act": "PAS",
+  "plan": "Rămâne integral în controlul statului. Prioritate: retehnologizarea Unității 1 și noile reactoare, pe bani din profit și credite BEI.",
   "sites": [
    {
     "xy": [
@@ -198,6 +204,8 @@
  },
  {
   "id": "EL",
+  "act": "FIN",
+  "plan": "Statul rămâne investitor financiar (49,78%) și încasează dividende; nu are nevoie de control.",
   "pf": {
    "d": "energie",
    "m": "electricitate",
@@ -229,6 +237,8 @@
  },
  {
   "id": "SNP",
+  "act": "FIN",
+  "plan": "Investiție financiară: păstrează pachetul de 20,7% pentru dividende și drepturile din Neptun Deep.",
   "pf": {
    "d": "energie",
    "m": "țiței|gaze",
@@ -259,6 +269,8 @@
  },
  {
   "id": "COTE",
+  "act": "PAS",
+  "plan": "Păstrare. Pe termen mediu, de analizat integrarea în Transgaz: ambele operează conducte, iar Conpet e mic.",
   "sites": [
    {
     "xy": [
@@ -305,6 +317,8 @@
  },
  {
   "id": "OIL",
+  "act": "PAS",
+  "plan": "Infrastructură critică: investiții în capacitate în portul Constanța, management profesionist.",
   "sites": [
    {
     "xy": [
@@ -343,6 +357,8 @@
  },
  {
   "id": "RRC",
+  "act": "VAN",
+  "plan": "Pachet minoritar fără control, într-o companie cu dispute vechi cu acționarul majoritar. De vândut sau schimbat pe active, la un preț corect.",
   "pf": {
    "d": "energie",
    "m": "țiței",
@@ -373,6 +389,8 @@
  },
  {
   "id": "CEO",
+  "act": "REO",
+  "plan": "Separare într-o filială a grupurilor și minelor care se închid, după calendarul de decarbonare. Partea rămasă: gaze și regenerabile pe amplasamentele existente.",
   "sites": [
    {
     "xy": [
@@ -432,6 +450,8 @@
  },
  {
   "id": "CEVJ",
+  "act": "INC",
+  "plan": "Închidere etapizată a minelor, după calendarul aprobat; centrala Paroșeni și personalul trec în filiala de închidere a CE Oltenia.",
   "sites": [
    {
     "xy": [
@@ -483,6 +503,8 @@
  },
  {
   "id": "ELCEN",
+  "act": "REO",
+  "plan": "Integrare cu Termoenergetica (Primăria Capitalei) într-un singur operator de termoficare pentru București: producția și distribuția, în aceeași mână.",
   "pf": {
    "d": "energie",
    "m": "gaze|căldură",
@@ -509,6 +531,8 @@
  },
  {
   "id": "TGN",
+  "act": "LIS",
+  "plan": "Ofertă de ~5% după ce Neptun Deep e conectat. De analizat preluarea Conpet, ca operator unic al conductelor.",
   "sites": [
    {
     "xy": [
@@ -564,6 +588,8 @@
  },
  {
   "id": "TEL",
+  "act": "PAS",
+  "plan": "Păstrare și investiții în rețea și interconectări; tarifele să acopere investițiile, nu doar profitul permis.",
   "sites": [
    {
     "xy": [
@@ -651,6 +677,8 @@
  },
  {
   "id": "CNAB",
+  "act": "COM",
+  "plan": "Devine holdingul aeroporturilor statului (preia Timișoara), apoi IPO pentru un pachet minoritar după rezolvarea litigiului.",
   "sites": [
    {
     "xy": [
@@ -689,6 +717,8 @@
  },
  {
   "id": "TAROM",
+  "act": "RES",
+  "plan": "Redresare pe planul aprobat de Comisia Europeană. Dacă nu ajunge la profit, un partener privat strategic, cu statul minoritar.",
   "pf": {
    "d": "transport",
    "m": "aerian",
@@ -717,6 +747,8 @@
  },
  {
   "id": "CFR",
+  "act": "RES",
+  "plan": "Contract de performanță cu statul, absorbția filialelor mici (Telecomunicații CFR, Tipografica Filaret), achiziții centralizate.",
   "sites": [
    {
     "xy": [
@@ -802,6 +834,8 @@
  },
  {
   "id": "CFRC",
+  "act": "RES",
+  "plan": "Redresare operațională: contract de serviciu public pe trasee și indicatori, reînnoirea flotei, reducerea personalului administrativ.",
   "sites": [
    {
     "xy": [
@@ -839,6 +873,8 @@
  },
  {
   "id": "CFRM",
+  "act": "INC",
+  "plan": "Lichidare ordonată; vagoanele și locomotivele bune se vând sau trec la noul operator, iar datoriile se închid.",
   "pf": {
    "d": "transport",
    "m": "feroviar",
@@ -867,6 +903,8 @@
  },
  {
   "id": "MTRX",
+  "act": "RES",
+  "plan": "Redresare, apoi transfer către Primăria Capitalei, ca metroul să fie planificat împreună cu STB și restul transportului urban.",
   "pf": {
    "d": "transport",
    "m": "metrou",
@@ -895,6 +933,8 @@
  },
  {
   "id": "CNAIR",
+  "act": "COM",
+  "plan": "Comasare cu CNIR: o singură companie de drumuri, cu o divizie separată pentru proiectele mari.",
   "sites": [
    {
     "xy": [
@@ -971,6 +1011,8 @@
  },
  {
   "id": "CNIR",
+  "act": "COM",
+  "plan": "Devine divizia de investiții a companiei de drumuri comasate, cu echipa păstrată.",
   "pf": {
    "d": "transport",
    "m": "rutier",
@@ -997,6 +1039,8 @@
  },
  {
   "id": "APMC",
+  "act": "LIS",
+  "plan": "Listarea unui pachet minoritar, cu statul majoritar; banii în adâncirea canalelor și terminale noi.",
   "sites": [
    {
     "xy": [
@@ -1041,6 +1085,8 @@
  },
  {
   "id": "ROMATSA",
+  "act": "PAS",
+  "plan": "Rămâne separată și integral de stat, cum cer regulile europene pentru navigația aeriană.",
   "sites": [
    {
     "xy": [
@@ -1084,6 +1130,8 @@
  },
  {
   "id": "TSR",
+  "act": "COM",
+  "plan": "Intră în holdingul Aeroporturi București, cu buget și tarife proprii.",
   "pf": {
    "d": "transport",
    "m": "aerian",
@@ -1110,6 +1158,8 @@
  },
  {
   "id": "ROMARM",
+  "act": "REO",
+  "plan": "Consolidarea filialelor într-un grup cu management unic și contracte multianuale cu Armata; IPO pentru Uzina Cugir în 2027–2028.",
   "sites": [
    {
     "xy": [
@@ -1201,6 +1251,8 @@
  },
  {
   "id": "RORX",
+  "act": "COM",
+  "plan": "Intră în grupul aerospațial după ieșirea din insolvență, cu acordul acționarilor minoritari.",
   "pf": {
    "d": "apărare",
    "m": "aeronautică|avioane",
@@ -1228,6 +1280,8 @@
  },
  {
   "id": "IAR",
+  "act": "COM",
+  "plan": "Nucleul unui grup aerospațial de stat, împreună cu Romaero și Avioane Craiova.",
   "sites": [
    {
     "xy": [
@@ -1264,6 +1318,8 @@
  },
  {
   "id": "AVCR",
+  "act": "COM",
+  "plan": "Intră în grupul aerospațial; producția IAR-99 se mută acolo unde există capacitate, iar activele nefolosite se vând.",
   "sites": [
    {
     "xy": [
@@ -1299,6 +1355,8 @@
  },
  {
   "id": "SALROM",
+  "act": "LIS",
+  "plan": "Listare la bursă cu statul păstrând 51%; banii în modernizarea salinelor și turism.",
   "sites": [
    {
     "xy": [
@@ -1374,6 +1432,8 @@
  },
  {
   "id": "CUPRU",
+  "act": "LIS",
+  "plan": "Parteneriat sau listare pentru investiții: cuprul e materie primă critică pentru UE, iar statul păstrează majoritatea.",
   "sites": [
    {
     "xy": [
@@ -1409,6 +1469,8 @@
  },
  {
   "id": "POSTA",
+  "act": "RES",
+  "plan": "Restructurarea rețelei de oficii și trecerea pe curierat și servicii digitale; listare doar după ce ajunge la profit stabil.",
   "pf": {
    "d": "servicii",
    "m": "poștă|curierat",
@@ -1436,6 +1498,8 @@
  },
  {
   "id": "CEC",
+  "act": "LIS",
+  "plan": "IPO pentru un pachet minoritar, statul păstrând controlul; cel mai pregătit candidat.",
   "pf": {
    "d": "financiar",
    "m": "bancă",
@@ -1465,6 +1529,8 @@
  },
  {
   "id": "EXIM",
+  "act": "PAS",
+  "plan": "Rămâne separată, cu mandatul de garanții și asigurări pentru export; fără comasare cu CEC.",
   "pf": {
    "d": "financiar",
    "m": "bancă",
@@ -1492,6 +1558,8 @@
  },
  {
   "id": "LOTO",
+  "act": "LIS",
+  "plan": "Listare sau concesionarea operării, cu statul păstrând licența și o parte din venituri.",
   "pf": {
    "d": "servicii",
    "m": "jocuri de noroc",
@@ -1519,6 +1587,8 @@
  },
  {
   "id": "ATB",
+  "act": "VAN",
+  "plan": "Piață concurențială, fără rol public: statul își poate reduce treptat pachetul prin bursă.",
   "sites": [
    {
     "xy": [
@@ -1555,6 +1625,8 @@
  },
  {
   "id": "UNIF",
+  "act": "INC",
+  "plan": "Restructurare cu termen de doi ani; dacă pierderile continuă, lichidare, iar stocurile de urgență trec la rezervele de stat.",
   "pf": {
    "d": "sănătate",
    "m": "medicamente",
@@ -1581,6 +1653,8 @@
  },
  {
   "id": "RSV",
+  "act": "REO",
+  "plan": "Separarea administrării pădurilor statului (serviciu public) de exploatarea și vânzarea lemnului (activitate comercială).",
   "pf": {
    "d": "resurse",
    "m": "păduri",
