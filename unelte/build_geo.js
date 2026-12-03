@@ -1,0 +1,15 @@
+const fs=require('fs');const topo=require('world-atlas/countries-50m.json');
+const {feature}=require('topojson-client');const d3=require('d3-geo');
+const C=require(require('path').join(__dirname,'data.js'));
+const fc=feature(topo,topo.objects.countries);
+const ro=fc.features.find(f=>f.id==='642');
+const W=820,H=580;
+const proj=d3.geoConicConformal().parallels([46,47]).rotate([-25,0]).fitExtent([[24,24],[W-24,H-24]],{type:'FeatureCollection',features:[ro,{type:'Feature',geometry:{type:'Point',coordinates:[30.4,44.3]}}]});
+const path=d3.geoPath(proj).digits(1);
+const neigh=['100','348','498','688','804','807','499','191','070'];
+const out={W,H,ro:path(ro),neigh:fc.features.filter(f=>neigh.includes(f.id)).map(f=>path(f))};
+const p=(lat,lon)=>proj([lon,lat]).map(v=>+v.toFixed(1));
+C.forEach(c=>{c.xy=p(c.loc[0],c.loc[1]);c.sites=(c.sites||[]).map(x=>({xy:p(x[0],x[1]),n:x[2],t:x[3]}));});
+out.C=C;
+fs.writeFileSync(require('path').join(__dirname,'geo.json'),JSON.stringify(out));
+console.log(fs.statSync('geo.json').size, out.neigh.length);

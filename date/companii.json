@@ -1,0 +1,1608 @@
+[
+ {
+  "id": "H2O",
+  "sites": [
+   {
+    "xy": [
+     190,
+     427.6
+    ],
+    "n": "Porțile de Fier I",
+    "t": "centrală"
+   },
+   {
+    "xy": [
+     191.1,
+     466.5
+    ],
+    "n": "Porțile de Fier II",
+    "t": "centrală"
+   },
+   {
+    "xy": [
+     351.4,
+     355
+    ],
+    "n": "Vidraru",
+    "t": "centrală"
+   },
+   {
+    "xy": [
+     293.9,
+     348
+    ],
+    "n": "Lotru-Ciunget",
+    "t": "centrală"
+   },
+   {
+    "xy": [
+     458.9,
+     186.4
+    ],
+    "n": "Stejaru (Bicaz)",
+    "t": "centrală"
+   },
+   {
+    "xy": [
+     240.5,
+     206.8
+    ],
+    "n": "Mărișelu",
+    "t": "centrală"
+   },
+   {
+    "xy": [
+     215.8,
+     352.8
+    ],
+    "n": "Râul Mare-Retezat",
+    "t": "centrală"
+   }
+  ],
+  "pf": {
+   "d": "energie",
+   "m": "hidro",
+   "f": "producție energie"
+  },
+  "cls": "ESE",
+  "of": false,
+  "why": "Cel mai mare producător de energie; securitate energetică.",
+  "n": "Hidroelectrica",
+  "min": "Energie",
+  "sec": "Energie electrică",
+  "stat": 80.06,
+  "tick": "H2O",
+  "cap": 82.76,
+  "profit": 3.34,
+  "an": 2025,
+  "loc": [
+   44.43,
+   26.1,
+   "București"
+  ],
+  "note": "Cel mai mare producător de energie; cea mai profitabilă companie din România în 2025.",
+  "xy": [
+   464.2,
+   455.9
+  ]
+ },
+ {
+  "id": "SNG",
+  "sites": [
+   {
+    "xy": [
+     322.2,
+     238.4
+    ],
+    "n": "CTE Iernut",
+    "t": "centrală"
+   },
+   {
+    "xy": [
+     346.8,
+     228.9
+    ],
+    "n": "Sucursala Târgu Mureș",
+    "t": "sucursală"
+   },
+   {
+    "xy": [
+     440,
+     423.8
+    ],
+    "n": "Depozitul Bilciurești",
+    "t": "depozit"
+   },
+   {
+    "xy": [
+     765.2,
+     458.3
+    ],
+    "n": "Neptun Deep (offshore)",
+    "t": "zăcământ"
+   }
+  ],
+  "pf": {
+   "d": "energie",
+   "m": "gaze",
+   "f": "extracție|înmagazinare"
+  },
+  "cls": "ESE",
+  "of": false,
+  "why": "Gaze naturale și Neptun Deep; securitate energetică.",
+  "n": "Romgaz",
+  "min": "Energie",
+  "sec": "Gaze naturale",
+  "stat": 70.01,
+  "tick": "SNG",
+  "cap": 69.38,
+  "profit": 3.14,
+  "an": 2025,
+  "loc": [
+   46.16,
+   24.35,
+   "Mediaș"
+  ],
+  "note": "Cel mai mare producător de gaze; dezvoltă Neptun Deep cu OMV Petrom.",
+  "xy": [
+   330.9,
+   269.7
+  ]
+ },
+ {
+  "id": "SNN",
+  "sites": [
+   {
+    "xy": [
+     613.2,
+     463.8
+    ],
+    "n": "CNE Cernavodă",
+    "t": "centrală"
+   },
+   {
+    "xy": [
+     374.8,
+     399.3
+    ],
+    "n": "Fabrica de Combustibil Nuclear Mioveni",
+    "t": "fabrică"
+   }
+  ],
+  "pf": {
+   "d": "energie",
+   "m": "nuclear",
+   "f": "producție energie"
+  },
+  "cls": "ESE",
+  "of": false,
+  "why": "Singura producție nucleară din țară.",
+  "n": "Nuclearelectrica",
+  "min": "Energie",
+  "sec": "Energie electrică",
+  "stat": 82.49,
+  "tick": "SNN",
+  "cap": 17.62,
+  "profit": 2.4,
+  "an": 2025,
+  "loc": [
+   44.43,
+   26.1,
+   "București"
+  ],
+  "note": "Operează cele două reactoare de la Cernavodă; cifră de afaceri 5,63 mld lei în 2025.",
+  "xy": [
+   464.2,
+   455.9
+  ]
+ },
+ {
+  "id": "EL",
+  "pf": {
+   "d": "energie",
+   "m": "electricitate",
+   "f": "distribuție|furnizare"
+  },
+  "cls": "MIN",
+  "of": false,
+  "why": "Statul are sub 50%.",
+  "n": "Electrica",
+  "min": "Energie",
+  "sec": "Distribuție/furnizare",
+  "stat": 49.78,
+  "tick": "EL",
+  "cap": 16.91,
+  "profit": 1.22,
+  "an": 2025,
+  "loc": [
+   44.43,
+   26.1,
+   "București"
+  ],
+  "note": "Statul e cel mai mare acționar, dar sub 50%. Profit consolidat record în 2025.",
+  "minority": true,
+  "xy": [
+   464.2,
+   455.9
+  ],
+  "sites": []
+ },
+ {
+  "id": "SNP",
+  "pf": {
+   "d": "energie",
+   "m": "țiței|gaze",
+   "f": "extracție|rafinare"
+  },
+  "cls": "MIN",
+  "of": false,
+  "why": "Controlată de OMV; statul are 20,7%.",
+  "n": "OMV Petrom",
+  "min": "Energie",
+  "sec": "Petrol & gaze",
+  "stat": 20.7,
+  "tick": "SNP",
+  "cap": 79.82,
+  "profit": null,
+  "loc": [
+   44.43,
+   26.1,
+   "București"
+  ],
+  "note": "Controlată de OMV; statul are un pachet minoritar.",
+  "minority": true,
+  "xy": [
+   464.2,
+   455.9
+  ],
+  "sites": []
+ },
+ {
+  "id": "COTE",
+  "sites": [
+   {
+    "xy": [
+     490,
+     235.5
+    ],
+    "n": "Regiunea Moinești",
+    "t": "sucursală"
+   },
+   {
+    "xy": [
+     660.2,
+     477
+    ],
+    "n": "Stația Constanța",
+    "t": "infrastructură"
+   }
+  ],
+  "pf": {
+   "d": "energie",
+   "m": "țiței",
+   "f": "transport prin conducte"
+  },
+  "cls": "ESE",
+  "of": false,
+  "why": "Monopol natural: conductele naționale de țiței.",
+  "n": "Conpet",
+  "min": "Energie",
+  "sec": "Transport țiței",
+  "stat": 58.72,
+  "tick": "COTE",
+  "cap": 0.64,
+  "profit": null,
+  "loc": [
+   44.94,
+   26.02,
+   "Ploiești"
+  ],
+  "note": "Operatorul sistemului național de conducte de țiței.",
+  "xy": [
+   457.3,
+   400.9
+  ]
+ },
+ {
+  "id": "OIL",
+  "sites": [
+   {
+    "xy": [
+     662.5,
+     477.9
+    ],
+    "n": "Terminalul petrolier Constanța",
+    "t": "port"
+   }
+  ],
+  "pf": {
+   "d": "energie",
+   "m": "țiței|produse petroliere",
+   "f": "terminal portuar"
+  },
+  "cls": "ESE",
+  "of": true,
+  "why": "Infrastructură critică.",
+  "n": "Oil Terminal",
+  "min": "Energie",
+  "sec": "Terminal petrolier",
+  "stat": 87.75,
+  "tick": "OIL",
+  "cap": 0.39,
+  "profit": null,
+  "loc": [
+   44.18,
+   28.63,
+   "Constanța"
+  ],
+  "note": "Terminalul de import/export țiței din Portul Constanța.",
+  "xy": [
+   660.2,
+   477
+  ]
+ },
+ {
+  "id": "RRC",
+  "pf": {
+   "d": "energie",
+   "m": "țiței",
+   "f": "rafinare"
+  },
+  "cls": "MIN",
+  "of": false,
+  "why": "Controlată de KMG; statul are 44,7%.",
+  "n": "Rompetrol Rafinare",
+  "min": "Energie",
+  "sec": "Rafinare",
+  "stat": 44.7,
+  "tick": "RRC",
+  "cap": 17.13,
+  "profit": null,
+  "loc": [
+   44.32,
+   28.61,
+   "Năvodari"
+  ],
+  "note": "Controlată de KMG International; statul deține un pachet minoritar.",
+  "minority": true,
+  "xy": [
+   657.9,
+   462
+  ],
+  "sites": []
+ },
+ {
+  "id": "CEO",
+  "sites": [
+   {
+    "xy": [
+     254.4,
+     429.3
+    ],
+    "n": "Termocentrala Turceni",
+    "t": "centrală"
+   },
+   {
+    "xy": [
+     238.9,
+     403
+    ],
+    "n": "Termocentrala Rovinari",
+    "t": "centrală"
+   },
+   {
+    "xy": [
+     281.5,
+     460
+    ],
+    "n": "Termocentrala Ișalnița",
+    "t": "centrală"
+   },
+   {
+    "xy": [
+     224.2,
+     409.2
+    ],
+    "n": "Exploatări de lignit Motru",
+    "t": "mină"
+   }
+  ],
+  "pf": {
+   "d": "energie",
+   "m": "cărbune",
+   "f": "producție energie|minerit"
+  },
+  "cls": "NEC",
+  "of": false,
+  "why": "Asigură adecvanța sistemului energetic, dar e pe pierdere.",
+  "n": "Complexul Energetic Oltenia",
+  "min": "Energie",
+  "sec": "Energie (cărbune)",
+  "stat": 77.2,
+  "loc": [
+   45.04,
+   23.27,
+   "Târgu Jiu"
+  ],
+  "note": "Producător pe lignit, în restructurare; a raportat pierderi mari în anii trecuți.",
+  "xy": [
+   247.6,
+   389.2
+  ]
+ },
+ {
+  "id": "CEVJ",
+  "sites": [
+   {
+    "xy": [
+     249.2,
+     352.6
+    ],
+    "n": "Termocentrala Paroșeni",
+    "t": "centrală"
+   },
+   {
+    "xy": [
+     244.6,
+     354.6
+    ],
+    "n": "Mina Lupeni",
+    "t": "mină"
+   },
+   {
+    "xy": [
+     254.5,
+     350.5
+    ],
+    "n": "Mina Livezeni",
+    "t": "mină"
+   }
+  ],
+  "pf": {
+   "d": "energie",
+   "m": "cărbune|căldură",
+   "f": "producție energie|minerit"
+  },
+  "cls": "NEC",
+  "of": false,
+  "why": "Huilă și căldură în Valea Jiului, cu pierderi recurente.",
+  "n": "Complexul Energetic Valea Jiului",
+  "min": "Energie",
+  "sec": "Energie (cărbune)",
+  "stat": 100,
+  "loc": [
+   45.41,
+   23.37,
+   "Petroșani"
+  ],
+  "note": "Minerit de huilă și termocentrale, cu pierderi recurente.",
+  "xy": [
+   256.1,
+   349.5
+  ]
+ },
+ {
+  "id": "ELCEN",
+  "pf": {
+   "d": "energie",
+   "m": "gaze|căldură",
+   "f": "producție energie"
+  },
+  "cls": "ESE",
+  "of": true,
+  "why": "Infrastructură critică (termoficarea Capitalei).",
+  "n": "Electrocentrale București",
+  "min": "Energie",
+  "sec": "Termoficare",
+  "stat": 100,
+  "loc": [
+   44.43,
+   26.1,
+   "București"
+  ],
+  "note": "Pe lista AMEPIP de 11 companii recomandate pentru listare; și în lista de reforme structurale.",
+  "xy": [
+   464.2,
+   455.9
+  ],
+  "sites": []
+ },
+ {
+  "id": "TGN",
+  "sites": [
+   {
+    "xy": [
+     641.9,
+     360.1
+    ],
+    "n": "Isaccea – interconectare Ucraina",
+    "t": "infrastructură"
+   },
+   {
+    "xy": [
+     629.3,
+     517.2
+    ],
+    "n": "Negru Vodă – interconectare Bulgaria",
+    "t": "infrastructură"
+   },
+   {
+    "xy": [
+     455.4,
+     493.7
+    ],
+    "n": "Stația de comprimare Podișor (BRUA)",
+    "t": "infrastructură"
+   }
+  ],
+  "pf": {
+   "d": "energie",
+   "m": "gaze",
+   "f": "transport prin conducte"
+  },
+  "cls": "ESE",
+  "of": false,
+  "why": "Monopol natural: rețeaua națională de gaze.",
+  "n": "Transgaz",
+  "min": "SGG",
+  "sec": "Transport gaze",
+  "stat": 58.51,
+  "tick": "TGN",
+  "cap": 15.26,
+  "profit": 0.9,
+  "an": 2025,
+  "loc": [
+   46.16,
+   24.35,
+   "Mediaș"
+  ],
+  "note": "Profit consolidat dublat în 2025, pe fondul tarifelor mai mari.",
+  "xy": [
+   330.9,
+   269.7
+  ]
+ },
+ {
+  "id": "TEL",
+  "sites": [
+   {
+    "xy": [
+     521,
+     224
+    ],
+    "n": "Sucursala Bacău",
+    "t": "sucursală"
+   },
+   {
+    "xy": [
+     275.3,
+     203.2
+    ],
+    "n": "Sucursala Cluj",
+    "t": "sucursală"
+   },
+   {
+    "xy": [
+     660.2,
+     477
+    ],
+    "n": "Sucursala Constanța",
+    "t": "sucursală"
+   },
+   {
+    "xy": [
+     286.8,
+     467.6
+    ],
+    "n": "Sucursala Craiova",
+    "t": "sucursală"
+   },
+   {
+    "xy": [
+     369.5,
+     410.1
+    ],
+    "n": "Sucursala Pitești",
+    "t": "sucursală"
+   },
+   {
+    "xy": [
+     315.5,
+     309.5
+    ],
+    "n": "Sucursala Sibiu",
+    "t": "sucursală"
+   },
+   {
+    "xy": [
+     95.9,
+     307.4
+    ],
+    "n": "Sucursala Timișoara",
+    "t": "sucursală"
+   }
+  ],
+  "pf": {
+   "d": "energie",
+   "m": "electricitate",
+   "f": "transport rețea electrică"
+  },
+  "cls": "ESE",
+  "of": false,
+  "why": "Monopol natural: rețeaua de înaltă tensiune.",
+  "n": "Transelectrica",
+  "min": "SGG",
+  "sec": "Transport energie",
+  "stat": 58.69,
+  "tick": "TEL",
+  "cap": 7.28,
+  "profit": 0.36,
+  "an": 2025,
+  "loc": [
+   44.43,
+   26.1,
+   "București"
+  ],
+  "note": "Profitul a scăzut cu aproape 40% în 2025.",
+  "xy": [
+   464.2,
+   455.9
+  ]
+ },
+ {
+  "id": "CNAB",
+  "sites": [
+   {
+    "xy": [
+     462.5,
+     448.3
+    ],
+    "n": "Aeroportul Băneasa",
+    "t": "infrastructură"
+   }
+  ],
+  "pf": {
+   "d": "transport",
+   "m": "aerian",
+   "f": "administrare infrastructură"
+  },
+  "cls": "ESE",
+  "of": false,
+  "why": "Principala poartă aeriană a țării.",
+  "n": "Aeroporturi București",
+  "min": "Transporturi",
+  "sec": "Aeroporturi",
+  "stat": 100,
+  "profit": 0.79,
+  "an": 2025,
+  "loc": [
+   44.57,
+   26.08,
+   "Otopeni"
+  ],
+  "note": "Otopeni + Băneasa. Statul a devenit acționar unic; candidat la listare.",
+  "cand": true,
+  "xy": [
+   462.4,
+   440.8
+  ]
+ },
+ {
+  "id": "TAROM",
+  "pf": {
+   "d": "transport",
+   "m": "aerian",
+   "f": "operator călători"
+  },
+  "cls": "NEC",
+  "of": true,
+  "why": "Redresare operațională, cu plan aprobat de Comisia Europeană.",
+  "n": "TAROM",
+  "min": "Transporturi",
+  "sec": "Aviație",
+  "stat": 97,
+  "profit": -0.288,
+  "an": 2025,
+  "loc": [
+   44.57,
+   26.08,
+   "Otopeni"
+  ],
+  "note": "Înapoi pe pierdere în 2025; pe lista critică a reformei.",
+  "xy": [
+   462.4,
+   440.8
+  ],
+  "sites": []
+ },
+ {
+  "id": "CFR",
+  "sites": [
+   {
+    "xy": [
+     286.8,
+     467.6
+    ],
+    "n": "Regionala Craiova",
+    "t": "sucursală"
+   },
+   {
+    "xy": [
+     95.9,
+     307.4
+    ],
+    "n": "Regionala Timișoara",
+    "t": "sucursală"
+   },
+   {
+    "xy": [
+     275.3,
+     203.2
+    ],
+    "n": "Regionala Cluj",
+    "t": "sucursală"
+   },
+   {
+    "xy": [
+     424.6,
+     324.7
+    ],
+    "n": "Regionala Brașov",
+    "t": "sucursală"
+   },
+   {
+    "xy": [
+     569.2,
+     159
+    ],
+    "n": "Regionala Iași",
+    "t": "sucursală"
+   },
+   {
+    "xy": [
+     610.1,
+     344.2
+    ],
+    "n": "Regionala Galați",
+    "t": "sucursală"
+   },
+   {
+    "xy": [
+     660.2,
+     477
+    ],
+    "n": "Regionala Constanța",
+    "t": "sucursală"
+   }
+  ],
+  "pf": {
+   "d": "transport",
+   "m": "feroviar",
+   "f": "administrare infrastructură"
+  },
+  "cls": "ESE",
+  "of": true,
+  "why": "Infrastructură critică; investiții în curs.",
+  "n": "CFR SA (infrastructură)",
+  "min": "Transporturi",
+  "sec": "Feroviar",
+  "stat": 100,
+  "profit": -0.432,
+  "an": "ult. an",
+  "loc": [
+   44.43,
+   26.1,
+   "București"
+  ],
+  "note": "Cea mai mare pierdere dintre companiile analizate în raportul de reformă.",
+  "xy": [
+   464.2,
+   455.9
+  ]
+ },
+ {
+  "id": "CFRC",
+  "sites": [
+   {
+    "xy": [
+     426.1,
+     323.6
+    ],
+    "n": "Reparații locomotive SCRL Brașov",
+    "t": "fabrică"
+   }
+  ],
+  "pf": {
+   "d": "transport",
+   "m": "feroviar",
+   "f": "operator călători"
+  },
+  "cls": "NEC",
+  "of": true,
+  "why": "Redresare operațională.",
+  "n": "CFR Călători",
+  "min": "Transporturi",
+  "sec": "Feroviar",
+  "stat": 100,
+  "profit": -0.043,
+  "an": 2025,
+  "loc": [
+   44.43,
+   26.1,
+   "București"
+  ],
+  "note": "~10.200 angajați; cifră de afaceri de aproximativ 3,2–3,4 mld lei.",
+  "xy": [
+   464.2,
+   455.9
+  ]
+ },
+ {
+  "id": "CFRM",
+  "pf": {
+   "d": "transport",
+   "m": "feroviar",
+   "f": "operator marfă"
+  },
+  "cls": "EXIT",
+  "of": true,
+  "why": "Lichidare ordonată.",
+  "n": "CFR Marfă",
+  "min": "Transporturi",
+  "sec": "Feroviar",
+  "stat": 100,
+  "profit": -0.329,
+  "an": "ult. an",
+  "loc": [
+   44.43,
+   26.1,
+   "București"
+  ],
+  "note": "Propusă pentru ieșire ordonată din portofoliu.",
+  "xy": [
+   464.2,
+   455.9
+  ],
+  "sites": []
+ },
+ {
+  "id": "MTRX",
+  "pf": {
+   "d": "transport",
+   "m": "metrou",
+   "f": "operator călători|administrare infrastructură"
+  },
+  "cls": "NEC",
+  "of": true,
+  "why": "Redresare operațională.",
+  "n": "Metrorex",
+  "min": "Transporturi",
+  "sec": "Metrou",
+  "stat": 100,
+  "profit": -0.057,
+  "an": "2025 est.",
+  "loc": [
+   44.43,
+   26.1,
+   "București"
+  ],
+  "note": "Pe lista de reforme structurale.",
+  "xy": [
+   464.2,
+   455.9
+  ],
+  "sites": []
+ },
+ {
+  "id": "CNAIR",
+  "sites": [
+   {
+    "xy": [
+     286.8,
+     467.6
+    ],
+    "n": "DRDP Craiova",
+    "t": "sucursală"
+   },
+   {
+    "xy": [
+     95.9,
+     307.4
+    ],
+    "n": "DRDP Timișoara",
+    "t": "sucursală"
+   },
+   {
+    "xy": [
+     275.3,
+     203.2
+    ],
+    "n": "DRDP Cluj",
+    "t": "sucursală"
+   },
+   {
+    "xy": [
+     424.6,
+     324.7
+    ],
+    "n": "DRDP Brașov",
+    "t": "sucursală"
+   },
+   {
+    "xy": [
+     569.2,
+     159
+    ],
+    "n": "DRDP Iași",
+    "t": "sucursală"
+   },
+   {
+    "xy": [
+     660.2,
+     477
+    ],
+    "n": "DRDP Constanța",
+    "t": "sucursală"
+   }
+  ],
+  "pf": {
+   "d": "transport",
+   "m": "rutier",
+   "f": "administrare infrastructură"
+  },
+  "cls": "ESE",
+  "of": false,
+  "why": "Rețeaua de drumuri naționale și autostrăzi.",
+  "n": "CNAIR",
+  "min": "Transporturi",
+  "sec": "Drumuri",
+  "stat": 100,
+  "loc": [
+   44.43,
+   26.1,
+   "București"
+  ],
+  "note": "Administrează drumurile naționale și autostrăzile; pe lista AMEPIP de listare.",
+  "cand": true,
+  "xy": [
+   464.2,
+   455.9
+  ]
+ },
+ {
+  "id": "CNIR",
+  "pf": {
+   "d": "transport",
+   "m": "rutier",
+   "f": "construcție infrastructură"
+  },
+  "cls": "ESE",
+  "of": false,
+  "why": "Investiții rutiere publice.",
+  "n": "CNIR",
+  "min": "Transporturi",
+  "sec": "Drumuri",
+  "stat": 100,
+  "loc": [
+   45.65,
+   25.6,
+   "Brașov"
+  ],
+  "note": "Compania Națională de Investiții Rutiere.",
+  "xy": [
+   424.6,
+   324.7
+  ],
+  "sites": []
+ },
+ {
+  "id": "APMC",
+  "sites": [
+   {
+    "xy": [
+     663.3,
+     460.6
+    ],
+    "n": "Portul Midia",
+    "t": "port"
+   },
+   {
+    "xy": [
+     658.1,
+     517
+    ],
+    "n": "Portul Mangalia",
+    "t": "port"
+   }
+  ],
+  "pf": {
+   "d": "transport",
+   "m": "naval",
+   "f": "administrare infrastructură"
+  },
+  "cls": "ESE",
+  "of": false,
+  "why": "Cel mai mare port la Marea Neagră.",
+  "n": "Portul Constanța (APMC)",
+  "min": "Transporturi",
+  "sec": "Porturi",
+  "stat": 80,
+  "loc": [
+   44.17,
+   28.65,
+   "Constanța"
+  ],
+  "note": "Administrația Porturilor Maritime; analizată pentru listare.",
+  "cand": true,
+  "xy": [
+   661.8,
+   478
+  ]
+ },
+ {
+  "id": "ROMATSA",
+  "sites": [
+   {
+    "xy": [
+     104.1,
+     261.3
+    ],
+    "n": "Centrul Arad",
+    "t": "infrastructură"
+   },
+   {
+    "xy": [
+     660.2,
+     477
+    ],
+    "n": "Centrul Constanța",
+    "t": "infrastructură"
+   }
+  ],
+  "pf": {
+   "d": "transport",
+   "m": "aerian",
+   "f": "control trafic"
+  },
+  "cls": "ESE",
+  "of": false,
+  "why": "Controlul traficului aerian, fără substitut privat.",
+  "n": "ROMATSA",
+  "min": "Transporturi",
+  "sec": "Trafic aerian",
+  "stat": 100,
+  "loc": [
+   44.43,
+   26.1,
+   "București"
+  ],
+  "note": "Regia de dirijare a traficului aerian.",
+  "xy": [
+   464.2,
+   455.9
+  ]
+ },
+ {
+  "id": "TSR",
+  "pf": {
+   "d": "transport",
+   "m": "aerian",
+   "f": "administrare infrastructură"
+  },
+  "cls": "NEC",
+  "of": false,
+  "why": "Aeroport regional, fără profit constant.",
+  "n": "Aeroportul Timișoara",
+  "min": "Transporturi",
+  "sec": "Aeroporturi",
+  "stat": 80,
+  "loc": [
+   45.81,
+   21.34,
+   "Timișoara"
+  ],
+  "note": "Al treilea aeroport ca trafic din țară.",
+  "xy": [
+   104.5,
+   301.3
+  ],
+  "sites": []
+ },
+ {
+  "id": "ROMARM",
+  "sites": [
+   {
+    "xy": [
+     256.3,
+     303.1
+    ],
+    "n": "Uzina Mecanică Cugir",
+    "t": "fabrică"
+   },
+   {
+    "xy": [
+     257.8,
+     375.4
+    ],
+    "n": "Uzina Mecanică Sadu",
+    "t": "fabrică"
+   },
+   {
+    "xy": [
+     412.3,
+     403.5
+    ],
+    "n": "Uzina Mecanică Mija",
+    "t": "fabrică"
+   },
+   {
+    "xy": [
+     356.9,
+     316.2
+    ],
+    "n": "Pirochim Victoria",
+    "t": "fabrică"
+   },
+   {
+    "xy": [
+     451.8,
+     388.1
+    ],
+    "n": "Uzina Mecanică Plopeni",
+    "t": "fabrică"
+   },
+   {
+    "xy": [
+     428.2,
+     396.9
+    ],
+    "n": "Uzina Automecanică Moreni",
+    "t": "fabrică"
+   },
+   {
+    "xy": [
+     402.8,
+     334.6
+    ],
+    "n": "Tohan Zărnești",
+    "t": "fabrică"
+   },
+   {
+    "xy": [
+     143.6,
+     358
+    ],
+    "n": "Arsenal Reșița",
+    "t": "fabrică"
+   }
+  ],
+  "pf": {
+   "d": "apărare",
+   "m": "armament|muniție",
+   "f": "producție industrială"
+  },
+  "cls": "ESE",
+  "of": false,
+  "why": "Industria de apărare, definită strategică în strategia de apărare.",
+  "n": "Romarm",
+  "min": "Economie",
+  "sec": "Apărare",
+  "stat": 100,
+  "loc": [
+   44.43,
+   26.1,
+   "București"
+  ],
+  "note": "Grupul fabricilor de armament de stat (Cugir, Sadu, Mija etc.).",
+  "xy": [
+   464.2,
+   455.9
+  ]
+ },
+ {
+  "id": "RORX",
+  "pf": {
+   "d": "apărare",
+   "m": "aeronautică|avioane",
+   "f": "producție industrială|mentenanță"
+  },
+  "cls": "DEC",
+  "of": true,
+  "why": "Necesită decizie interministerială.",
+  "n": "Romaero",
+  "min": "Economie",
+  "sec": "Aeronautică",
+  "stat": 56.7,
+  "tick": "RORX",
+  "loc": [
+   44.43,
+   26.1,
+   "București"
+  ],
+  "note": "Listată; datorii istorice mari la buget; pe lista critică a reformei.",
+  "xy": [
+   464.2,
+   455.9
+  ],
+  "sites": []
+ },
+ {
+  "id": "IAR",
+  "sites": [
+   {
+    "xy": [
+     417.9,
+     323.7
+    ],
+    "n": "Fabrica de elicoptere Ghimbav",
+    "t": "fabrică"
+   }
+  ],
+  "pf": {
+   "d": "apărare",
+   "m": "aeronautică|elicoptere",
+   "f": "producție industrială|mentenanță"
+  },
+  "cls": "ESE",
+  "of": false,
+  "why": "Elicoptere pentru armată.",
+  "n": "IAR Brașov",
+  "min": "Economie",
+  "sec": "Aeronautică",
+  "stat": 75.4,
+  "tick": "IARV",
+  "loc": [
+   45.66,
+   25.51,
+   "Ghimbav"
+  ],
+  "note": "Elicoptere; listată la BVB.",
+  "xy": [
+   417.9,
+   323.7
+  ]
+ },
+ {
+  "id": "AVCR",
+  "sites": [
+   {
+    "xy": [
+     293,
+     468.8
+    ],
+    "n": "Fabrica de avioane Ghercești",
+    "t": "fabrică"
+   }
+  ],
+  "pf": {
+   "d": "apărare",
+   "m": "aeronautică|avioane",
+   "f": "producție industrială|mentenanță"
+  },
+  "cls": "DEC",
+  "of": true,
+  "why": "Necesită decizie interministerială.",
+  "n": "Avioane Craiova",
+  "min": "Economie",
+  "sec": "Aeronautică",
+  "stat": 80.9,
+  "loc": [
+   44.32,
+   23.8,
+   "Craiova"
+  ],
+  "note": "Pe lista critică a reformei (decizii până la final de 2026).",
+  "xy": [
+   286.8,
+   467.6
+  ]
+ },
+ {
+  "id": "SALROM",
+  "sites": [
+   {
+    "xy": [
+     450.8,
+     369.8
+    ],
+    "n": "Salina Slănic",
+    "t": "mină"
+   },
+   {
+    "xy": [
+     389.1,
+     227.9
+    ],
+    "n": "Salina Praid",
+    "t": "mină"
+   },
+   {
+    "xy": [
+     326.9,
+     386.1
+    ],
+    "n": "Salina Ocnele Mari",
+    "t": "mină"
+   },
+   {
+    "xy": [
+     444.1,
+     111.1
+    ],
+    "n": "Salina Cacica",
+    "t": "mină"
+   },
+   {
+    "xy": [
+     499.4,
+     255.8
+    ],
+    "n": "Salina Târgu Ocna",
+    "t": "mină"
+   },
+   {
+    "xy": [
+     295.8,
+     165.8
+    ],
+    "n": "Salina Ocna Dej",
+    "t": "mină"
+   }
+  ],
+  "pf": {
+   "d": "resurse",
+   "m": "sare",
+   "f": "minerit"
+  },
+  "cls": "COM",
+  "of": false,
+  "why": "Piață concurențială; PSD o consideră strategică.",
+  "n": "Salrom",
+  "min": "Economie",
+  "sec": "Minerit (sare)",
+  "stat": 51,
+  "loc": [
+   44.43,
+   26.1,
+   "București"
+  ],
+  "note": "Societatea Națională a Sării; exploatări în mai multe județe.",
+  "xy": [
+   464.2,
+   455.9
+  ]
+ },
+ {
+  "id": "CUPRU",
+  "sites": [
+   {
+    "xy": [
+     240.2,
+     253.2
+    ],
+    "n": "Cariera Roșia Poieni",
+    "t": "mină"
+   }
+  ],
+  "pf": {
+   "d": "resurse",
+   "m": "cupru",
+   "f": "minerit"
+  },
+  "cls": "COM",
+  "of": false,
+  "why": "Minerit de cupru, profitabil.",
+  "n": "Cupru Min Abrud",
+  "min": "Economie",
+  "sec": "Minerit (cupru)",
+  "stat": 100,
+  "loc": [
+   46.27,
+   23.06,
+   "Abrud"
+  ],
+  "note": "Exploatarea de la Roșia Poieni; profitabilă (~55 mil. lei).",
+  "xy": [
+   234.9,
+   256.3
+  ]
+ },
+ {
+  "id": "POSTA",
+  "pf": {
+   "d": "servicii",
+   "m": "poștă|curierat",
+   "f": "vânzare cu amănuntul|logistică"
+  },
+  "cls": "NEC",
+  "of": false,
+  "why": "Serviciul poștal universal.",
+  "n": "Poșta Română",
+  "min": "Economie",
+  "sec": "Poștă/logistică",
+  "stat": 93.5,
+  "loc": [
+   44.43,
+   26.1,
+   "București"
+  ],
+  "note": "Pe lista exploratorie de listare.",
+  "cand": true,
+  "xy": [
+   464.2,
+   455.9
+  ],
+  "sites": []
+ },
+ {
+  "id": "CEC",
+  "pf": {
+   "d": "financiar",
+   "m": "bancă",
+   "f": "credit|retail bancar"
+  },
+  "cls": "COM",
+  "of": false,
+  "why": "Bancă pe piață concurențială; candidat la IPO.",
+  "n": "CEC Bank",
+  "min": "Finanțe",
+  "sec": "Bancar",
+  "stat": 100,
+  "profit": 0.815,
+  "an": 2025,
+  "loc": [
+   44.43,
+   26.1,
+   "București"
+  ],
+  "note": "Cel mai solid candidat la IPO (evaluare ~5,4 mld lei).",
+  "cand": true,
+  "xy": [
+   464.2,
+   455.9
+  ],
+  "sites": []
+ },
+ {
+  "id": "EXIM",
+  "pf": {
+   "d": "financiar",
+   "m": "bancă",
+   "f": "credit|garanții export"
+  },
+  "cls": "COM",
+  "of": false,
+  "why": "Bancă; are și mandat de stat pentru garanții la export.",
+  "n": "Exim Banca Românească",
+  "min": "Finanțe",
+  "sec": "Bancar",
+  "stat": 95.4,
+  "loc": [
+   44.43,
+   26.1,
+   "București"
+  ],
+  "note": "Banca de dezvoltare a statului; menționată ca posibil candidat la listare.",
+  "cand": true,
+  "xy": [
+   464.2,
+   455.9
+  ],
+  "sites": []
+ },
+ {
+  "id": "LOTO",
+  "pf": {
+   "d": "servicii",
+   "m": "jocuri de noroc",
+   "f": "vânzare cu amănuntul"
+  },
+  "cls": "COM",
+  "of": false,
+  "why": "Jocuri de noroc pe piață concurențială.",
+  "n": "Loteria Română",
+  "min": "Finanțe",
+  "sec": "Jocuri de noroc",
+  "stat": 100,
+  "loc": [
+   44.43,
+   26.1,
+   "București"
+  ],
+  "note": "Pe lista exploratorie de listare.",
+  "cand": true,
+  "xy": [
+   464.2,
+   455.9
+  ],
+  "sites": []
+ },
+ {
+  "id": "ATB",
+  "sites": [
+   {
+    "xy": [
+     569.2,
+     159
+    ],
+    "n": "Fabrica Antibiotice Iași",
+    "t": "fabrică"
+   }
+  ],
+  "pf": {
+   "d": "sănătate",
+   "m": "medicamente",
+   "f": "producție industrială"
+  },
+  "cls": "COM",
+  "of": false,
+  "why": "Producător de medicamente pe piață concurențială.",
+  "n": "Antibiotice Iași",
+  "min": "Sănătate",
+  "sec": "Farma",
+  "stat": 53,
+  "tick": "ATB",
+  "loc": [
+   47.16,
+   27.59,
+   "Iași"
+  ],
+  "note": "Producător de medicamente, listat la BVB.",
+  "xy": [
+   569.2,
+   159
+  ]
+ },
+ {
+  "id": "UNIF",
+  "pf": {
+   "d": "sănătate",
+   "m": "medicamente",
+   "f": "distribuție"
+  },
+  "cls": "NEC",
+  "of": false,
+  "why": "Rol în aprovizionarea cu medicamente, pierderi mari.",
+  "n": "Unifarm",
+  "min": "Sănătate",
+  "sec": "Distribuție medicamente",
+  "stat": 100,
+  "loc": [
+   44.43,
+   26.1,
+   "București"
+  ],
+  "note": "Printre cele mai mari pierderi în 2024 (-354 mil. lei brut).",
+  "xy": [
+   464.2,
+   455.9
+  ],
+  "sites": []
+ },
+ {
+  "id": "RSV",
+  "pf": {
+   "d": "resurse",
+   "m": "păduri",
+   "f": "administrare fond forestier"
+  },
+  "cls": "ESE",
+  "of": false,
+  "why": "Administrarea pădurilor statului.",
+  "n": "Romsilva",
+  "min": "Mediu",
+  "sec": "Silvicultură",
+  "stat": 100,
+  "loc": [
+   44.43,
+   26.1,
+   "București"
+  ],
+  "note": "Regie autonomă – administrează pădurile statului.",
+  "xy": [
+   464.2,
+   455.9
+  ],
+  "sites": []
+ }
+]

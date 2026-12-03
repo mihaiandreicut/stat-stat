@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harta companiilor de stat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+/* VOICE: civic, limpede, ca un atlas public bine făcut; cifra înaintea adjectivului.
+   IDEA: atlasul portofoliului de stat – cinci planșe (statistici, strategice, tutelă, teritoriu, bursă) cu fișă pentru fiecare companie.
+   PICTURE: harta României cu fiecare companie ca punct, colorabilă după minister sau după clasificarea strategică.
+   COLOUR and TYPE: antet bleumarin #0f1b2d, carduri albe pe #f3f5f8, culori pe categorii; Inter.
+   LAYOUT: antet închis cu cifre cheie, taburi tip pastilă, planșa activă pe toată lățimea, fișa companiei în dialog. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f3f5f8,#0c1118);--card:light-dark(#ffffff,#151c26);--ink:light-dark(#121826,#e9eef5);--mute:light-dark(#5b6576,#98a3b3);--line:light-dark(#e3e7ee,#243042);
+--soft:light-dark(#f6f8fb,#1a2331);--hero:#0f1b2d;--hero2:#17304f;--acc:#f97316;--pos:light-dark(#0f8a5f,#4fd1a1);--neg:light-dark(#d43c31,#ff7d72);
+--land:light-dark(#ffffff,#1b2533);--nb:light-dark(#e7ebf1,#111823);--sea:light-dark(#eaf1f8,#0e1622);
+--sh:0 1px 2px rgba(16,24,40,.05),0 8px 24px -8px rgba(16,24,40,.12);--r:16px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+header{position:relative;overflow:hidden;color:#eef3fa;padding:clamp(28px,4vw,52px) 0 86px;
+background:radial-gradient(900px 420px at 78% 30%,rgba(56,130,246,.35),transparent 65%),radial-gradient(700px 360px at 10% 110%,rgba(249,115,22,.18),transparent 70%),linear-gradient(160deg,#0b1526 0%,#10233f 55%,#0d2a3f 100%)}
+header::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:radial-gradient(ellipse at 70% 40%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse at 70% 40%,#000 20%,transparent 75%);pointer-events:none}
+header::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,21,38,.92) 0%,rgba(11,21,38,.7) 38%,rgba(11,21,38,0) 62%);pointer-events:none}
+header .wrap{position:relative;z-index:1}
+#hbg{z-index:0}
+#hbg{position:absolute;right:max(2vw,8px);top:18px;width:min(50vw,640px);height:auto;opacity:.95;pointer-events:none}
+#hbg .pulse{animation:pl 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pl{0%,100%{opacity:.35;transform:scale(.8)}50%{opacity:.9;transform:scale(1.25)}}
+#hbg .flow{stroke-dasharray:3 9;animation:fl 2.4s linear infinite}@keyframes fl{to{stroke-dashoffset:-24}}
+.kpi{backdrop-filter:blur(6px);background:rgba(11,21,38,.45)}
+@media(max-width:900px){#hbg{width:120vw;right:-30vw;opacity:.35}}
+@media(prefers-reduced-motion:reduce){#hbg .pulse,#hbg .flow{animation:none}}
+h1{font-size:clamp(28px,4vw,46px);line-height:1.06;font-weight:800;margin:0 0 12px;text-wrap:balance;max-width:22ch;letter-spacing:-.02em}
+.lede{color:#b9c6d8;max-width:66ch;margin:0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:26px}
+.kpi{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:14px 16px}
+.kpi b{display:block;font-size:clamp(24px,2.6vw,30px);font-weight:700;line-height:1.15;white-space:nowrap;color:#fff}.kpi span{color:#b9c6d8;font-size:14px}
+nav.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;background:var(--card);border-radius:999px;padding:6px;box-shadow:var(--sh);margin:-28px 0 22px;position:relative}
+nav.tabs a{flex:none;white-space:nowrap;padding:10px 18px;min-height:44px;display:flex;align-items:center;border-radius:999px;color:var(--mute);text-decoration:none;font-weight:600;font-size:15px}
+nav.tabs a[aria-current]{background:var(--hero);color:#fff}
+:root[data-theme=dark] nav.tabs a[aria-current]{background:#2a4a75}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.view{display:none}.view.on{display:block;animation:in .25s ease}
+@keyframes in{from{opacity:0;transform:translateY(6px)}}
+h2{font-size:24px;margin:0 0 6px;letter-spacing:-.01em}h3{font-size:17px;margin:0}
+.sub{color:var(--mute);margin:0 0 16px;max-width:75ch}
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--sh);border:1px solid var(--line)}
+.pad{padding:18px 20px}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:16px}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin-bottom:16px}
+.fact{padding:16px 18px}.fact b{display:block;font-size:28px;font-weight:700;line-height:1.1;color:var(--ink)}.fact span{font-size:14px;color:var(--mute)}
+.fact small{display:block;font-size:12px;color:var(--mute);margin-top:6px;opacity:.8}
+.hb{display:grid;grid-template-columns:150px 1fr 70px;gap:8px;align-items:center;font-size:14px;padding:5px 0}
+.hb .t{height:14px;border-radius:7px;background:var(--soft);position:relative;overflow:hidden}.hb .t i{position:absolute;top:0;bottom:0;border-radius:7px}
+.hb .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.div{display:grid;grid-template-columns:170px 1fr 64px;gap:8px;align-items:center;font-size:14px;padding:3px 0;cursor:pointer;border-radius:8px}
+.div:hover{background:var(--soft)}
+.div .t{height:14px;position:relative}.div .t::before{content:'';position:absolute;left:50%;top:-4px;bottom:-4px;border-left:1px solid var(--line)}
+.div .t i{position:absolute;top:0;bottom:0;border-radius:4px}
+.div .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.stack{display:flex;height:16px;border-radius:8px;overflow:hidden;background:var(--soft)}.stack i{display:block;height:100%}
+.chip{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:7px 12px;min-height:36px;border-radius:999px;background:var(--soft);border:1px solid var(--line);font-size:14px;font-weight:500;margin:0 6px 8px 0}
+.chip:hover{border-color:var(--c,var(--acc))}.chip:focus-visible{outline:3px solid var(--acc)}
+.chip .of{font-size:10px;font-weight:700;background:var(--c);color:#fff;border-radius:999px;padding:1px 6px}
+.dot{width:10px;height:10px;border-radius:50%;flex:none;display:inline-block;background:var(--c)}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,var(--c) 14%,transparent);color:var(--c);white-space:nowrap}
+.col{border-top:5px solid var(--c);overflow:hidden}
+.col h3{display:flex;justify-content:space-between;gap:8px;align-items:baseline}.col h3 span{font-size:14px;color:var(--mute);font-weight:500}
+.cls{margin-top:14px}.cls>p{margin:0 0 8px;font-size:13px;color:var(--mute)}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+input,select{font:inherit;font-size:16px;padding:9px 14px;min-height:44px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.grp{border-top:5px solid var(--c);overflow:hidden}.grp header{all:unset;display:block;padding:14px 16px 8px}.grp small{display:block;color:var(--mute);font-size:13px}
+.row{all:unset;box-sizing:border-box;display:grid;grid-template-columns:1fr auto;gap:2px 10px;width:100%;padding:10px 16px;border-top:1px solid var(--line);cursor:pointer}
+.row:hover{background:var(--soft)}.row:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
+.row .s{grid-column:1/-1;font-size:13px;color:var(--mute)}.row .v{font-variant-numeric:tabular-nums;font-size:14px;white-space:nowrap;text-align:right;font-weight:600}
+.tag{font-size:11px;padding:1px 7px;border-radius:999px;background:var(--soft);border:1px solid var(--line);margin-left:6px;color:var(--mute);white-space:nowrap;font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:6px;font-size:14px;margin-bottom:12px}
+.legend button{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:7px;padding:6px 12px;min-height:34px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.legend button[aria-pressed=false]{opacity:.35}
+.seg{display:inline-flex;background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:4px}
+.seg button{all:unset;cursor:pointer;padding:7px 14px;border-radius:999px;font-size:14px;font-weight:600;color:var(--mute);min-height:30px}
+.seg button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:var(--sh)}
+.mapbox{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:16px}
+.fig{position:relative;aspect-ratio:820/580;overflow:hidden}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.side{max-height:640px;overflow:auto}.side h3{padding:14px 16px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--card);z-index:1}
+.tip{position:absolute;pointer-events:none;background:var(--hero);color:#fff;font-size:13px;padding:6px 10px;border-radius:8px;white-space:nowrap;transform:translate(-50%,-135%);display:none;box-shadow:var(--sh)}
+svg .co{cursor:pointer}svg .co:hover{stroke:var(--acc);stroke-width:3}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:11px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+tbody tr{cursor:pointer}tbody tr:hover{background:var(--soft)}
+th{font-weight:600;color:var(--mute);font-size:13px;white-space:nowrap;cursor:pointer;user-select:none;background:var(--soft)}
+th[aria-sort]::after{content:' ↓';color:var(--acc)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{height:7px;border-radius:4px;background:var(--soft);min-width:90px;overflow:hidden}.bar i{display:block;height:100%;background:var(--mute);border-radius:4px}.bar i.st{background:var(--acc)}
+.note{font-size:13px;color:var(--mute);margin-top:10px;max-width:90ch}
+.cand{padding:14px 16px}.cand b{display:block}.cand span{font-size:14px;color:var(--mute)}
+dialog{border:0;padding:0;border-radius:20px;width:min(640px,calc(100vw - 24px));max-height:calc(100vh - 32px);background:var(--card);color:var(--ink);box-shadow:0 30px 80px -20px rgba(0,0,0,.45)}
+dialog::backdrop{background:rgba(10,18,30,.55);backdrop-filter:blur(3px)}
+dialog[open]{animation:pop .2s ease}@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.98)}}
+.dh{background:var(--hero);color:#fff;padding:20px 64px 18px 22px;display:grid;grid-template-columns:1fr 120px;gap:14px;align-items:center;position:relative}
+.dh h2{color:#fff;font-size:24px;margin:6px 0 2px}.dh p{margin:0;color:#b9c6d8;font-size:14px}
+.dh svg{width:120px;height:85px}
+.x{all:unset;cursor:pointer;position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:22px;background:rgba(255,255,255,.1)}
+.x:focus-visible{outline:3px solid var(--acc)}
+.db{padding:18px 22px 22px;overflow:auto}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.kv div{background:var(--soft);border-radius:12px;padding:10px 12px}.kv b{display:block;font-size:18px;font-variant-numeric:tabular-nums}.kv span{font-size:12px;color:var(--mute)}
+.why{border-left:4px solid var(--c);background:var(--soft);border-radius:0 12px 12px 0;padding:10px 14px;margin:0}
+footer{padding:36px 0 48px}footer ol{font-size:13px;color:var(--mute);padding-left:18px}footer a{color:inherit}
+@media(max-width:860px){.mapbox{grid-template-columns:1fr}.side{max-height:380px}}
+@media(max-width:600px){table{font-size:13px}.hide-s{display:none}th,td{padding:9px 8px}.hb{grid-template-columns:110px 1fr 56px}.div{grid-template-columns:120px 1fr 56px;font-size:13px}.dh{grid-template-columns:1fr}.dh svg{display:none}nav.tabs a{padding:10px 12px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){.view.on,dialog[open]{animation:none}}
+</style></head><body>
+<header><svg id="hbg" viewBox="0 0 __W__ __H__" aria-hidden="true"></svg><div class="wrap">
+<h1>Statul are peste 1.300 de companii. Profitul vine din câteva firme de energie</h1>
+<p class="lede">Portofoliul statului român: ce companii are, care sunt strategice și care nu, unde se află, cât câștigă sau pierd și cât valorează cele listate la Bursa de Valori București.</p>
+<div class="kpis" id="kpis"></div>
+</div></header>
+
+<main class="wrap">
+<nav class="tabs" aria-label="Vederi">
+<a href="#statistici" data-v="statistici">Statistici</a><a href="#strategice" data-v="strategice">Strategice sau nu</a><a href="#structura" data-v="structura">Pe ministere</a><a href="#harta" data-v="harta">Hartă</a><a href="#comasari" data-v="comasari">Comasări</a><a href="#bursa" data-v="bursa">Bursă</a>
+</nav>
+
+<section class="view" id="v-statistici">
+<h2>Portofoliul în cifre</h2>
+<p class="sub">Cifrele oficiale despre toate întreprinderile publice, apoi o analiză a celor 37 de companii mari din această hartă.</p>
+<div class="facts" id="facts"></div>
+<div class="g2">
+<div class="card pad"><h3>Câte sunt strategice</h3><p class="note" style="margin:4px 0 14px">Cele 37 de companii din hartă, după clasificare</p><div id="sCount"></div></div>
+<div class="card pad"><h3>Unde se face profitul</h3><p class="note" style="margin:4px 0 14px">Profit net cumulat pe clasificare, în mld lei (doar companiile cu cifre publice)</p><div id="sProfit"></div></div>
+<div class="card pad"><h3>Cine câștigă și cine pierde</h3><p class="note" style="margin:4px 0 14px">Profit net, mld lei. Apasă pe o bară pentru fișa companiei.</p><div id="sDiv"></div></div>
+<div class="card pad"><h3>Mixul pe ministere</h3><p class="note" style="margin:4px 0 14px">Câte companii are fiecare minister, colorate după clasificare</p><div id="sMin"></div>
+<h3 style="margin-top:22px">Valoarea de bursă a pachetelor statului</h3><p class="note" style="margin:4px 0 10px">mld lei, la 27.11.2026</p><div id="sCap"></div></div>
+</div>
+</section>
+
+<section class="view" id="v-strategice">
+<h2>Care sunt strategice și care nu</h2>
+<p class="sub">Guvernul a definit în decembrie 2025 cinci categorii. Le-a aplicat nominal doar celor 22 de companii din proiectul-pilot de reformă (aprilie 2026); acestea sunt marcate cu <b>oficial</b>. Pe celelalte le-am încadrat eu după aceleași criterii: rol public, infrastructură critică, securitate, performanță financiară.</p>
+<div class="g3" id="cols"></div>
+<div class="card pad" style="margin-top:16px"><h3>Grila Guvernului</h3><div id="defs" style="margin-top:10px"></div></div>
+</section>
+
+<section class="view" id="v-structura">
+<div class="tools"><input id="q" type="search" placeholder="Caută companie, sector sau oraș" aria-label="Caută"><select id="sort" aria-label="Ordonare"><option value="profit">După profit</option><option value="stat">După participația statului</option><option value="n">Alfabetic</option></select></div>
+<div class="grid" id="groups"></div>
+</section>
+
+<section class="view" id="v-harta">
+<div class="tools"><label style="display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;cursor:pointer;min-height:44px"><input type="checkbox" id="sitesT" checked style="width:20px;height:20px;min-height:0;accent-color:var(--acc)"> Puncte de lucru</label><div class="seg" role="group" aria-label="Colorează după"><button aria-pressed="true" data-mode="min">După minister</button><button aria-pressed="false" data-mode="cls">După clasificare</button></div></div>
+<div class="legend" id="leg"></div><div class="legend" id="legS" style="font-size:13px;color:var(--mute)"></div>
+<div class="mapbox"><div class="card fig" id="fig"><svg id="map" viewBox="0 0 __W__ __H__" role="img" aria-label="Harta României cu sediile companiilor de stat"></svg><div class="tip" id="tip"></div></div>
+<aside class="card side" id="side"></aside></div>
+<p class="note">Bucureștiul are majoritatea sediilor, dar activele sunt în teritoriu: hidrocentralele, Cernavodă, câmpurile de gaze din Transilvania, Portul Constanța. Simbolurile mici sunt punctele de lucru: centrale, fabrici, mine și saline, porturi, sucursale regionale; liniile subțiri le leagă de sediu. Lista acoperă principalele unități, nu toate.</p>
+</section>
+
+<section class="view" id="v-comasari">
+<h2>Ce companii s-ar putea comasa</h2>
+<p class="sub">Am comparat profilul tematic al fiecărei perechi de companii controlate de stat. Peste 50% suprapunere apar 15 perechi. Nu toate merită comasate: unele combinații sunt interzise de regulile UE sau ar muta pierderi la acționarii minoritari.</p>
+<div class="g2" style="margin-bottom:16px">
+<div class="card pad"><h3>Cum se calculează suprapunerea</h3><p style="margin:8px 0 0;font-size:15px">Fiecare companie are un profil pe trei dimensiuni. Pentru fiecare dimensiune măsor cât din profil au în comun (elemente comune / toate elementele), apoi fac media ponderată:</p>
+<div class="kv" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div><b>10%</b><span>domeniu (energie, transport…)</span></div><div><b>50%</b><span>resursa sau modul (gaze, rutier, aerian…)</span></div><div><b>40%</b><span>funcția (producție, operare, administrare…)</span></div></div>
+<p class="note" style="margin:0">Excluse: companiile unde statul e minoritar (nu le poate comasa singur) și CFR Marfă (în lichidare).</p></div>
+<div class="card pad"><h3>Prag</h3><p class="note" style="margin:4px 0 10px">Mută cursorul ca să vezi și perechile mai îndepărtate</p>
+<div style="display:flex;align-items:center;gap:12px"><input type="range" id="thr" min="40" max="90" step="5" value="55" style="flex:1;min-height:0;padding:0;accent-color:var(--acc)" aria-label="Prag de suprapunere"><b id="thrV" style="font-size:22px;min-width:5ch;text-align:right">&gt;50%</b></div>
+<div id="vsum" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"></div></div>
+</div>
+<div id="merg" class="g2"></div>
+</section>
+
+<section class="view" id="v-bursa">
+<h2>Listate la BVB</h2>
+<p class="sub">Capitalizare = acțiuni × prețul de referință din indicele BET-NG la 27.11.2026. Bara portocalie arată pachetul statului. Apasă pe un rând pentru fișă.</p>
+<div class="card scroll"><table id="bvb"><thead><tr>
+<th data-k="tick">Simbol</th><th data-k="n">Companie</th><th data-k="stat" class="n">Stat</th><th data-k="cap" class="n">Capitalizare</th><th data-k="sv" class="n">Pachetul statului</th><th class="hide-s">Pondere</th><th data-k="profit" class="n">Profit 2025</th><th data-k="pe" class="n">P/E</th></tr></thead><tbody></tbody></table></div>
+<p class="note">Sume în mld lei. P/E = capitalizare / profit net 2025. Romaero, IAR și Antibiotice nu sunt în BET-NG, deci nu am preț pe aceeași dată.</p>
+<h2 style="margin-top:30px">Pe lista de listare</h2>
+<p class="sub">Vânzări de pachete minoritare și IPO-uri analizate de Guvern în 2026, cu statul păstrând controlul.</p>
+<div class="g3" id="cands"></div>
+</section>
+</main>
+
+<footer><div class="wrap">
+<p class="note"><b>Despre date.</b> Harta acoperă 37 de companii mari, nu toate întreprinderile publice; majoritatea celor 1.346 sunt ale primăriilor și consiliilor județene. Participațiile provin din rapoartele companiilor și din analiza OCDE și pot să se fi schimbat între timp. Profitul marcat „ult. an” vine din raportul de reformă al Guvernului. Încadrările fără eticheta „oficial” sunt ale mele. Situația la 3 decembrie 2026.</p>
+<ol>
+<li><a href="https://m.bvb.ro/FinancialInstruments/Indices/IndicesProfiles.aspx?i=BET-NG">BVB – componența BET-NG, 27.11.2026</a></li>
+<li><a href="https://hotnews.ro/wp-content/uploads/2026/04/RAPORT-AMEPIP-Q1-2026_aprilie-2026.pdf">AMEPIP – Raport trimestrial Q1 2026</a></li>
+<li><a href="https://romania.europalibera.org/a/lista-celor-17-companii-de-stat-care-intra-in-procesul-de-reforma-cnr9-comitetul-care-coordoneaza-reforma-condus-de-oana-gheorghiu/33614564.html">Europa Liberă – cele 5 categorii și primele 17 companii (dec. 2025)</a></li>
+<li><a href="https://economedia.ro/?p=332505">Economedia – cele 6 categorii de acțiune pentru cele 22 de companii (apr. 2026)</a></li>
+<li><a href="https://www.digi24.ro/digieconomic/companii/guvernul-vrea-restructurarea-companiilor-de-stat-datorii-de-42-miliarde-lei-raportul-propune-inchideri-listari-si-privatizari-97139">Digi24 – datorii și pierderi în proiectul-pilot</a></li>
+<li><a href="https://spotmedia.ro/stiri/economie/companiile-de-stat-cu-cele-mai-mari-profituri-si-cele-mai-importante-pierderi-gaurile-negre-care-au-cheltuieli-dar-zero-venituri">Spotmedia – raportul Guvernului: 904 companii se autofinanțează</a></li>
+<li><a href="https://www.digi24.ro/eticheta/cnair">Digi24 – Curtea de Apel suspendă transferul proiectelor de la CNAIR la CNIR</a></li>
+<li><a href="https://economedia.ro/?p=374809">Economedia – Romaero în insolvență, rezultate S1 2026</a></li>
+<li><a href="https://economedia.ro/?p=274037">Economedia – Aeroportul Timișoara, pierdere în 2024</a></li>
+<li><a href="https://www.bursa.ro/cnab-compania-rezultata-din-fuziunea-aeroporturilor-baneasa-si-otopeni-va-avea-7-administratori-2644666">Bursa – CNAB, rezultat al fuziunii Otopeni–Băneasa</a></li>
+<li><a href="https://www.oecd.org/en/publications/oecd-review-of-the-corporate-governance-of-state-owned-enterprises-in-romania_fabf20a8-en/full-report/component-8.html">OCDE – guvernanța întreprinderilor de stat din România</a></li>
+<li>Rezultate 2025: rapoartele la BVB ale Hidroelectrica, Romgaz, Nuclearelectrica, Transgaz, Transelectrica, Electrica; presa economică pentru CEC Bank, Aeroporturi București, TAROM, CFR Călători</li>
+</ol>
+</div></footer>
+
+<dialog id="dlg" aria-labelledby="dT"><div class="dh"><div><span class="badge" id="dB"></span><h2 id="dT"></h2><p id="dS"></p></div><svg id="dM" viewBox="0 0 __W__ __H__" aria-hidden="true"></svg><button class="x" id="dX" aria-label="Închide">×</button></div><div class="db" id="dBody"></div></dialog>
+
+<script>
+{
+const G=__DATA__;
+const C=G.C;
+const MIN={Energie:{n:'Ministerul Energiei',c:'#f97316'},SGG:{n:'Secretariatul General al Guvernului',c:'#0ea5e9'},Transporturi:{n:'Ministerul Transporturilor',c:'#8b5cf6'},Economie:{n:'Ministerul Economiei',c:'#10b981'},'Finanțe':{n:'Ministerul Finanțelor',c:'#e11d74'},'Sănătate':{n:'Ministerul Sănătății',c:'#14b8a6'},Mediu:{n:'Ministerul Mediului',c:'#94a3b8'}};
+const CLS={ESE:{n:'Strategic esențial',c:'#2563eb',g:'S',d:'Infrastructură critică, fără substitut privat, impact asupra securității naționale. Intervenție: investiții, consolidare, profesionalizare.'},
+ NEC:{n:'Necesar, dar ineficient',c:'#d97706',g:'S',d:'Rol public important (transport, servicii publice), dar performanță slabă. Intervenție: restructurare operațională și financiară.'},
+ DEC:{n:'Așteaptă decizie strategică',c:'#7c3aed',g:'D',d:'Guvernul nu a decis încă rolul lor; e nevoie de o decizie interministerială.'},
+ COM:{n:'Comercial',c:'#0891b2',g:'N',d:'Operează pe piață concurențială, fără rol public. Intervenție: listare, PPP, atragere de capital privat.'},
+ MIN:{n:'Participație minoritară',c:'#64748b',g:'N',d:'Statul nu controlează compania; e un investitor financiar.'},
+ EXIT:{n:'Neviabil – ieșire din portofoliu',c:'#dc2626',g:'N',d:'Pierderi constante fără rol public justificat. Intervenție: lichidare ordonată și valorificarea activelor.'}};
+const GRP={S:{n:'Strategice',d:'au rol public sau sunt infrastructură critică',c:'#2563eb'},D:{n:'În decizie',d:'rolul lor nu e stabilit',c:'#7c3aed'},N:{n:'Nestrategice',d:'pot fi listate, vândute sau închise',c:'#0891b2'}};
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const f1=v=>v==null?'—':v.toLocaleString('ro-RO',{minimumFractionDigits:Math.abs(v)>=10?1:2,maximumFractionDigits:Math.abs(v)>=10?1:2});
+const sg=v=>(v>0?'+':'')+f1(v);
+const pct=v=>v.toLocaleString('ro-RO',{maximumFractionDigits:2})+'%';
+const byId=id=>C.find(c=>c.id===id);
+C.forEach(c=>{c.sv=c.cap?c.cap*c.stat/100:null;c.pe=c.cap&&c.profit>0?c.cap/c.profit:null});
+const majority=C.filter(c=>c.cap&&!c.minority);
+const stSum=majority.reduce((a,c)=>a+c.sv,0);
+const top3=['H2O','SNG','SNN'].reduce((a,id)=>a+byId(id).profit,0);
+const nS=C.filter(c=>CLS[c.cls].g==='S').length,nN=C.filter(c=>CLS[c.cls].g==='N').length;
+document.getElementById('kpis').innerHTML=[
+ ['1.346','întreprinderi publice monitorizate de AMEPIP'],
+ [f1(top3)+' mld lei','profit net 2025 la Hidroelectrica, Romgaz și Nuclearelectrica'],
+ [f1(stSum)+' mld lei','valoarea de bursă a pachetelor statului în companiile listate pe care le controlează'],
+ [nS+' din '+C.length,'companii mari din hartă sunt strategice; '+nN+' nu sunt']
+].map(k=>`<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join('');
+
+/* ---------- Fundal antet ---------- */
+{const bx=C.find(c=>c.loc[2]==='București').xy;let h=`<defs><radialGradient id="hg"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="hl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa" stop-opacity=".22"/><stop offset="1" stop-color="#22d3ee" stop-opacity=".06"/></linearGradient><filter id="gl"><feGaussianBlur stdDeviation="3"/></filter></defs>`;
+ h+=`<path d="${G.ro}" fill="url(#hl)" stroke="#93c5fd" stroke-opacity=".55" stroke-width="1.4"/><path d="${G.ro}" fill="none" stroke="#60a5fa" stroke-opacity=".35" stroke-width="6" filter="url(#gl)"/>`;
+ const seen=new Set();C.forEach(c=>{[c.xy,...c.sites.map(x=>x.xy)].forEach(p=>{const k=p.join();if(seen.has(k)||k===bx.join())return;seen.add(k);
+  const mx=(bx[0]+p[0])/2,my=(bx[1]+p[1])/2-Math.hypot(p[0]-bx[0],p[1]-bx[1])*.18;
+  h+=`<path d="M${bx[0]},${bx[1]} Q${mx.toFixed(1)},${my.toFixed(1)} ${p[0]},${p[1]}" fill="none" stroke="${MIN[c.min].c}" stroke-opacity=".55" stroke-width="1.3" class="flow"/>`})});
+ seen.clear();C.forEach((c,i)=>{[c.xy,...c.sites.map(x=>x.xy)].forEach(p=>{const k=p.join();if(seen.has(k))return;seen.add(k);const big=k===bx.join();
+  h+=`<circle cx="${p[0]}" cy="${p[1]}" r="${big?26:12}" fill="${MIN[c.min].c}" opacity=".35" class="pulse" style="animation-delay:${(i%7)*.4}s"/><circle cx="${p[0]}" cy="${p[1]}" r="${big?7:4}" fill="#fff"/>`})});
+ document.getElementById('hbg').innerHTML=h;}
+
+const ST={'centrală':'Centrală','fabrică':'Fabrică','mină':'Mină / carieră / salină','port':'Port / terminal','infrastructură':'Infrastructură','depozit':'Depozit','zăcământ':'Zăcământ','sucursală':'Sucursală regională'};
+function sym(t,x,y,c,r,extra){r=r||6;extra=extra||'';const sw=Math.max(1.6,r/3);
+ if(t==='centrală')return `<rect ${extra} x="${x-r*.8}" y="${y-r*.8}" width="${r*1.6}" height="${r*1.6}" transform="rotate(45 ${x} ${y})" fill="${c}" stroke="var(--card)" stroke-width="${sw*.7}"/>`;
+ if(t==='fabrică')return `<rect ${extra} x="${x-r*.85}" y="${y-r*.85}" width="${r*1.7}" height="${r*1.7}" rx="${r*.25}" fill="${c}" stroke="var(--card)" stroke-width="${sw*.7}"/>`;
+ if(t==='mină')return `<path ${extra} d="M${x},${y-r*1.1}L${x+r},${y+r*.75}L${x-r},${y+r*.75}Z" fill="${c}" stroke="var(--card)" stroke-width="${sw*.7}"/>`;
+ if(t==='sucursală')return `<circle ${extra} cx="${x}" cy="${y}" r="${r*.7}" fill="var(--card)" stroke="${c}" stroke-width="${sw}"/>`;
+ return `<circle ${extra} cx="${x}" cy="${y}" r="${r*.8}" fill="var(--card)" stroke="${c}" stroke-width="${sw*1.3}"/><circle cx="${x}" cy="${y}" r="${r*.3}" fill="${c}" pointer-events="none"/>`;}
+
+/* ---------- Dialog ---------- */
+const dlg=document.getElementById('dlg');
+function open(id){const c=byId(id);if(!c)return;const k=CLS[c.cls],m=MIN[c.min];
+ const B=document.getElementById('dB');B.style.setProperty('--c','#fff');B.style.background='rgba(255,255,255,.14)';B.innerHTML=`<i class="dot" style="--c:${k.c}"></i>${esc(k.n)}${c.of?' · oficial':''}`;
+ document.getElementById('dT').textContent=c.n;
+ document.getElementById('dS').textContent=`${m.n} · ${c.sec}`;
+ document.getElementById('dM').innerHTML=`<path d="${G.ro}" fill="rgba(255,255,255,.1)" stroke="rgba(255,255,255,.5)" stroke-width="5"/>`+c.sites.map(x=>sym(x.t,x.xy[0],x.xy[1],k.c,18)).join('')+`<circle cx="${c.xy[0]}" cy="${c.xy[1]}" r="26" fill="${m.c}" stroke="#fff" stroke-width="6"/>`;
+ const kv=[[pct(c.stat),'deținut de stat'+(c.minority?' (minoritar)':'')],[c.profit!=null?sg(c.profit)+' mld':'—','profit net'+(c.an?' ('+c.an+')':'')],[c.cap?f1(c.cap)+' mld':'—','capitalizare BVB'],[c.sv?f1(c.sv)+' mld':'—','pachetul statului'],[c.pe?c.pe.toLocaleString('ro-RO',{maximumFractionDigits:1}):'—','P/E'],[c.tick||'nelistată','simbol bursier']];
+ document.getElementById('dBody').innerHTML=`<p class="why" style="--c:${k.c}"><b>De ce ${esc(k.n.toLowerCase())}:</b> ${esc(c.why)}</p>
+ <div class="kv">${kv.map(x=>`<div><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join('')}</div>
+ <p style="margin:0 0 8px">${esc(c.note)}</p>
+ <p class="note" style="margin:0">Sediu: ${esc(c.loc[2])}${c.cand?' · Pe lista de listare':''}${c.of?' · Încadrare din raportul-pilot al Guvernului':' · Încadrare proprie, după grila Guvernului'}</p>
+${c.sites.length?`<h3 style="margin:16px 0 8px">Puncte de lucru (${c.sites.length})</h3><div>${c.sites.map(x=>`<span class="chip" style="cursor:default"><svg width="16" height="16" viewBox="0 0 16 16">${sym(x.t,8,8,k.c,5)}</svg>${esc(x.n)}</span>`).join('')}</div>`:''}
+ <p class="note" style="margin-top:10px">Categoria „${esc(k.n)}”: ${esc(k.d)}</p>`;
+ if(!dlg.open)dlg.showModal();}
+document.getElementById('dX').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+document.addEventListener('click',e=>{const t=e.target.closest('[data-open]');if(t)open(t.dataset.open)});
+
+/* ---------- Statistici ---------- */
+document.getElementById('facts').innerHTML=[
+ ['1.346','întreprinderi publice monitorizate','AMEPIP, 31.03.2026'],
+ ['~230','sunt companii centrale; restul sunt ale autorităților locale','Vicepremierul Oana Gheorghiu, 2026'],
+ ['~185','companii de stat complet inactive','Ministerul Finanțelor, citat de O. Gheorghiu'],
+ ['904 (82%)','se autofinanțează, fără subvenții de la buget','Raportul Guvernului, date 2024'],
+ ['87%','din dividendele către buget vin de la doar 5 companii','AMEPIP, date 2023'],
+ ['14 mld lei','pierderi acumulate în portofoliul de stat','O. Gheorghiu, aprilie 2026'],
+ ['4,2 mld lei','datorii la buget ale celor 22 de companii din pilot; 1,12 mld pierderi într-un an','Raportul-pilot, aprilie 2026'],
+ ['44%','din capitalizarea BVB o au companiile majoritar de stat','AMEPIP, 2024']
+].map(f=>`<div class="card fact"><b>${f[0]}</b><span>${f[1]}</span><small>${f[2]}</small></div>`).join('');
+const cnt={};C.forEach(c=>cnt[c.cls]=(cnt[c.cls]||0)+1);
+const maxN=Math.max(...Object.values(cnt));
+document.getElementById('sCount').innerHTML=['S','D','N'].map(g=>{const ks=Object.keys(CLS).filter(k=>CLS[k].g===g);const n=ks.reduce((a,k)=>a+(cnt[k]||0),0);
+ return `<div style="margin-bottom:12px"><div style="display:flex;justify-content:space-between;font-weight:600"><span>${GRP[g].n}</span><span>${n}</span></div><div class="stack" style="margin:6px 0 4px">${ks.map(k=>`<i style="width:${(cnt[k]||0)/C.length*100}%;background:${CLS[k].c}" title="${esc(CLS[k].n)}: ${cnt[k]||0}"></i>`).join('')}</div>
+ <div style="font-size:13px;color:var(--mute)">${ks.filter(k=>cnt[k]).map(k=>`<span style="white-space:nowrap;margin-right:10px"><i class="dot" style="--c:${CLS[k].c}"></i> ${esc(CLS[k].n)} ${cnt[k]}</span>`).join('')}</div></div>`}).join('');
+const pr={};C.forEach(c=>{if(c.profit!=null)pr[c.cls]=(pr[c.cls]||0)+c.profit});
+const mp=Math.max(...Object.values(pr).map(Math.abs));
+document.getElementById('sProfit').innerHTML=Object.keys(CLS).filter(k=>pr[k]!=null).map(k=>{const v=pr[k],w=Math.abs(v)/mp*50;return `<div class="hb"><span>${esc(CLS[k].n)}</span><span class="t"><i style="${v>=0?'left:50%':'right:50%'};width:${w}%;background:${CLS[k].c}"></i></span><span class="v" style="color:${v<0?'var(--neg)':'var(--pos)'}">${sg(v)}</span></div>`}).join('')+'<p class="note">Profitul companiilor strategice vine aproape tot din energie; pierderile din transporturi sunt tot în zona strategică, la companiile cu rol public.</p>';
+const P=C.filter(c=>c.profit!=null).sort((a,b)=>b.profit-a.profit),mx=Math.max(...P.map(c=>Math.abs(c.profit)));
+document.getElementById('sDiv').innerHTML=P.map(c=>{const w=Math.abs(c.profit)/mx*50;return `<div class="div" data-open="${c.id}" role="button" tabindex="0"><span>${esc(c.n)}</span><span class="t"><i style="${c.profit>=0?'left:50%':'right:50%'};width:${w}%;background:${CLS[c.cls].c}"></i></span><span class="v" style="color:${c.profit<0?'var(--neg)':'inherit'}">${sg(c.profit)}</span></div>`}).join('');
+const mm=Math.max(...Object.keys(MIN).map(m=>C.filter(c=>c.min===m).length));
+document.getElementById('sMin').innerHTML=Object.keys(MIN).map(m=>{const L=C.filter(c=>c.min===m);return `<div class="hb"><span>${esc(m)}</span><span class="stack" style="width:${L.length/mm*100}%">${Object.keys(CLS).map(k=>{const n=L.filter(c=>c.cls===k).length;return n?`<i style="width:${n/L.length*100}%;background:${CLS[k].c}" title="${esc(CLS[k].n)}: ${n}"></i>`:''}).join('')}</span><span class="v">${L.length}</span></div>`}).join('');
+const capS=majority.filter(c=>CLS[c.cls].g==='S').reduce((a,c)=>a+c.sv,0),capM=C.filter(c=>c.minority&&c.cap).reduce((a,c)=>a+c.sv,0);
+document.getElementById('sCap').innerHTML=`<div class="stack" style="height:22px"><i style="width:${capS/(capS+capM)*100}%;background:${CLS.ESE.c}"></i><i style="width:${capM/(capS+capM)*100}%;background:${CLS.MIN.c}"></i></div><div style="display:flex;justify-content:space-between;font-size:14px;margin-top:6px;gap:10px;flex-wrap:wrap"><span><i class="dot" style="--c:${CLS.ESE.c}"></i> Companii strategice controlate: <b>${f1(capS)}</b></span><span><i class="dot" style="--c:${CLS.MIN.c}"></i> Pachete minoritare: <b>${f1(capM)}</b></span></div>`;
+document.querySelectorAll('#sDiv .div').forEach(d=>d.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(d.dataset.open)}}));
+
+/* ---------- Strategice ---------- */
+document.getElementById('cols').innerHTML=['S','D','N'].map(g=>{const ks=Object.keys(CLS).filter(k=>CLS[k].g===g);const n=C.filter(c=>CLS[c.cls].g===g).length;
+ return `<div class="card pad col" style="--c:${GRP[g].c}"><h3>${GRP[g].n}<span>${n} companii</span></h3><p class="note" style="margin:2px 0 0">${GRP[g].d}</p>`+
+ ks.map(k=>{const L=C.filter(c=>c.cls===k).sort((a,b)=>(b.profit??-9)-(a.profit??-9));if(!L.length)return '';return `<div class="cls"><p><span class="badge" style="--c:${CLS[k].c}">${esc(CLS[k].n)}</span></p>${L.map(c=>`<button class="chip" style="--c:${CLS[k].c}" data-open="${c.id}"><i class="dot"></i>${esc(c.n)}${c.of?'<span class="of">oficial</span>':''}</button>`).join('')}</div>`}).join('')+'</div>'}).join('');
+document.getElementById('defs').innerHTML=Object.entries(CLS).filter(([k])=>k!=='MIN').map(([k,v])=>`<p style="margin:0 0 8px"><span class="badge" style="--c:${v.c}">${esc(v.n)}</span> <span style="font-size:14px">${esc(v.d)}</span></p>`).join('')+'<p class="note">Criteriile Guvernului: rolul public, performanța financiară, riscul fiscal, capacitatea operațională, suprapunerile între companii și relevanța pentru strategia sectorului până în 2030. „Participație minoritară” e o categorie adăugată de mine pentru companiile pe care statul nu le controlează.</p>';
+
+/* ---------- Pe ministere ---------- */
+const q=document.getElementById('q'),sortSel=document.getElementById('sort');
+const pv=c=>c.profit==null?'':`<span style="color:${c.profit<0?'var(--neg)':'var(--pos)'}">${sg(c.profit)}</span>`;
+function renderGroups(){const t=q.value.trim().toLowerCase(),k=sortSel.value;
+ document.getElementById('groups').innerHTML=Object.keys(MIN).map(m=>{let L=C.filter(c=>c.min===m&&(!t||(c.n+' '+c.sec+' '+c.loc[2]+' '+CLS[c.cls].n).toLowerCase().includes(t)));if(!L.length)return '';
+  L.sort((a,b)=>k==='n'?a.n.localeCompare(b.n,'ro'):k==='stat'?b.stat-a.stat:((b.profit??-1e-9)-(a.profit??-1e-9)));const prof=L.reduce((a,c)=>a+(c.profit||0),0);
+  return `<div class="card grp" style="--c:${MIN[m].c}"><header><h3>${esc(MIN[m].n)}</h3><small>${L.length} companii · profit cunoscut ${sg(prof)} mld lei</small></header>`+
+  L.map(c=>`<button class="row" data-open="${c.id}"><span>${esc(c.n)}${c.tick?`<span class="tag">${esc(c.tick)}</span>`:''}</span><span class="v">${pv(c)}</span><span class="s"><span class="badge" style="--c:${CLS[c.cls].c};padding:1px 8px;font-size:11px">${esc(CLS[c.cls].n)}</span> · stat ${pct(c.stat)} · ${esc(c.loc[2])}</span></button>`).join('')+'</div>'}).join('')||'<p class="sub">Nicio companie nu se potrivește căutării.</p>';}
+q.addEventListener('input',renderGroups);sortSel.addEventListener('change',renderGroups);renderGroups();
+
+/* ---------- Hartă ---------- */
+const svg=document.getElementById('map'),tip=document.getElementById('tip'),side=document.getElementById('side'),leg=document.getElementById('leg');
+let mode='min',showSites=true;const on=new Set();
+document.getElementById('legS').innerHTML='<span style="display:inline-flex;align-items:center;gap:6px;padding:4px 6px"><svg width="16" height="16"><circle cx="8" cy="8" r="6" fill="var(--mute)"/></svg>Sediu</span>'+['centrală','fabrică','mină','port','sucursală'].map(t=>`<span style="display:inline-flex;align-items:center;gap:6px;padding:4px 6px"><svg width="16" height="16" viewBox="0 0 16 16">${sym(t,8,8,'var(--mute)',5)}</svg>${esc(ST[t])}</span>`).join('');
+document.getElementById('sitesT').addEventListener('change',e=>{showSites=e.target.checked;drawMap()});
+const PAL=()=>mode==='min'?MIN:CLS,key=c=>mode==='min'?c.min:c.cls,col=c=>PAL()[key(c)].c;
+function legend(){on.clear();Object.keys(PAL()).forEach(k=>on.add(k));
+ leg.innerHTML=Object.entries(PAL()).map(([k,v])=>`<button aria-pressed="true" data-k="${esc(k)}"><i class="dot" style="--c:${v.c}"></i>${esc(v.n)}</button>`).join('');}
+leg.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;on.has(k)?on.delete(k):on.add(k);b.setAttribute('aria-pressed',on.has(k));drawMap();cityList(curCity)});
+document.querySelector('.seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;mode=b.dataset.mode;document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));legend();drawMap();cityList(curCity)});
+const cities={};C.forEach(c=>{(cities[c.loc[2]]??=[]).push(c)});const BUC='București';let curCity=BUC;
+function drawMap(){const vis=C.filter(c=>on.has(key(c)));const bx=cities[BUC][0].xy;
+ let h=`<defs><filter id="sh" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0f1b2d" flood-opacity=".18"/></filter><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--land)"/><stop offset="1" stop-color="var(--soft)"/></linearGradient></defs><rect width="${G.W}" height="${G.H}" fill="var(--sea)"/>`+G.neigh.map(d=>`<path d="${d}" fill="var(--nb)" stroke="var(--line)" stroke-width="1"/>`).join('')+`<path d="${G.ro}" fill="url(#lg)" stroke="var(--ink)" stroke-opacity=".55" stroke-width="1.3" filter="url(#sh)"/>`;
+ const pos={};Object.entries(cities).forEach(([city,L])=>{L=L.filter(c=>on.has(key(c)));if(city===BUC){L.forEach(c=>pos[c.id]=bx);return}L.forEach((c,i)=>{if(!i){pos[c.id]=c.xy;return}const a=i*2.4,r=8*Math.sqrt(i);pos[c.id]=[c.xy[0]+r*Math.cos(a),c.xy[1]+r*Math.sin(a)]})});
+ if(showSites)vis.forEach(c=>c.sites.forEach((x,i)=>{h+=`<line x1="${pos[c.id][0]}" y1="${pos[c.id][1]}" x2="${x.xy[0]}" y2="${x.xy[1]}" stroke="${col(c)}" stroke-width="1" stroke-opacity=".14" class="ln" data-l="${c.id}"/>`}));
+ if(showSites)vis.forEach(c=>c.sites.forEach((x,i)=>{h+=sym(x.t,x.xy[0],x.xy[1],col(c),6.5,`class="co" data-id="${c.id}" data-s="${i}"`)}));
+ vis.filter(c=>c.loc[2]!==BUC).forEach(c=>{const p=pos[c.id];h+=`<circle class="co" data-id="${c.id}" cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="7" fill="${col(c)}" stroke="var(--card)" stroke-width="2"/>`});
+ const B=vis.filter(c=>c.loc[2]===BUC);
+ if(B.length){const R=30,ct={};B.forEach(c=>ct[key(c)]=(ct[key(c)]||0)+1);let a0=-Math.PI/2;h+=`<circle cx="${bx[0]}" cy="${bx[1]}" r="${R+4}" fill="var(--card)" filter="url(#sh)"/>`;
+  Object.keys(PAL()).filter(k=>ct[k]).forEach(k=>{const a1=a0+ct[k]/B.length*2*Math.PI,lg=a1-a0>Math.PI?1:0;
+   h+=B.length===ct[k]?`<circle cx="${bx[0]}" cy="${bx[1]}" r="${R}" fill="${PAL()[k].c}" data-city="${BUC}" style="cursor:pointer"/>`:`<path d="M${bx[0]},${bx[1]}L${(bx[0]+R*Math.cos(a0)).toFixed(1)},${(bx[1]+R*Math.sin(a0)).toFixed(1)}A${R},${R} 0 ${lg} 1 ${(bx[0]+R*Math.cos(a1)).toFixed(1)},${(bx[1]+R*Math.sin(a1)).toFixed(1)}Z" fill="${PAL()[k].c}" stroke="var(--card)" stroke-width="2" data-city="${BUC}" style="cursor:pointer"><title>${esc(PAL()[k].n)}: ${ct[k]}</title></path>`;a0=a1});
+  h+=`<circle cx="${bx[0]}" cy="${bx[1]}" r="15" fill="var(--card)" data-city="${BUC}" style="cursor:pointer"/><text x="${bx[0]}" y="${bx[1]+5}" text-anchor="middle" font-size="15" font-weight="800" fill="var(--ink)" data-city="${BUC}" style="cursor:pointer">${B.length}</text>`}
+ const LBL={'București':[-38,-30,'end'],'Otopeni':[12,-6,'start'],'Ploiești':[-12,-6,'end'],'Năvodari':[-12,-6,'end'],'Constanța':[-12,18,'end'],'Mediaș':[12,-6,'start']};
+ Object.entries(cities).forEach(([city,L])=>{const n=L.filter(c=>on.has(key(c))).length;if(!n)return;const [dx,dy,an]=LBL[city]||[12,-9,'start'],x=L[0].xy[0],y=L[0].xy[1],big=city===BUC;
+  h+=`<text x="${x+dx}" y="${y+dy}" text-anchor="${an}" font-size="${big?17:13}" font-weight="${big?800:600}" fill="var(--ink)" paint-order="stroke" stroke="var(--land)" stroke-width="4" stroke-linejoin="round" style="cursor:pointer" data-city="${esc(city)}">${esc(city)}${n>1&&!big?' · '+n:''}</text>`});
+ svg.innerHTML=h;}
+function cityList(city){curCity=city;const L=(cities[city]||[]).filter(c=>on.has(key(c)));
+ side.innerHTML=`<h3>${esc(city)} · ${L.length} ${L.length===1?'companie':'companii'}</h3>`+(L.length?L.map(c=>`<button class="row" data-open="${c.id}"><span><i class="dot" style="--c:${col(c)};margin-right:8px"></i>${esc(c.n)}</span><span class="v">${pv(c)}</span><span class="s">${esc(CLS[c.cls].n)} · stat ${pct(c.stat)}${c.sites.length?' · '+c.sites.length+' puncte de lucru':''}</span></button>`).join(''):'<p class="note" style="padding:0 16px">Nicio companie vizibilă cu filtrele alese.</p>')}
+svg.addEventListener('click',e=>{const t=e.target;if(t.dataset.id){cityList(byId(t.dataset.id).loc[2]);open(t.dataset.id)}else if(t.dataset.city)cityList(t.dataset.city)});
+svg.addEventListener('pointermove',e=>{const t=e.target;if(!t.dataset||!t.dataset.id){tip.style.display='none';return}const c=byId(t.dataset.id),fr=document.getElementById('fig').getBoundingClientRect();
+ tip.textContent=t.dataset.s!=null?`${c.sites[+t.dataset.s].n} — ${c.n}`:`${c.n} · sediu ${c.loc[2]}`;tip.style.left=(e.clientX-fr.left)+'px';tip.style.top=(e.clientY-fr.top)+'px';tip.style.display='block'});
+svg.addEventListener('pointerleave',()=>tip.style.display='none');
+svg.addEventListener('pointerover',e=>{const id=e.target.dataset&&e.target.dataset.id;svg.querySelectorAll('.ln').forEach(l=>{l.setAttribute("stroke-opacity",id&&l.dataset.l===id?".9":".14");l.setAttribute('stroke-width',id&&l.dataset.l===id?'2':'1')})});
+legend();drawMap();cityList(BUC);
+
+/* ---------- Bursă ---------- */
+const L=C.filter(c=>c.tick),maxCap=Math.max(...L.map(c=>c.cap||0));let sk='cap';
+function renderBVB(){const S=[...L].sort((a,b)=>sk==='tick'||sk==='n'?String(a[sk]).localeCompare(b[sk],'ro'):((b[sk]??-1)-(a[sk]??-1)));
+ document.querySelector('#bvb tbody').innerHTML=S.map(c=>`<tr data-open="${c.id}" tabindex="0"><td><b>${esc(c.tick)}</b></td><td>${esc(c.n)} <span class="badge" style="--c:${CLS[c.cls].c};font-size:11px;padding:1px 8px">${esc(CLS[c.cls].n)}</span></td><td class="n">${pct(c.stat)}</td><td class="n">${f1(c.cap)}</td><td class="n">${f1(c.sv)}</td>
+ <td class="hide-s">${c.cap?`<div class="bar"><i style="width:${(c.cap/maxCap*100).toFixed(1)}%"></i></div><div class="bar" style="margin-top:3px"><i class="st" style="width:${(c.sv/maxCap*100).toFixed(1)}%"></i></div>`:''}</td>
+ <td class="n">${c.profit!=null?f1(c.profit):'—'}</td><td class="n">${c.pe?c.pe.toLocaleString('ro-RO',{maximumFractionDigits:1}):'—'}</td></tr>`).join('');
+ document.querySelectorAll('#bvb th').forEach(th=>th.dataset.k===sk?th.setAttribute('aria-sort','descending'):th.removeAttribute('aria-sort'))}
+document.querySelector('#bvb thead').addEventListener('click',e=>{const th=e.target.closest('th');if(th&&th.dataset.k){sk=th.dataset.k;renderBVB()}});
+document.querySelector('#bvb tbody').addEventListener('keydown',e=>{const tr=e.target.closest('tr');if(tr&&e.key==='Enter')open(tr.dataset.open)});
+renderBVB();
+const CANDS=[['CEC Bank','IPO, statul păstrează controlul','Evaluare estimată ~5,4 mld lei; cel mai solid candidat.'],['Hidroelectrica','Ofertă secundară 5–10%','Estimat ~3,1–6,2 mld lei pentru buget.'],['Romgaz','Ofertă secundară 5–7%','Estimat ~2,2–3,1 mld lei.'],['Transgaz','Ofertă secundară ~5%','Condiționată de evoluția Neptun Deep.'],['Aeroporturi București','IPO propus','Amânat din cauza unui litigiu.'],['Romarm și Uzina Cugir','Posibile IPO-uri 2027–2028','Statul ar păstra controlul.'],['Electrocentrale București, CNAIR, CNI','Lista AMEPIP (11 companii)','Recomandare de pre-listare trimisă Comisiei Europene în martie 2026.']];
+document.getElementById('cands').innerHTML=CANDS.map(c=>`<div class="card cand"><b>${esc(c[0])}</b><span style="color:var(--acc);font-weight:600">${esc(c[1])}</span><br><span>${esc(c[2])}</span></div>`).join('');
+
+/* ---------- Comasări ---------- */
+{const J=(a,b)=>{a=a.split('|');b=b.split('|');return a.filter(x=>b.includes(x)).length/new Set([...a,...b]).size};
+ const sc=(x,y)=>.1*J(x.pf.d,y.pf.d)+.5*J(x.pf.m,y.pf.m)+.4*J(x.pf.f,y.pf.f);
+ const E=C.filter(c=>c.pf&&c.cls!=='MIN'&&c.cls!=='EXIT');const PR=[];
+ for(let i=0;i<E.length;i++)for(let j=i+1;j<E.length;j++)PR.push({a:E[i],b:E[j],s:sc(E[i],E[j])});
+ const VD={R:{n:'Recomandat',c:'#0f8a5f'},A:{n:'De analizat',c:'#d97706'},N:{n:'Nu recomand',c:'#dc2626'},X:{n:'Neevaluat',c:'#64748b'}};
+ const PROP=[
+  {m:['CNAIR','CNIR'],v:'R',t:'O singură companie de drumuri, cu o divizie separată pentru proiectele mari',p:'Cele două au aceeași rețea și același client. Separarea a produs în 2026 un conflict deschis: ministerul a mutat prin ordin cinci proiecte mari la CNIR, CNAIR l-a atacat în instanță, iar Curtea de Apel a suspendat transferul. În același timp, CNAIR cerea sute de angajări, deși pierdea proiecte.',r:'Riscul: o reorganizare în mijlocul unor contracte de autostradă în derulare. Trebuie făcută cu păstrarea echipelor de proiect.'},
+  {m:['CNAB','TSR'],v:'R',t:'Grup național de aeroporturi: Aeroporturi București preia pachetul statului la Timișoara',p:'Aceeași activitate, aceleași autorizări și achiziții. Există un precedent reușit: CNAB a rezultat chiar din fuziunea Otopeni cu Băneasa. Aeroportul Timișoara a trecut pe pierdere în 2024 (−14,4 mil. lei), iar CNAB e una dintre cele mai profitabile companii ale statului.',r:'Mai bine holding decât absorbție, ca fiecare aeroport să-și păstreze bugetul și tarifele. Fondul Proprietatea are 20% la Timișoara și trebuie despăgubit sau inclus.'},
+  {m:['RORX','AVCR','IAR'],v:'A',t:'Grup aerospațial de stat, cu IAR Brașov ca nucleu',p:'Toate trei fac aeronave militare și mentenanță pentru același client, Ministerul Apărării. Romaero e în insolvență, cu plan de reorganizare confirmat de instanță; Avioane Craiova a avut garanția executată de Ministerul Apărării pentru întârzieri la IAR-99. Aerostar Bacău a spus public că un asemenea pachet l-ar putea interesa.',r:'De decis după ce Romaero iese din insolvență. Romaero și IAR sunt listate, iar acționarii minoritari (inclusiv Longshield și Fondul Proprietatea la Romaero) trebuie să aprobe.'},
+  {m:['CEO','CEVJ'],v:'A',t:'O singură companie pentru tranziția de la cărbune',p:'Amândouă produc energie din cărbune extras de ele, cu pierderi, și au de închis grupuri și mine în următorii ani.',r:'CE Oltenia are un plan de restructurare cu ajutor de stat aprobat de Comisia Europeană, iar comasarea l-ar putea pune în pericol. Variantă mai sigură: o companie separată doar pentru unitățile care se închid.'},
+  {m:['CEC','EXIM'],v:'N',t:'CEC Bank și Exim rămân separate',p:'Ambele sunt bănci de stat, dar Exim gestionează în numele statului garanțiile și asigurările pentru export.',r:'O fuziune ar amâna IPO-ul CEC Bank, planificat ca primă listare nouă, și ar amesteca mandatul public al Exim cu banca de retail.'},
+  {m:['SNG','TGN'],v:'N',t:'Romgaz și Transgaz: interzis',p:'Același produs, gazele, dar unul îl extrage și celălalt îl transportă.',r:'Regulile UE cer separarea producției de transportul prin rețea. Ambele sunt și listate.'},
+  {m:['CFR','CFRC'],v:'N',t:'CFR SA și CFR Călători: interzis',p:'Aceeași cale ferată: unul o administrează, celălalt circulă pe ea.',r:'Regulile UE cer ca administratorul de infrastructură să fie independent de operatori, ca să aibă acces egal și operatorii privați. De aceea a fost împărțit SNCFR în 1998.'},
+  {m:['TAROM','CNAB','TSR','ROMATSA'],v:'N',ex:[['CNAB','TSR']],t:'Companie aeriană, aeroporturi și controlul traficului: nu',p:'Toate sunt în aviație, dar au roluri care trebuie să rămână separate.',r:'Un aeroport trebuie să trateze egal toate companiile aeriene, deci nu poate fi în aceeași firmă cu TAROM. ROMATSA e furnizor de navigație aeriană, certificat separat după regulile europene.'},
+  {m:['ATB','UNIF'],v:'N',t:'Antibiotice și Unifarm: nu',p:'Producător și distribuitor de medicamente, adică verigi diferite ale aceluiași lanț.',r:'Antibiotice e listată și profitabilă; comasarea ar transfera pierderile mari ale Unifarm acționarilor ei minoritari.'}];
+ const key=(a,b)=>[a,b].sort().join('|');
+ const P2V={};PROP.forEach((p,i)=>{for(let x=0;x<p.m.length;x++)for(let y=x+1;y<p.m.length;y++){const k=key(p.m[x],p.m[y]);if(p.ex&&p.ex.some(e=>key(e[0],e[1])===k))continue;P2V[k]=i}});
+ const thr=document.getElementById('thr'),thrV=document.getElementById('thrV');
+ function render(){const t=+thr.value/100-.05;thrV.textContent='>'+Math.round(t*100)+'%';
+  const hit=PR.filter(p=>p.s>t+1e-9).sort((a,b)=>b.s-a.s);const cards={},loose=[];
+  hit.forEach(p=>{const i=P2V[key(p.a.id,p.b.id)];if(i==null)loose.push(p);else(cards[i]??=[]).push(p)});
+  const ord=Object.keys(cards).map(Number).sort((a,b)=>'RANX'.indexOf(PROP[a].v)-'RANX'.indexOf(PROP[b].v)||Math.max(...cards[b].map(p=>p.s))-Math.max(...cards[a].map(p=>p.s)));
+  const cnt={R:0,A:0,N:0,X:loose.length};ord.forEach(i=>cnt[PROP[i].v]++);
+  document.getElementById('vsum').innerHTML=`<span class="badge" style="--c:var(--ink)">${hit.length} perechi</span>`+Object.entries(VD).filter(([k])=>cnt[k]).map(([k,v])=>`<span class="badge" style="--c:${v.c}">${cnt[k]} · ${v.n.toLowerCase()}</span>`).join('');
+  const pairRow=p=>`<div class="hb" style="grid-template-columns:minmax(0,1fr) 90px 48px"><span style="font-size:13px">${esc(p.a.n)} + ${esc(p.b.n)}</span><span class="t"><i style="left:0;width:${p.s*100}%;background:${p.s>.5?'var(--acc)':'var(--mute)'}"></i></span><span class="v">${Math.round(p.s*100)}%</span></div>`;
+  document.getElementById('merg').innerHTML=ord.map(i=>{const P=PROP[i],v=VD[P.v],ms=P.m.filter(id=>cards[i].some(p=>p.a.id===id||p.b.id===id));
+   return `<div class="card pad" style="border-top:5px solid ${v.c}"><span class="badge" style="--c:${v.c}">${v.n}</span><h3 style="margin:10px 0 8px">${esc(P.t)}</h3>
+   <div>${ms.map(id=>{const c=byId(id);return `<button class="chip" style="--c:${CLS[c.cls].c}" data-open="${id}"><i class="dot"></i>${esc(c.n)}</button>`}).join('')}</div>
+   <div style="margin:4px 0 10px">${cards[i].map(pairRow).join('')}</div><p style="margin:0 0 8px;font-size:15px">${esc(P.p)}</p><p class="why" style="--c:${v.c};font-size:14px">${esc(P.r)}</p></div>`}).join('')+
+   (loose.length?`<div class="card pad" style="border-top:5px solid ${VD.X.c}"><span class="badge" style="--c:${VD.X.c}">${loose.length} perechi neevaluate</span><h3 style="margin:10px 0 8px">Sub pragul de 50%, apar doar când cobori cursorul</h3>${loose.map(pairRow).join('')}<p class="note">Profil apropiat, dar nu am analizat comasarea lor. Exemple: Transgaz și Conpet (ambele operează conducte), Salrom și Cupru Min (ambele minerit).</p></div>`:'')||'<p class="sub">Nicio pereche peste prag.</p>';}
+ thr.addEventListener('input',render);render();}
+
+/* ---------- Rutare ---------- */
+const V=['statistici','strategice','structura','harta','comasari','bursa'];
+function route(){const v=V.includes(location.hash.slice(1))?location.hash.slice(1):'statistici';
+ document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
+ document.querySelectorAll('nav.tabs a').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))}
+addEventListener('hashchange',route);route();
+}
+</script></body></html>
