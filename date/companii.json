@@ -437,6 +437,8 @@
   "min": "Energie",
   "sec": "Energie (cărbune)",
   "stat": 77.2,
+  "profit": -1.112,
+  "an": "2025",
   "loc": [
    45.04,
    23.27,
@@ -917,8 +919,8 @@
   "min": "Transporturi",
   "sec": "Metrou",
   "stat": 100,
-  "profit": -0.057,
-  "an": "2025 est.",
+  "profit": -0.312,
+  "an": "2025",
   "loc": [
    44.43,
    26.1,

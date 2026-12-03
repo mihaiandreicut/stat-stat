@@ -1,0 +1,1696 @@
+﻿nivel;nr_crt;lista;autoritate_tutelara;judet;cui;denumire;stare;status;caen;sector
+central;1;D;MADR (ADS);;100298;SC ORSER SA;INACTIV;Faliment;0113;Agricultură și pescuit
+central;2;D;MADR (ADS);;197604;SC AGROPIT PITESTI SA;INACTIV;Faliment;0150;Agricultură și pescuit
+central;3;D;MADR (ADS);;201772;NUTREX SA;INACTIV;Lichidare;5121;Transport public și marfă
+central;4;D;MADR (ADS);;212143;POIANA TURDA AGROINDUSTRIALA SA;INACTIV;Faliment;0111;Agricultură și pescuit
+central;5;A+D;MADR (ADS);;229617;ZOOFRUCT BACIU SA;INACTIV;Reorganizare;0125;Agricultură și pescuit
+central;6;D;MADR (ADS);;479729;AVICOLA VOLUNTARI SA;INACTIV;Faliment;0125;Agricultură și pescuit
+central;7;D;MADR (ADS);;479761;SAIC BRAGADIRU SA;INACTIV;Faliment;0150;Agricultură și pescuit
+central;8;A+D;MADR (ADS);;496401;AGROPRODCOM LAZAREA SA;ACTIV;Operativa;0141;Agricultură și pescuit
+central;9;A+D;MADR (ADS);;524277;AGROPRODCOM ODORHEIU SECUIESC SA;ACTIV;Operativa;0162;Agricultură și pescuit
+central;10;D;MADR (ADS);;646606;AGROZOOTEHNICA AUREL VLAICU SA;INACTIV;Faliment;0150;Agricultură și pescuit
+central;11;D;MADR (ADS);;804722;AGROVIMED SA;INACTIV;Dizolvare;0111;Agricultură și pescuit
+central;12;D;MADR (ADS);;892210;SAGRICOM SA;INACTIV;Faliment;0130;Agricultură și pescuit
+central;13;D;MADR (ADS);;1062656;AGROPRODUCT CARAS SEVERIN SA;INACTIV;Dizolvare;4719;Comerț și altele
+central;14;D;MADR (ADS);;1135090;AGROINDUSTRIALA PREJMER SA;INACTIV;Dizolvare;0111;Agricultură și pescuit
+central;15;D;MADR (ADS);;1540661;SC LACOLTIAS-DEVESELU SA;INACTIV;Faliment;0111;Agricultură și pescuit
+central;16;D;MADR (ADS);;1651864;NICORVIN TECUCI SA;INACTIV;Lichidare;0114;Agricultură și pescuit
+central;17;D;MADR (ADS);;1715801;HORTICOLA INEU SA;INACTIV;Lichidare;0130;Agricultură și pescuit
+central;18;D;MADR (ADS);;1719170;AGROINDUSTRIALA NADLAC SA;INACTIV;Faliment;0150;Agricultură și pescuit
+central;19;D;MADR (ADS);;1765460;TRANSILVANIA AIUD SA;INACTIV;Faliment;0130;Agricultură și pescuit
+central;20;D;MADR (ADS);;1766546;BLASIUS-BLAJ SA;INACTIV;Faliment;0161;Agricultură și pescuit
+central;21;D;MADR (ADS);;1772335;AGROINDUSTRIALA PETRESTI SA;INACTIV;Faliment;0130;Agricultură și pescuit
+central;22;D;MADR (ADS);;1815770;SERITIM SA;INACTIV;Lichidare;4675;Comerț și altele
+central;23;D;MADR (ADS);;1851790;AGROINDUSTRIALA AGROGIARM GIARMATA SA;INACTIV;Lichidare;0130;Agricultură și pescuit
+central;24;D;MADR (ADS);;1936993;AGRICOLA MIROSLAVA SA;INACTIV;Lichidare;0130;Agricultură și pescuit
+central;25;D;MADR (ADS);;2364709;AGROINDUSTRIALA DEALU TULCEA SA;INACTIV;Faliment;0111;Agricultură și pescuit
+central;26;D;MADR (ADS);;2430985;SEMLACT SACELE SA;INACTIV;Faliment;0130;Agricultură și pescuit
+central;27;D;MADR (ADS);;3281490;SC AGROZOOTEHNICA SA BLEJESTI;INACTIV;Faliment;0130;Agricultură și pescuit
+central;28;D;MADR (ADS);;5785052;AGROCOMPLEX SA;INACTIV;Faliment;0141;Agricultură și pescuit
+central;29;D;MADR (ADS);;6506326;SOCIETATEA NATIONALA IMBUNATATIRI FUNCIARE SA;INACTIV;Faliment;4291;Drumuri și construcții
+central;30;D;MADR (ADS);;8304870;COMCEREAL SA;INACTIV;Lichidare;5121;Transport public și marfă
+central;31;A+D;MADR (ADS);;9693725;CEREALCOM SA;INACTIV;Reorganizare;5121;Transport public și marfă
+central;32;D;MADR (ADS);;11951958;TOPOLOG AGROPROD SA;INACTIV;Dizolvare;0130;Agricultură și pescuit
+central;33;A+D;ANPA;;1923799;PISCICOLA CALARASI SA;ACTIV;Operativa;0322;Agricultură și pescuit
+central;34;D;AAAS;;175;INFOSISTEM SA;INACTIV;Dizolvare;6202;Media, IT, telecom, poștă
+central;35;A+D;AAAS;;795;CASSTIL SA;INACTIV;Insolventa;7219;Cercetare și inginerie
+central;36;D;AAAS;;850;AVERSA SA;INACTIV;Faliment;2813;Industrie, apărare, minerit
+central;37;D;AAAS;;113433;HORTICOLA SA;INACTIV;Lichidare;8130;Spații verzi, curățenie, întreținere
+central;38;A;AAAS;;360557;EUROTEST SA;ACTIV;Operativa;7219;Cercetare și inginerie
+central;39;D;AAAS;;361358;SC CRIZANTEMA COM SA;INACTIV;Dizolvare;6820;Imobiliare, piețe, parcuri industriale
+central;40;A+D;AAAS;;385446;ICTCM INSTITUTUL DE CERCETARE SI PROIECTARE;INACTIV;Insolventa;7219;Cercetare și inginerie
+central;41;A+D;AAAS;;392745;AGRO HOLDING BUCURESTI SA;INACTIV;Reorganizare;1071;Industrie, apărare, minerit
+central;42;D;AAAS;;478081;DANUBIANA SA;INACTIV;Faliment;2511;Industrie, apărare, minerit
+central;43;D;AAAS;;965796;SC RAFINARIA DARMANESTI SA;INACTIV;Faliment;2320;Drumuri și construcții
+central;44;A+D;AAAS;;1074251;AGROMEC MOLDOVA NOUA SA;ACTIV;Operativa;0161;Agricultură și pescuit
+central;45;D;AAAS;;1116683;NITRAMONIA SA;INACTIV;Faliment;4675;Comerț și altele
+central;46;D;AAAS;;1246519;BICAPA SA;INACTIV;Faliment;2013;Industrie, apărare, minerit
+central;47;D;AAAS;;1287985;SOCIETATEA DE SERVICII INFORMATICE SA GIURGIU;INACTIV;Faliment;6311;Media, IT, telecom, poștă
+central;48;D;AAAS;;1293200;CON PRES SA CREVEDIA MARE;INACTIV;Faliment;4120;Drumuri și construcții
+central;49;A;AAAS;;1384767;COMALEX SA;ACTIV;Operativa;4711;Comerț și altele
+central;50;A+D;AAAS;;1552631;HORTICOLA SA;INACTIV;Insolventa;0130;Agricultură și pescuit
+central;51;D;AAAS;;1558430;COMPANIA DE EXPLOATARE A VAGOANELOR RESTAURANT;INACTIV;Faliment;6820;Imobiliare, piețe, parcuri industriale
+central;52;D;AAAS;;1581009;NETWORK PRESS CONCEPT SA;INACTIV;Faliment;4762;Comerț și altele
+central;53;D;AAAS;;1691915;SC VICTORIA SA;INACTIV;Faliment;2652;Industrie, apărare, minerit
+central;54;D;AAAS;;1806896;SC UNTIM SA;INACTIV;Faliment;1051;Industrie, apărare, minerit
+central;55;D;AAAS;;1818602;SOLVENTUL SA;INACTIV;Faliment;2451;Industrie, apărare, minerit
+central;56;D;AAAS;;1858038;S.C.I.M.U.M. SA;INACTIV;Faliment;2830;Industrie, apărare, minerit
+central;57;D;AAAS;;1885393;PALAS SA;INACTIV;Lichidare;1712;Industrie, apărare, minerit
+central;58;D;AAAS;;1888004;C.N.M.PETROMIN SA;INACTIV;Faliment;5020;Transport public și marfă
+central;59;D;AAAS;;1916090;SC SIDERCA SA;INACTIV;Lichidare;2410;Industrie, apărare, minerit
+central;60;A+D;AAAS;;1928788;PRODAS SA;INACTIV;Reorganizare;4711;Comerț și altele
+central;61;D;AAAS;;1954647;COMTOM TOMESTI SA;INACTIV;Faliment;0146;Agricultură și pescuit
+central;62;A;AAAS;;1960487;TRIMEC SA;ACTIV;Operativa;4120;Drumuri și construcții
+central;63;D;AAAS;;1966374;TEROM SA;INACTIV;Faliment;2060;Industrie, apărare, minerit
+central;64;A+D;AAAS;;1967132;CONSTRUCTII FEROVIARE MOLDOVA SA;INACTIV;Reorganizare;4212;Drumuri și construcții
+central;65;A+D;AAAS;;1973568;RECONS SA;ACTIV;Operativa;4334;Drumuri și construcții
+central;66;D;AAAS;;1995884;SCUDAS SA;INACTIV;Faliment;2573;Industrie, apărare, minerit
+central;67;D;AAAS;;1997400;NECTAR SA;INACTIV;Faliment;1081;Industrie, apărare, minerit
+central;68;D;AAAS;;2060750;LEFRUCART SA;INACTIV;Faliment;4619;Comerț și altele
+central;69;D;AAAS;;2081222;VITI POMICOLA FETESTI SA;INACTIV;Faliment;0130;Agricultură și pescuit
+central;70;D;AAAS;;2351415;MULTIPRODUCT RA;INACTIV;Faliment;3109;Industrie, apărare, minerit
+central;71;D;AAAS;;2377342;INSTITUTUL NATIONAL AL LEMNULUI SA;INACTIV;Faliment;7219;Cercetare și inginerie
+central;72;D;AAAS;;2415810;MUNCA OVIDIU SA;INACTIV;Faliment;1039;Industrie, apărare, minerit
+central;73;D;AAAS;;2421774;DETACAN SA;INACTIV;Faliment;3600;Apă și canalizare
+central;74;D;AAAS;;2441828;UZINA ARDEALUL SA;INACTIV;Faliment;2811;Industrie, apărare, minerit
+central;75;D;AAAS;;2750467;MAREA NEAGRA SA;INACTIV;Lichidare;0311;Agricultură și pescuit
+central;76;D;AAAS;;2763130;1 DECEMBRIE VINTU DE JOS SA;INACTIV;Faliment;1061;Industrie, apărare, minerit
+central;77;D;AAAS;;3271705;INSTITUTUL NATIONAL DE STICLA SA;INACTIV;Faliment;7219;Cercetare și inginerie
+central;78;D;AAAS;;5252912;SC TRANSPORTURI AUTO-IJTL SA;INACTIV;Faliment;4941;Transport public și marfă
+central;79;D;AAAS;;5462698;EXFOR SA;INACTIV;Faliment;1610;Industrie, apărare, minerit
+central;80;D;AAAS;;5622225;SC PIATA DE GROS SA;INACTIV;Faliment;6820;Imobiliare, piețe, parcuri industriale
+central;81;D;AAAS;;5765942;BRAFOR SA;INACTIV;Lichidare;2010;Industrie, apărare, minerit
+central;82;D;AAAS;;5831841;AGROPARTENER BRANESTI SA;INACTIV;Lichidare;0141;Agricultură și pescuit
+central;83;D;AAAS;;7402501;NEACSU PRODCOM SA;INACTIV;Lichidare;4619;Comerț și altele
+central;84;A+D;AAAS;;7638244;SC AGROMEC ICLOD SA;ACTIV;Operativa;0161;Agricultură și pescuit
+central;85;D;AAAS;;8174509;DEZMIR MECANIZARE SA;INACTIV;Lichidare;0130;Agricultură și pescuit
+central;86;D;AAAS;;8174541;SERVAGROMEC IACOBENI SA;INACTIV;Lichidare;0130;Agricultură și pescuit
+central;87;D;AAAS;;8179654;AGROMEC SA HARAU;INACTIV;Lichidare;0141;Agricultură și pescuit
+central;88;D;AAAS;;8180004;AGROMEC CAPRIOARA SA;INACTIV;Lichidare;0161;Agricultură și pescuit
+central;89;D;AAAS;;8180373;AGROMEC SUSAG SA;INACTIV;Lichidare;0161;Agricultură și pescuit
+central;90;D;AAAS;;8180780;AGROSERVICE DUDESTII VECHI SA;INACTIV;Lichidare;0141;Agricultură și pescuit
+central;91;A+D;AAAS;;8181174;AGROMEC UTVIN SA;ACTIV;Operativa;0161;Agricultură și pescuit
+central;92;A+D;AAAS;;8359779;SOCIETATEA DE STRATEGIE PENTRU PIATA DE GROS SRL;ACTIV;Operativa;7320;Comerț și altele
+central;93;D;AAAS;;8894321;AGROMEC LIVADA SA;INACTIV;Lichidare;0130;Agricultură și pescuit
+central;94;D;AAAS;;9891978;VESTFOREX SA;INACTIV;Faliment;0220;Păduri (ocoale silvice)
+central;95;A+D;AAAS;;11369861;ARCADIA 2000 SA;ACTIV;Operativa;4761;Comerț și altele
+central;96;D;AAAS;;11605032;COMBINATUL DE UTILAJ GREU SA;INACTIV;Faliment;2752;Industrie, apărare, minerit
+central;97;A;AAAS;;16695222;RADIOACTIV MINERAL MAGURELE SA;ACTIV;Operativa;7112;Cercetare și inginerie
+central;98;A+D;AAAS;;31029694;ACTIVE CONEXE SA;ACTIV;Operativa;4110;Drumuri și construcții
+central;99;D;AAAS;;31525574;BLUE AIR AVIATION SA;INACTIV;Faliment;5110;Transport public și marfă
+central;100;A;AAAS;;42049948;AIRLINE INVEST SA;INACTIV;Insolventa;6420;Financiar
+central;101;A;AAAS;;42585016;AURORA ENGINEERING SRL;ACTIV;Operativa;7022;Comerț și altele
+central;102;A;AAAS;;42790517;BLUE AIR TECHNIC SRL;ACTIV;Operativa;3316;Industrie, apărare, minerit
+central;103;A;AAAS;;44741456;BYTEFLUENCY SRL;ACTIV;Operativa;5829;Media, IT, telecom, poștă
+central;104;A+D;BNR;;361242;IMPRIMERIA BANCII NATIONALE A ROMANIEI RA;ACTIV;Operativa;1812;Industrie, apărare, minerit
+central;105;A+D;BNR;;427304;MONETARIA STATULUI RA;ACTIV;Operativa;3211;Industrie, apărare, minerit
+central;106;A;CD;;427282;MONITORUL OFICIAL RA;ACTIV;Operativa;1811;Industrie, apărare, minerit
+central;107;D;CD - TVR;;15312892;SC TVR MEDIA SRL;INACTIV;Faliment;5814;Media, IT, telecom, poștă
+central;108;A+D;MADR;;371378;INCD PENTRU IMBUNATATIRI FUNCIARE ISPIF;ACTIV;Operativa;7219;Cercetare și inginerie
+central;109;A+D;MADR;;21854235;INCDIF ISPIF BUCURESTI;ACTIV;Operativa;7219;Cercetare și inginerie
+central;110;A+D;MADR;;40379770;SOCIETATEA NATIONALA CASA ROMANA DE COMERT AGROALI;ACTIV;Operativa;4621;Comerț și altele
+central;111;A+D;MApN;;472771;COMPANIA NATIONALA ROMTEHNICA SA;ACTIV;Operativa;4614;Comerț și altele
+central;112;D;MApN;;28980435;RO-ARMYCATERING SA;INACTIV;Dizolvare;5610;Sport, cultură, turism, agrement
+central;113;A+D;MApN;;29136150;RO-ARMYSECURITY SA;ACTIV;Operativa;8010;Pază și protecție
+central;114;A+D;MEDC;;930;INCD PENTRU MECATRONICA SI TEHNICA MASURARII;ACTIV;Operativa;7219;Cercetare și inginerie
+central;115;A+D;MEDC;;1154;INCD PENTRU MICROTEHNOLOGIE IMT BUCURESTI;ACTIV;Operativa;7219;Cercetare și inginerie
+central;116;A+D;MEDC;;201802;INSTITUTUL DE CERCETARI BIOLOGICE CLUJ;ACTIV;Operativa;7219;Cercetare și inginerie
+central;117;A;MEDAT;;427410;COMPANIA NATIONALA POSTA ROMANA SA;ACTIV;Operativa;5310;Media, IT, telecom, poștă
+central;118;A+D;MEDC;;434670;INCD AEROSPATIALA ELIE CARAFOLI INCAS;ACTIV;Operativa;7219;Cercetare și inginerie
+central;119;A+D;MEDC;;445238;INCD TURBOMOTOARE COMOTI;ACTIV;Operativa;7219;Cercetare și inginerie
+central;120;D;MEDAT;;1095637;ICPROA SA;INACTIV;Faliment;7112;Cercetare și inginerie
+central;121;A;MEDC;;1558391;INCD PENTRU PROTECTIA MUNCII DARABONT;ACTIV;Operativa;7219;Cercetare și inginerie
+central;122;A+D;MEDC;;1581793;INSTITUTUL GEOLOGIC AL ROMANIEI;ACTIV;Operativa;7219;Cercetare și inginerie
+central;123;A;MEDC;;1869096;INCDM GRIGORE ANTIPA CONSTANTA;ACTIV;Operativa;7219;Cercetare și inginerie
+central;124;A;MEDC;;2538104;ICSI RAMNICU VALCEA;ACTIV;Operativa;7219;Cercetare și inginerie
+central;125;A+D;MEDC;;2627996;ICECHIM BUCURESTI;ACTIV;Operativa;7219;Cercetare și inginerie
+central;126;A;MEDC;;2646378;INCDDD DELTA DUNARII TULCEA;ACTIV;Operativa;7219;Cercetare și inginerie
+central;127;A+D;MEDC;;2664676;INSEMEX PETROSANI;ACTIV;Operativa;7219;Cercetare și inginerie
+central;128;A+D;MEDC;;2788151;IMNR;ACTIV;Operativa;7219;Cercetare și inginerie
+central;129;A;MEDC;;2795310;INMA;ACTIV;Operativa;7219;Cercetare și inginerie
+central;130;A+D;MEDC;;3008580;ICCF BUCURESTI;ACTIV;Operativa;7219;Cercetare și inginerie
+central;131;A;MEDC;;3041226;ISIM TIMISOARA;ACTIV;Operativa;7219;Cercetare și inginerie
+central;132;A+D;MEDC;;3193984;IPCUP PLOIESTI;ACTIV;Operativa;7219;Cercetare și inginerie
+central;133;A+D;MEDC;;3268360;ECOIND;ACTIV;Operativa;7219;Cercetare și inginerie
+central;134;A+D;MEDC;;3321234;IFIN-HH;ACTIV;Operativa;7219;Cercetare și inginerie
+central;135;A+D;MEDC;;3324060;INCD PENTRU STIINTE BIOLOGICE;ACTIV;Operativa;7219;Cercetare și inginerie
+central;136;A;MEDC;;3871599;ICMET CRAIOVA;ACTIV;Operativa;7219;Cercetare și inginerie
+central;137;A;MEDAT;;4282451;INCERTRANS SA;ACTIV;Operativa;7219;Cercetare și inginerie
+central;138;A+D;MEDC;;5194978;GEOECOMAR;ACTIV;Operativa;7219;Cercetare și inginerie
+central;139;A+D;MEDC;;5495458;INCDFP RA;ACTIV;Operativa;7219;Cercetare și inginerie
+central;140;A;MEDC;;5640892;IFT IASI;ACTIV;Operativa;7219;Cercetare și inginerie
+central;141;A+D;MEDC;;9052135;INFLPR RA;ACTIV;Operativa;7219;Cercetare și inginerie
+central;142;A;MEDC;;9068280;INCD PENTRU FIZICA MATERIALELOR BUCURESTI RA;ACTIV;Operativa;7219;Cercetare și inginerie
+central;143;A;MEDC;;9113623;INOE 2000 INCD;ACTIV;Operativa;7219;Cercetare și inginerie
+central;144;A;MEDC;;9311329;INCDTP BUCURESTI;ACTIV;Operativa;7219;Cercetare și inginerie
+central;145;A+D;MEDC;;9364218;INCEMC TIMISOARA;ACTIV;Operativa;7219;Cercetare și inginerie
+central;146;A+D;MEDAT;;10881986;SOCIETATEA NATIONALA DE RADIOCOMUNICATII SA;ACTIV;Operativa;6120;Media, IT, telecom, poștă
+central;147;A+D;MEDC;;12654670;INCDT BUCURESTI;ACTIV;Operativa;7220;Cercetare și inginerie
+central;148;A;MEDC;;13221445;INCDTIM;ACTIV;Operativa;7219;Cercetare și inginerie
+central;149;A;MEDC;;13827850;ICPE CA BUCURESTI;ACTIV;Operativa;7219;Cercetare și inginerie
+central;150;A+D;MEDC;;13828251;INSTITUTUL VICTOR BABES;ACTIV;Operativa;7219;Cercetare și inginerie
+central;151;A+D;MEDC;;15576142;ICPMRR BUCURESTI;ACTIV;Operativa;7219;Cercetare și inginerie
+central;152;A+D;MEDAT;;16184414;ROMFILATELIA SA;ACTIV;Operativa;5819;Media, IT, telecom, poștă
+central;153;A;MEDC;;17606320;INSTITUTUL DE CERCETARI BIOLOGICE IASI;ACTIV;Operativa;7211;Cercetare și inginerie
+central;154;A+D;MEDC;;18107639;ICPA BUCURESTI;ACTIV;Operativa;7219;Cercetare și inginerie
+central;155;A;MEDC;;18897481;IBNA BALOTESTI;ACTIV;Operativa;7219;Cercetare și inginerie
+central;156;A;MEDC;;18923009;INCDCSZ BRASOV;ACTIV;Operativa;7219;Cercetare și inginerie
+central;157;A;MEDC;;20302550;INCD AGRICOLA FUNDULEA;ACTIV;Operativa;7219;Cercetare și inginerie
+central;158;A+D;MEDC;;26752660;URBAN-INCERC;ACTIV;Operativa;7219;Cercetare și inginerie
+central;159;A+D;MEDC;;27285465;IBA BUCURESTI;ACTIV;Operativa;7219;Cercetare și inginerie
+central;160;A+D;MEDC;;28521106;INSTITUTUL DE STIINTE SPATIALE INFLPR;ACTIV;Operativa;7219;Cercetare și inginerie
+central;161;A+D;MEDC;;29213856;AEROSPACE SERVICES SRL;ACTIV;Operativa;7112;Cercetare și inginerie
+central;162;A;MEDC;;34638446;INCDS MARIN DRACEA;ACTIV;Operativa;7219;Cercetare și inginerie
+central;163;A;MEDC;;34938931;INCD PENTRU PROTECTIA MEDIULUI;ACTIV;Operativa;7219;Cercetare și inginerie
+central;164;D;MEDC;;13904308;SC CERTINDECO SRL;ACTIV;Operativa;7120;Cercetare și inginerie
+central;165;A+D;MC;;338819;STUDIOUL CINEMATOGRAFIC ANIMAFILM SA;ACTIV;Operativa;5911;Media, IT, telecom, poștă
+central;166;A+D;MC;;2351458;ROMANIAFILM RA;INACTIV;Insolventa;5914;Media, IT, telecom, poștă
+central;167;A;MC;;11648971;COMPANIA NATIONALA A IMPRIMERIILOR CORESI SA;INACTIV;Reorganizare;1812;Industrie, apărare, minerit
+central;168;A+D;MDLPA;;14273221;COMPANIA NATIONALA DE INVESTITII CNI SA;ACTIV;Operativa;4110;Drumuri și construcții
+central;169;A;MEDAT;;340312;IOR SA;ACTIV;Operativa;2670;Industrie, apărare, minerit
+central;170;A+D;MEDAT;;457747;IPROCHIM SA;ACTIV;Operativa;7112;Cercetare și inginerie
+central;171;A+D;MEDAT;;459853;INSTITUTUL DE CERCETARI METALURGICE SA;ACTIV;Operativa;7219;Cercetare și inginerie
+central;172;A+D;MEDAT;;938970;ROMARM UZINA AUTOMECANICA MORENI SA;ACTIV;Operativa;3040;Industrie, apărare, minerit
+central;173;D;MEDAT;;1127933;PREDEAL SA;INACTIV;Faliment;7911;Sport, cultură, turism, agrement
+central;174;A+D;MEDAT;;1132930;IAR SA;ACTIV;Operativa;3030;Industrie, apărare, minerit
+central;175;D;MEDAT;;1475261;SC OLTCHIM SA;INACTIV;Faliment;2014;Industrie, apărare, minerit
+central;176;A+D;MEDAT;;1576401;ROMAERO SA;INACTIV;Insolventa;3030;Industrie, apărare, minerit
+central;177;A;MEDAT;;1590040;SOCIETATEA NATIONALA A APELOR MINERALE SA;ACTIV;Operativa;0899;Industrie, apărare, minerit
+central;178;A;MEDAT;;1590430;SOCIETATEA NATIONALA A SARII SA;ACTIV;Operativa;0893;Industrie, apărare, minerit
+central;179;A+D;MEDAT;;1769224;ROMARM UZINA MECANICA CUGIR SA;ACTIV;Operativa;2540;Industrie, apărare, minerit
+central;180;D;MEDAT;;1773080;MINVEST DEVA FILIALA ZLATMIN SA;INACTIV;Dizolvare;1320;Industrie, apărare, minerit
+central;181;D;MEDAT;;1869339;LITORAL SA;INACTIV;Lichidare;7911;Sport, cultură, turism, agrement
+central;182;A+D;MEDAT;;1890659;MAMAIA SA;ACTIV;Operativa;5520;Sport, cultură, turism, agrement
+central;183;A;MEDAT;;2117946;MINVEST SA;ACTIV;Operativa;0729;Industrie, apărare, minerit
+central;184;D;MEDAT;;2206334;ROMPLUMB SA;INACTIV;Faliment;2443;Industrie, apărare, minerit
+central;185;A+D;MEDAT;;2326144;AVIOANE CRAIOVA SA;ACTIV;Operativa;3030;Industrie, apărare, minerit
+central;186;A;MEDAT;;2413593;SANTIERUL NAVAL 2 MAI SA;ACTIV;Operativa;8299;Imobiliare, piețe, parcuri industriale
+central;187;A+D;MEDAT;;2423562;NEPTUN-OLIMP SA;ACTIV;Operativa;5510;Sport, cultură, turism, agrement
+central;188;A+D;MEDAT;;2978636;ROMARM UZINA MECANICA MIJA SA;ACTIV;Operativa;2540;Industrie, apărare, minerit
+central;189;A+D;MEDAT;;3180070;ROMARM UZINA PRODUSE SPECIALE DRAGOMIRESTI SA;ACTIV;Operativa;2540;Industrie, apărare, minerit
+central;190;A+D;MEDAT;;4330648;MINVEST ROSIA MONTANA ROSIAMIN SA;ACTIV;Operativa;0729;Industrie, apărare, minerit
+central;191;D;MEDAT;;4330737;MINVEST DEVA ARIESMIN BAIA DE ARIES SA;INACTIV;Dizolvare;1320;Industrie, apărare, minerit
+central;192;A;MEDAT;;9115330;DAMEN SHIPYARDS MANGALIA SA;INACTIV;Insolventa;3011;Industrie, apărare, minerit
+central;193;A+D;MEDAT;;10349521;COMPANIA NATIONALA REMIN SA;INACTIV;Insolventa;0729;Industrie, apărare, minerit
+central;194;A;MEDAT;;11551757;CUPRU MIN SA ABRUD;ACTIV;Operativa;0729;Industrie, apărare, minerit
+central;195;D;MEDAT;;11932018;MOLDOMIN SA;INACTIV;Dizolvare;0729;Industrie, apărare, minerit
+central;196;A;MEDAT;;11945506;SOCIETATEA NATIONALA PLAFAR SA;ACTIV;Operativa;1083;Industrie, apărare, minerit
+central;197;A;MEDAT;;12397185;COMPANIA NATIONALA LOTERIA ROMANA SA;ACTIV;Operativa;9200;Sport, cultură, turism, agrement
+central;198;D;MEDAT;;13416684;CARMEN SILVA 2000 SA;INACTIV;Faliment;5510;Sport, cultură, turism, agrement
+central;199;A;MEDAT;;13554423;COMPANIA NATIONALA ROMARM SA;ACTIV;Operativa;2540;Industrie, apărare, minerit
+central;200;A;MEDAT;;13652413;SOCIETATEA TOHAN SA;ACTIV;Operativa;2540;Industrie, apărare, minerit
+central;201;A;MEDAT;;13741804;UZINA MECANICA PLOPENI SA;ACTIV;Operativa;2540;Industrie, apărare, minerit
+central;202;A+D;MEDAT;;13945863;ROMARM CARFIL SA;ACTIV;Operativa;2540;Industrie, apărare, minerit
+central;203;D;MEDAT;;14271549;MINVEST CERTEJ SA;INACTIV;Lichidare;0729;Industrie, apărare, minerit
+central;204;A;MEDAT;;14322197;SOCIETATEA BAITA SA;ACTIV;Operativa;0729;Industrie, apărare, minerit
+central;205;A+D;MEDAT;;14325290;SANTIERUL NAVAL MANGALIA SA;ACTIV;Operativa;3315;Industrie, apărare, minerit
+central;206;A+D;MEDAT;;14361269;ELECTROMECANICA PLOIESTI SA;ACTIV;Operativa;2540;Industrie, apărare, minerit
+central;207;A+D;MEDAT;;14366231;ARSENAL-RESITA SA;ACTIV;Operativa;2540;Industrie, apărare, minerit
+central;208;A;MEDAT;;14373832;UZINA MECANICA SADU SA;ACTIV;Operativa;2540;Industrie, apărare, minerit
+central;209;A+D;MEDAT;;14423850;ROMARM UZINA MECANICA BUCURESTI SA;ACTIV;Operativa;2540;Industrie, apărare, minerit
+central;210;A+D;MEDAT;;14469423;PIROCHIM VICTORIA SA;ACTIV;Operativa;2051;Industrie, apărare, minerit
+central;211;A+D;MEDAT;;14531223;ROMARM METROM SA;ACTIV;Operativa;2540;Industrie, apărare, minerit
+central;212;D;MEDAT;;14578714;ROMARM UZINA PRODUSE SPECIALE FAGARAS SA;INACTIV;Faliment;2051;Industrie, apărare, minerit
+central;213;D;MEDAT;;14725610;MINBUCOVINA SA;INACTIV;Dizolvare;1310;Industrie, apărare, minerit
+central;214;A+D;MEDAT;;14923006;CONVERSMIN SA;ACTIV;Operativa;0990;Industrie, apărare, minerit
+central;215;A;MEDAT;;15551423;TELEGONDOLA-MAMAIA SRL;ACTIV;Operativa;5110;Transport public și marfă
+central;216;A+D;MEDAT;;15657042;UZINA MECANICA ORASTIE SA;ACTIV;Operativa;2540;Industrie, apărare, minerit
+central;217;D;MEDAT;;15973541;SANEVIT 2003 SA;INACTIV;Dizolvare;3250;Industrie, apărare, minerit
+central;218;A;MEDAT;;16368506;ROMARM FABRICA DE ARME CUGIR SA;ACTIV;Operativa;2540;Industrie, apărare, minerit
+central;219;D;MEDAT;;16827706;CONSTRUCTII AERONAUTICE SA;INACTIV;Faliment;3030;Industrie, apărare, minerit
+central;220;A+D;MEDAT;;18844495;ECONORD SA BAIA MARE;ACTIV;Operativa;4311;Drumuri și construcții
+central;221;A+D;MEDAT;;21727401;FABRICA DE PULBERI SA;ACTIV;Operativa;2051;Industrie, apărare, minerit
+central;222;A;MEDAT;;24979799;CENTRUL NATIONAL DE INVATAMANT TURISTIC SA;ACTIV;Operativa;8559;Comerț și altele
+central;223;A+D;MEDAT;;32387844;MINVEST ROSIA MONTANA SA;ACTIV;Operativa;0990;Industrie, apărare, minerit
+central;224;A+D;MEDC;;1589983;EDITURA DIDACTICA SI PEDAGOGICA SA;ACTIV;Operativa;5811;Media, IT, telecom, poștă
+central;225;D;MEDC;;31094552;SC UPIT NOUA GENERATIE SRL;ACTIV;Operativa;7022;Comerț și altele
+central;226;D;MEDC;;34393974;SC VICTOR BABES MED SRL;ACTIV;Operativa;4773;Comerț și altele
+central;227;D;MEDC;;128418;SC SOCIETATEA DE SERVICII IN INFORMATICA SSI PITESTI SA;ACTIV;Operativa;6311;Media, IT, telecom, poștă
+central;228;A;MENERG;;1350020;CONPET SA;ACTIV;Operativa;4950;Energie, gaze, combustibil
+central;229;A;MENERG;;2410163;OIL TERMINAL SA;ACTIV;Operativa;5224;Porturi, aeroporturi, parcări
+central;230;D;MENERG;;9993340;SOCIETATEA NATIONALA A CARBUNELUI SA;INACTIV;Faliment;4311;Drumuri și construcții
+central;231;D;MENERG;;9994965;SOC PENTRU INCHIDEREA CONSERVAREA MINELOR SA;INACTIV;Dizolvare;8299;Imobiliare, piețe, parcuri industriale
+central;232;A+D;MENERG;;10254529;COMPANIA NATIONALA A URANIULUI SA;INACTIV;Insolventa;0721;Industrie, apărare, minerit
+central;233;A;MENERG;;10874881;NUCLEARELECTRICA SA;ACTIV;Operativa;3511;Energie, gaze, combustibil
+central;234;D;MENERG;;10882752;REGIA AUTONOMA PENTRU ACTIVITATI NUCLEARE RA;INACTIV;Faliment;2013;Industrie, apărare, minerit
+central;235;A;MENERG;;13267213;HIDROELECTRICA SA;ACTIV;Operativa;3511;Energie, gaze, combustibil
+central;236;D;MENERG;;13293638;TERMOELECTRICA SA;INACTIV;Lichidare;3511;Energie, gaze, combustibil
+central;237;A;MENERG;;14056826;SOCIETATEA NATIONALA DE GAZE NATURALE ROMGAZ SA;ACTIV;Operativa;0620;Energie, gaze, combustibil
+central;238;A+D;MENERG;;14325363;MIDIA GREEN ENERGY SA;ACTIV;Operativa;3511;Energie, gaze, combustibil
+central;239;D;MENERG;;14512353;PETROTRANS SA;INACTIV;Faliment;4950;Energie, gaze, combustibil
+central;240;A;MENERG;;14521289;UNITATEA DE EXECUTIE FORAJE MOTRU SA;INACTIV;Reorganizare;4313;Drumuri și construcții
+central;241;A;MENERG;;14814475;MEDSERV MIN SA;ACTIV;Operativa;8690;Sănătate
+central;242;A+D;MENERG;;14814483;MINPREST SERV SA;ACTIV;Operativa;8425;Pază și protecție
+central;243;A+D;MENERG;;15189596;ELECTROCENTRALE BUCURESTI SA;ACTIV;Operativa;3511;Energie, gaze, combustibil
+central;244;A+D;MENERG;;25344972;ENERGONUCLEAR SA;ACTIV;Operativa;7112;Cercetare și inginerie
+central;245;A;MENERG;;27787860;CNCIR SA;ACTIV;Operativa;7120;Cercetare și inginerie
+central;246;A;MENERG;;30267310;SOCIETATEA COMPLEXUL ENERGETIC OLTENIA SA;ACTIV;Operativa;3511;Energie, gaze, combustibil
+central;247;D;MENERG;;30855230;SOCIETATEA COMPLEXUL ENERGETIC HUNEDOARA SA;INACTIV;Faliment;3511;Energie, gaze, combustibil
+central;248;A+D;MENERG;;30859649;SOCIETATEA COMPLEXUL ENERGETIC VALEA JIULUI SA;ACTIV;Operativa;3511;Energie, gaze, combustibil
+central;249;A+D;MENERG;;31028788;ELECTROCENTRALE GRUP SA;ACTIV;Operativa;3511;Energie, gaze, combustibil
+central;250;A;MENERG;;32097794;SOCIETATEA DE SERVICII HIDROENERGETICE HIDROSERV SA;ACTIV;Operativa;3511;Energie, gaze, combustibil
+central;251;A+D;MENERG;;32306920;REGIA AUTONOMA TEHNOLOGII PENTRU ENERGIA NUCLEARA RATEN;ACTIV;Operativa;7219;Cercetare și inginerie
+central;252;A+D;MENERG;;33134190;SOCIETATEA DE ADMINISTRARE A PARTICIPATIILOR IN ENERGIE SA;ACTIV;Operativa;7022;Comerț și altele
+central;253;A+D;MENERG;;33636420;ELECTROCENTRALE CONSTANTA SA;INACTIV;Insolventa;3511;Energie, gaze, combustibil
+central;254;A;MENERG;;34915261;SNGN ROMGAZ DEPOGAZ PLOIESTI SRL;ACTIV;Operativa;0910;Energie, gaze, combustibil
+central;255;A;MENERG;;40817209;TITAN POWER SA;ACTIV;Operativa;3511;Energie, gaze, combustibil
+central;256;A;MENERG;;44958790;FABRICA DE PRELUCRARE A CONCENTRATELOR DE URANIU FELDIOARA SRL;ACTIV;Operativa;2446;Industrie, apărare, minerit
+central;257;A;MENERG;;45374854;NUCLEARELECTRICA SERV SRL;ACTIV;Operativa;7830;Comerț și altele
+central;258;A;MENERG;;46943133;SOCIETATEA ELECTROCENTRALE CRAIOVA SA;INACTIV;Insolventa;3511;Energie, gaze, combustibil
+central;259;A;MENERG;;48790613;CCGT POWER ISALNITA SA;ACTIV;Operativa;3511;Energie, gaze, combustibil
+central;260;A;MENERG;;49594720;UZINA DE CONSTRUCTII MASINI HIDROENERGETICE UCMH SRL;ACTIV;Operativa;2811;Industrie, apărare, minerit
+central;261;A+D;MMFTSS;;1573170;BIROUL DE TURISM PENTRU TINERET SA;ACTIV;Operativa;5510;Sport, cultură, turism, agrement
+central;262;A+D;MMFTSS;;4475150;B.T.T. PERLA COSTINESTIULUI SA;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+central;263;A;MF;;2779625;COMPANIA NATIONALA IMPRIMERIA NATIONALA SA;ACTIV;Operativa;1812;Industrie, apărare, minerit
+central;264;C;MF;;5439903;FONDUL DE GARANTARE A CREDITULUI RURAL IFN SA;ACTIV;Operativa;6492;Financiar
+central;265;C;MF;;14367083;FONDUL NATIONAL DE GARANTARE A CREDITELOR IMM SA IFN;ACTIV;Operativa;6492;Financiar
+central;266;A;MMAP;;1590120;REGIA NATIONALA A PADURILOR ROMSILVA RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+central;267;A;MMAP;;11672708;ADMINISTRATIA NATIONALA DE METEOROLOGIE RA;ACTIV;Operativa;7490;Cercetare și inginerie
+central;268;A;MMAP;;18856244;EXPLOATARE SISTEM ZONAL PRAHOVA SA;ACTIV;Operativa;3600;Apă și canalizare
+central;269;A+D;MMAP;;25543282;RNP ROMSILVA ADMIN PN MUNTII MACINULUI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+central;270;A+D;MMAP;;25614391;RNP ROMSILVA ADMIN PN CALIMANI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+central;271;A+D;MMAP;;25615427;RNP ROMSILVA ADMIN PN PIATRA CRAIULUI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+central;272;A+D;MMAP;;25618733;RNP ROMSILVA ADMIN PN CHEILE BICAZULUI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+central;273;A+D;MMAP;;25629716;RNP ROMSILVA ADMIN PN PUTNA-VRANCEA RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+central;274;A+D;MMAP;;25631538;RNP ROMSILVA ADMIN PN COZIA RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+central;275;A+D;MMAP;;25636012;RNP ROMSILVA ADMIN PN BUCEGI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+central;276;A+D;MMAP;;25641582;RNP ROMSILVA ADMIN PN PORTILE DE FIER RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+central;277;A+D;MMAP;;25645525;RNP ROMSILVA ADMIN PN LUNCA MURESULUI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+central;278;A+D;MMAP;;25645770;RNP ROMSILVA ADMIN PN VANATORI NEAMT RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+central;279;A+D;MMAP;;25646725;RNP ROMSILVA ADMIN PN BALTA MICA A BRAILEI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+central;280;A+D;MMAP;;25649420;RNP ROMSILVA ADMIN PN BUILA-VANTURARITA RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+central;281;A;MMAP;;25655839;RNP ROMSILVA ADMIN PN SEMENIC CHEILE CARASULUI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+central;282;A;MMAP;;25655847;RNP ROMSILVA ADMIN PN DOMOGLED VALEA CERNEI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+central;283;A;MMAP;;25655855;RNP ROMSILVA ADMIN PN CHEILE NEREI BEUSNITA RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+central;284;A;MMAP;;25658983;RNP ROMSILVA ADMIN PN GRADISTEA MUNCELULUI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+central;285;A+D;MMAP;;25667302;RNP ROMSILVA ADMIN PN COMANA RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+central;286;A+D;MMAP;;25680395;ROMSILVA ADMIN PN DEFILEUL JIULUI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+central;287;A;MMAP;;25697630;RNP ROMSILVA ADMIN PN RETEZAT RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+central;288;A+D;MMAP;;25713883;RNP ROMSILVA ADMIN PN MUNTII RODNEI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+central;289;A+D;MMAP;;25741956;RNP ROMSILVA ADMIN PN APUSENI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+central;290;A+D;MMAP;;25743884;RNP ROMSILVA ADMIN PN MUNTII MARAMURESULUI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+central;291;A;MMAP;;25799370;ROMSILVA MUZEUL CINEGETIC AL CARPATILOR POSADA RA;ACTIV;Operativa;9102;Sport, cultură, turism, agrement
+central;292;A;MMAP;;41228341;ROMSILVA DIRECTIA CRESTERE CABALINELOR RA;ACTIV;Operativa;0143;Agricultură și pescuit
+central;293;A+D;MMFTSS;;9254436;INCSMPS;ACTIV;Operativa;7220;Cercetare și inginerie
+central;294;A;MMFTSS;;15619634;TBRCM SA;ACTIV;Operativa;5510;Sport, cultură, turism, agrement
+central;295;A;MS;;1973096;ANTIBIOTICE SA;ACTIV;Operativa;2110;Industrie, apărare, minerit
+central;296;A+D;MS;;11653560;COMPANIA NATIONALA UNIFARM SA;ACTIV;Operativa;4646;Comerț și altele
+central;297;A+D;MTI;;472577;SOCIETATEA NATIONALA A CAILOR FERATE ROMANE RA;INACTIV;Insolvabilitate;6920;Comerț și altele
+central;298;A;MTI;;1284717;ADMINISTRATIA PORTURILOR DUNARII FLUVIALE SA;ACTIV;Operativa;5222;Porturi, aeroporturi, parcări
+central;299;A;MTI;;1589932;ROMATSA RA;ACTIV;Operativa;5223;Porturi, aeroporturi, parcări
+central;300;A;MTI;;1590236;REGISTRUL AUTO ROMAN RA;ACTIV;Operativa;7120;Cercetare și inginerie
+central;301;A+D;MTI;;1644670;RA ADMINISTRATIA FLUVIALA A DUNARII DE JOS GALATI;ACTIV;Operativa;5222;Porturi, aeroporturi, parcări
+central;302;A;MTI;;5205651;AUTORITATEA AERONAUTICA CIVILA ROMANA RA;ACTIV;Operativa;5223;Porturi, aeroporturi, parcări
+central;303;A;MTI;;9825567;ROFERSPED SA;ACTIV;Operativa;4920;Transport public și marfă
+central;304;A+D;MTI;;11054529;COMPANIA NATIONALA DE CAI FERATE CFR SA;ACTIV;Operativa;5221;Porturi, aeroporturi, parcări
+central;305;A;MTI;;11054537;SOCIETATEA NATIONALA CFR MARFA SA;ACTIV;Operativa;4920;Transport public și marfă
+central;306;A+D;MTI;;11054545;SOCIETATEA NATIONALA CFR CALATORI SA;ACTIV;Operativa;4910;Transport public și marfă
+central;307;A+D;MTI;;11059950;SOCIETATEA DE ADMINISTRARE ACTIVE FEROVIARE SA;INACTIV;Insolventa;5221;Porturi, aeroporturi, parcări
+central;308;A+D;MTI;;11062831;ADMINISTRATIA PORTURILOR MARITIME SA CONSTANTA;ACTIV;Operativa;5222;Porturi, aeroporturi, parcări
+central;309;A+D;MTI;;11087755;ADMINISTRATIA CANALELOR NAVIGABILE SA;ACTIV;Operativa;5222;Porturi, aeroporturi, parcări
+central;310;D;MTI;;11121156;COMPANIA NATIONALA DE RADIOCOMUNICATII NAVALE RADIONAV SA;INACTIV;Dizolvare;6190;Media, IT, telecom, poștă
+central;311;A;MTI;;11178217;AEROPORTUL INTERNATIONAL TIMISOARA SA;ACTIV;Operativa;5223;Porturi, aeroporturi, parcări
+central;312;A+D;MTI;;11212645;AEROPORTUL INTERNATIONAL MIHAIL KOGALNICEANU SA;ACTIV;Operativa;5223;Porturi, aeroporturi, parcări
+central;313;A;MTI;;11776466;ADMINISTRATIA PORTURILOR DUNARII MARITIME SA;ACTIV;Operativa;5222;Porturi, aeroporturi, parcări
+central;314;A+D;MTI;;13863739;METROREX SA;ACTIV;Operativa;4931;Transport public și marfă
+central;315;A;MTI;;14257595;SOCIETATEA DE REPARATII LOCOMOTIVE CFR SCRL BRASOV SA;ACTIV;Operativa;3317;Industrie, apărare, minerit
+central;316;A;MTI;;14893410;GRUP EXPLOATARE SI INTRETINERE PALAT CFR SA;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+central;317;A;MTI;;14966210;INFORMATICA FEROVIARA SA;ACTIV;Operativa;6201;Media, IT, telecom, poștă
+central;318;A;MTI;;52608516;TAROM TEHNIC SRL;ACTIV;Operativa;3316;Industrie, apărare, minerit
+central;319;D;MTI;;16004513;SOCIETATEA FEROVIARA DE TURISM SFT CFR SA;INACTIV;Faliment;4910;Transport public și marfă
+central;320;A+D;MTI;;16054368;COMPANIA NATIONALA DE ADMINISTRARE A INFRASTRUCTURII RUTIERE SA;ACTIV;Operativa;8413;Administrație și servicii publice
+central;321;A;MTI;;16828396;ELECTRIFICARE CFR SA;ACTIV;Operativa;3513;Energie, gaze, combustibil
+central;322;A;MTI;;26490194;COMPANIA NATIONALA AEROPORTURI BUCURESTI SA;ACTIV;Operativa;5223;Porturi, aeroporturi, parcări
+central;323;A+D;MTI;;36727850;COMPANIA NATIONALA DE INVESTITII RUTIERE SA;ACTIV;Operativa;4211;Drumuri și construcții
+central;324;A+D;MTI;;39669478;RA ADMINISTRATIA CANALULUI NAVIGABIL BEGA TIMIS;ACTIV;Operativa;5222;Porturi, aeroporturi, parcări
+central;325;A;MTI;;50826310;CARPATICA FEROVIAR ROMANIA SA;ACTIV;Operativa;4920;Transport public și marfă
+central;326;A;SGG;;2351555;ADMINISTRATIA PATRIMONIULUI PROTOCOLULUI DE STAT RA;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+central;327;A;SGG;;2785503;INSTITUTUL NATIONAL DE CERCETARE DEZVOLTARE IN INFORMATICA ICI;ACTIV;Operativa;7219;Cercetare și inginerie
+central;328;A;SGG;;13068733;SOCIETATEA NATIONALA DE TRANSPORT GAZE NATURALE TRANSGAZ SA;ACTIV;Operativa;4950;Energie, gaze, combustibil
+central;329;A;SGG;;50346389;TRANSPORT ROMANIA HIDROGEN SRL;ACTIV;Intrerupere temporara;4950;Energie, gaze, combustibil
+central;330;A;SGG;;13278352;OPERATORUL PIETEI DE ENERGIE OPCOM SA;ACTIV;Operativa;6611;Financiar
+central;331;A;SGG;;13328043;COMPANIA NATIONALA TRANSELECTRICA SA;ACTIV;Operativa;3512;Energie, gaze, combustibil
+central;332;A;SGG;;14232728;SOCIETATEA SMART SA;ACTIV;Operativa;3314;Industrie, apărare, minerit
+central;333;A;SGG;;15061510;SOCIETATEA TELETRANS SA;ACTIV;Operativa;6110;Media, IT, telecom, poștă
+central;334;A;SRI;;7061781;RASIROM RA;ACTIV;Operativa;4321;Drumuri și construcții
+local;1;B;AB;Alba;27277152;SALUBRITATE APUSENI SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;2;B;AB;Alba;16041457;OCOLUL SILVIC SEBES RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;3;B;AB;Alba;46843479;TRANSPORT PUBLIC SEBES SRL;ACTIV;Operativa;4931;Transport public și marfă
+local;4;B+D;AB;Alba;18761454;REGIA AUTONOMA OCOLUL SILVIC VALEA SEBESULUI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;5;B;AB;Alba;43411026;ROUA ARDEALULUI LUNCA MURESULUI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;6;B+D;AB;Alba;4331392;DRUMURI SI PODURI LOCALE ALBA SA;ACTIV;Operativa;4211;Drumuri și construcții
+local;7;B;AB;Alba;48465159;MEDICAL BAILE SARATE SRL;ACTIV;Operativa;8622;Sănătate
+local;8;B;AB;Alba;14963620;PARCUL INDUSTRIAL CUGIR SA;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;9;B;AB;Alba;46589673;BAZA DE TRATAMENT SI AGREMENT BAILE SARATE OCNA MURES SA;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;10;B;AB;Alba;21238103;POSAGA EXTRACT SRL;ACTIV;Operativa;0220;Păduri (ocoale silvice)
+local;11;B;AB;Alba;16181981;OCOLUL SILVIC SAPCEA CUGIR RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;12;B+D;AB;Alba;1755482;APA-CTTA SA;ACTIV;Operativa;3600;Apă și canalizare
+local;13;B;AB;Alba;27267116;ECO MONTAN APUSENI SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;14;B;AR;Arad;41439802;SELEUSEANA SRL;ACTIV;Operativa;3521;Energie, gaze, combustibil
+local;15;B+D;AR;Arad;43388543;LUNCA CIGHERULUI-TAUT SRL;ACTIV;Operativa;9319;Sport, cultură, turism, agrement
+local;16;B+D;AR;Arad;25742641;REGIA PUBLICA LOCALA OCOLUL SILVIC ZARANDUL RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;17;B;AR;Arad;5799643;TERMO-CONSTRUCT SA;ACTIV;Operativa;3600;Apă și canalizare
+local;18;B+D;AR;Arad;21995366;AEROSEB COMPANY SRL;ACTIV;Intrerupere temporara;5223;Porturi, aeroporturi, parcări
+local;19;B+D;AR;Arad;27394322;ECO INEU PHARE 2004 SA;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;20;B+D;AR;Arad;36474781;GOSPODARIA SICULANA SRL;ACTIV;Operativa;4312;Drumuri și construcții
+local;21;B;AR;Arad;21731216;REGIA PUBLICA LOCALA OCOLUL SILVIC VALEA MURESULUI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;22;B+D;AR;Arad;28683361;ECO LIPOVA SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;23;B;AR;Arad;38762071;COMPANIA DE APA CRIS SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;24;B+D;AR;Arad;33717053;GRANI LINE-TRANS SRL;ACTIV;Operativa;4939;Transport public și marfă
+local;25;B+D;AR;Arad;30809136;SELECTIV SOC COLECTARE SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;26;B;AR;Arad;44550847;INDUSTRIAL PARK ZERIND WEST SRL;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;27;B+D;AR;Arad;27360656;SERVICII GOSPODARIRE APATEU SRL;ACTIV;Operativa;8122;Spații verzi, curățenie, întreținere
+local;28;B;AR;Arad;34296440;REGIO INTEGRAL SA;ACTIV;Operativa;9329;Sport, cultură, turism, agrement
+local;29;B+D;AR;Arad;36577612;COM FEL CONSTRUCT SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;30;B;AR;Arad;43115420;URBI-SERV PECICA SA;ACTIV;Operativa;4120;Drumuri și construcții
+local;31;B+D;AR;Arad;1680258;GOSPODARIREA COMUNALA ARAD SA;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;32;B;AR;Arad;8145406;TIRGURI OBOARE SI PIETE SA;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;33;B+D;AR;Arad;8189348;RECONS SA;ACTIV;Operativa;4120;Drumuri și construcții
+local;34;B+D;AR;Arad;26176052;CET HIDROCARBURI SA;ACTIV;Operativa;3511;Energie, gaze, combustibil
+local;35;B+D;AR;Arad;5752187;AEROPORTUL ARAD SA;ACTIV;Operativa;5223;Porturi, aeroporturi, parcări
+local;36;B;AR;Arad;11961641;REGIA AUTONOMA ADMINISTRATIA ZONEI LIBERE CURTICI ARAD RA;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;37;B+D;AR;Arad;33850202;PREST COM SANTANA PAVAJ SRL;ACTIV;Operativa;2361;Drumuri și construcții
+local;38;B+D;AR;Arad;38779014;PIETRARUL CODRU MOMA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;39;B;AR;Arad;37913990;GOSPODARIREA COMUNALA ARCHIS SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;40;B;AR;Arad;25538820;OCOLUL SILVIC DUMBRAVA RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;41;B+D;AR;Arad;27241930;AMBIENTAL SERVICE CERMEI SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;42;B+D;AR;Arad;31629001;HERBA AMBIENT CERMEI SRL;ACTIV;Operativa;8129;Spații verzi, curățenie, întreținere
+local;43;B+D;AR;Arad;41239820;EDILITAR GOSPODAR CERMEI SRL;ACTIV;Operativa;9311;Sport, cultură, turism, agrement
+local;44;B;AR;Arad;1683483;COMPANIA DE APA ARAD SA;ACTIV;Operativa;3600;Apă și canalizare
+local;45;B;AR;Arad;1708600;COMPANIA DE TRANSPORT PUBLIC SA;ACTIV;Operativa;4931;Transport public și marfă
+local;46;B;AG;Argeș;11339135;AQUATERM AG 98 SA;ACTIV;Operativa;3600;Apă și canalizare
+local;47;B+D;AG;Argeș;27300824;SALUBRITATE PUBLICA URBANA CURTEA DE ARGES SRL;ACTIV;Operativa;8129;Spații verzi, curățenie, întreținere
+local;48;B;AG;Argeș;39313313;APA-CANAL CIOFRINGENI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;49;B+D;AG;Argeș;43067861;SERVICIUL ADMINISTRAREA PATRIMONIULUI COMUNEI VALEA IASULUI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;50;B;AG;Argeș;38945001;SERVICII EDILITARE BALILESTI SRL;ACTIV;Operativa;3522;Energie, gaze, combustibil
+local;51;B;AG;Argeș;46093326;SERVICII EDILITARE BEREVOESTI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;52;B;AG;Argeș;11339178;EDILUL CGA SA;ACTIV;Operativa;3600;Apă și canalizare
+local;53;B+D;AG;Argeș;27280123;PIETE-SERVICII COMUNITARE MUSCEL SRL;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;54;B+D;AG;Argeș;39651551;EDILUL APA CETATENI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;55;B+D;AG;Argeș;27486132;UTILITATI APA-CANAL RUCAR 2010 SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;56;B;AG;Argeș;42907464;SERVICII UTILITARE MIHAESTI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;57;B;AG;Argeș;38636359;APA SERV TOP STALPENI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;58;B+D;AG;Argeș;30798240;EDILITAR MARACINENI SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;59;B;AG;Argeș;14001286;ADMINISTRARE SI EXPLOATARE A PATRIMONIULUI SI SERVICIILOR DE UTILITATI PUBLICE ARGES SA;ACTIV;Operativa;3600;Apă și canalizare
+local;60;B+D;AG;Argeș;27457340;REGIA DE ADMINISTRARE A DOMENIULUI PUBLIC SI PRIVAT AL JUDETULUI ARGES RA;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;61;B+D;AG;Argeș;27648587;REGIA AUTONOMA JUDETEANA DE DRUMURI ARGES RA;ACTIV;Operativa;4211;Drumuri și construcții
+local;62;B+D;AG;Argeș;28708334;JUD PAZA SI ORDINE AG SRL;ACTIV;Operativa;8010;Pază și protecție
+local;63;B;AG;Argeș;13008995;PUBLITRANS 2000 SA;ACTIV;Operativa;4931;Transport public și marfă
+local;64;B;AG;Argeș;13009001;APA-CANAL 2000 SA;ACTIV;Operativa;3600;Apă și canalizare
+local;65;B;AG;Argeș;13031718;SALUBRITATE 2000 SA;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;66;B;AG;Argeș;27374805;TERMO CALOR CONFORT SA;ACTIV;Operativa;3530;Termoficare
+local;67;B+D;AG;Argeș;27393335;SALPITFLOR GREEN SA;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;68;B+D;AG;Argeș;27280093;SERVICII EDILITARE PENTRU COMUNITATE MIOVENI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;69;B+D;AG;Argeș;39656451;SERVICII GENERALE MIOVENI SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;70;B;AG;Argeș;40832470;SERVICIUL EDILITAR COTMEANA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;71;B;AG;Argeș;40816530;EDILITARE BOTENI MUSCEL SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;72;B;AG;Argeș;41943680;APA-CANAL VALEA DOAMNEI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;73;B;AG;Argeș;32938986;SERVICIUL PUBLIC DE ALIMENTARE CU APA DOBRESTI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;74;B+D;AG;Argeș;27739200;EDILTOP APA-CANAL ROCIU 2010 SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;75;B+D;AG;Argeș;27414292;EDIL EXPERT PUBLISERV SUSENI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;76;B;AG;Argeș;29387348;EUROSERV PUB DRAGANU SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;77;B;AG;Argeș;27237026;APA SALUBRITATE CANAL SI DECONTAMINARE PRIBOIENI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;78;B;AG;Argeș;35694983;APA SERV CONCEPT LEORDENI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;79;B;AG;Argeș;27404850;APA RATESTI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;80;B;AG;Argeș;36600936;SERVICIU PUBLIC APA CANAL BOTESTI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;81;B+D;AG;Argeș;25463531;HCB CONSTRUCT INVESTMENT SRL;ACTIV;Operativa;4299;Drumuri și construcții
+local;82;B;AG;Argeș;43863269;EDILITARE VLADESTI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;83;B+D;AG;Argeș;43905224;EDILTOP APA-CANAL RECEA 2021 SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;84;B;AG;Argeș;45303500;APA CANAL 2021 IZVORU SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;85;B;AG;Argeș;43543671;ADMINSERV NUCSOARA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;86;B;AG;Argeș;44773253;APA CANAL SLOBOZIA 2021 SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;87;B;AG;Argeș;47410678;PREST APA-CANAL BOGATI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;88;B;AG;Argeș;44603720;APA-CANAL DAMBOVICIOARA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;89;B+D;AG;Argeș;44440364;EDIL CALINESTI APA CANAL 2021 SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;90;B;AG;Argeș;46845925;EDIL PUB CL 2022 SRL;ACTIV;Operativa;5610;Sport, cultură, turism, agrement
+local;91;B;AG;Argeș;44487928;SERVICIUL DE APA 2021 NEGRASI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;92;B+D;AG;Argeș;43633782;APA CANAL VULTURESTI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;93;B+D;BC;Bacău;17004546;REGIA PUBLICA LOCALA OCOLUL SILVIC GHIMESFAGET RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;94;B;BC;Bacău;33620670;THERMOENERGY GROUP SA;ACTIV;Operativa;3530;Termoficare
+local;95;B+D;BC;Bacău;16652035;UTIL PRESTSERV SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;96;B;BC;Bacău;27278646;APASERV SALUBRIZARE SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;97;B;BC;Bacău;10158084;TRANSPORT PUBLIC SA;ACTIV;Operativa;4931;Transport public și marfă
+local;98;B+D;BC;Bacău;27273142;COMPANIA DE UTILITATI PUBLICE TIRGU OCNA SA;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;99;B;BC;Bacău;38244550;UTIL CONSECA SRL;ACTIV;Operativa;4321;Drumuri și construcții
+local;100;B;BC;Bacău;15904533;PARC INDUSTRIAL HIT SA;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;101;B+D;BC;Bacău;27231643;DOMENIU PUBLIC SI PRIVAT ONESTI SA;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;102;B+D;BC;Bacău;27273126;ECO VALEA MUNTELUI SA;ACTIV;Intrerupere temporara;3811;Salubritate și deșeuri
+local;103;B;BC;Bacău;27864203;APA SERV TROTUS SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;104;B;BC;Bacău;39878377;ECO VALEA MUNTELUI UTILITATI PUBLICE SA;ACTIV;Intrerupere temporara;3811;Salubritate și deșeuri
+local;105;B+D;BC;Bacău;31057287;PRIM PODU SRL;ACTIV;Intrerupere temporara;3600;Apă și canalizare
+local;106;B;BC;Bacău;4278841;AEROPORTUL INTERNATIONAL GEORGE ENESCU BACAU RA;ACTIV;Operativa;5223;Porturi, aeroporturi, parcări
+local;107;B;BC;Bacău;27429315;COMPANIA REGIONALA DE APA BACAU SA;ACTIV;Operativa;3600;Apă și canalizare
+local;108;B+D;BH;Bihor;32166150;PRIMDRAGA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;109;B;BH;Bihor;54760;COMPANIA DE APA ORADEA SA;ACTIV;Operativa;3600;Apă și canalizare
+local;110;B;BH;Bihor;63483;ORADEA TRANSPORT LOCAL SA;ACTIV;Operativa;4931;Transport public și marfă
+local;111;B+D;BH;Bihor;7997507;ADMINISTRATIA DOMENIULUI PUBLIC SA;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;112;B+D;BH;Bihor;24734055;AGENTIA DE DEZVOLTARE LOCALA ORADEA;NECUNOSCUT;NECUNOSCUT;;Comerț și altele
+local;113;B;BH;Bihor;31952982;TERMOFICARE ORADEA S.A.;ACTIV;Operativa;3530;Termoficare
+local;114;B+D;BH;Bihor;45091220;AIR ORADEA S.A.;ACTIV;Operativa;5110;Transport public și marfă
+local;115;B+D;BH;Bihor;73452;REGIA AUTONOMA AEROPORTUL ORADEA;ACTIV;Operativa;5223;Porturi, aeroporturi, parcări
+local;116;B+D;BH;Bihor;22003997;PAZA SI PROTECTIE BIHOR SRL;ACTIV;Operativa;8010;Pază și protecție
+local;117;B+D;BH;Bihor;39494457;PARC STIINTIFIC SI TEHNOLOGIC BIHOR;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;118;B;BH;Bihor;8334634;SALUBRI SA;ACTIV;Operativa;3600;Apă și canalizare
+local;119;B;BH;Bihor;11121504;ORADEA EXPRES HOTEL SRL;ACTIV;Operativa;5510;Sport, cultură, turism, agrement
+local;120;B;BH;Bihor;27221372;APA CANAL NORD VEST S.A.;ACTIV;Operativa;3600;Apă și canalizare
+local;121;B+D;BH;Bihor;27221380;TRANS PREST SERV BORS SA;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;122;B;BH;Bihor;44277063;APA CANAL BORS S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;123;B;BH;Bihor;42980686;CRISIUS CONS S.R.L.;ACTIV;Operativa;4120;Drumuri și construcții
+local;124;B;BH;Bihor;48233370;DOMENIILE LUGAS S.R.L.;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;125;B+D;BH;Bihor;33944501;CONSTRUCTORUL LUGASU DE JOS SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;126;B+D;BH;Bihor;38634242;HUTA OBEC S.R.L.;ACTIV;Operativa;8110;Spații verzi, curățenie, întreținere
+local;127;B;BH;Bihor;36101120;GOSPODARUL PUBLIC SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;128;B+D;BH;Bihor;39180829;PRIMAPEMED S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;129;B;BH;Bihor;7401263;SOLCETA SA;ACTIV;Operativa;3600;Apă și canalizare
+local;130;B+D;BH;Bihor;28510530;CENTRUL MEDICAL SANATATEA PENTRU TOTI;ACTIV;Operativa;8622;Sănătate
+local;131;B+D;BH;Bihor;27892769;CETATEA KORNIS SRL;ACTIV;Operativa;4312;Drumuri și construcții
+local;132;B+D;BH;Bihor;29112754;BRIJANA COM SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;133;B;BH;Bihor;39538022;APA-CANAL BUNTESTI S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;134;B+D;BH;Bihor;31151542;SPERANTA REMETEA SRL;ACTIV;Operativa;0240;Păduri (ocoale silvice)
+local;135;B;BH;Bihor;32249329;REMAPA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;136;B;BH;Bihor;48648024;DEZVOLTAREA SI ADMINISTRAREA PATRIMONIU;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;137;B+D;BH;Bihor;28973713;GENERAL EDILITAR CONSTRUCT SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;138;B+D;BH;Bihor;40720892;SPAS CONSTRUCT REABILITARE TERMICA;ACTIV;Operativa;4120;Drumuri și construcții
+local;139;B;BH;Bihor;7713630;PAL IULIU SRL;ACTIV;Operativa;5610;Sport, cultură, turism, agrement
+local;140;B+D;BH;Bihor;29595527;SERVICII PUBLICE, AGREMENT SI SALUBRI;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;141;B+D;BH;Bihor;30859584;VALSALUB SRL;ACTIV;Operativa;4931;Transport public și marfă
+local;142;B;BH;Bihor;38049842;AQUA CURATELE SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;143;B+D;BH;Bihor;28095744;LOCAL PREST SERV ASTILEU SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;144;B;BH;Bihor;34963676;OCOLUL SILVIC LAZARENI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;145;B+D;BH;Bihor;28470100;SERVICII PENTRU COMUNITATE NUCET SRL;ACTIV;Operativa;3700;Apă și canalizare
+local;146;B+D;BH;Bihor;38028777;HIDRORETELE SRL;ACTIV;Intrerupere temporara;3600;Apă și canalizare
+local;147;B;BH;Bihor;12331610;LOCADIN SA;ACTIV;Operativa;4941;Transport public și marfă
+local;148;B;BH;Bihor;35359890;APATET NATURA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;149;B+D;BH;Bihor;17023629;OCOLUL SILVIC BRATCUTA RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;150;B;BH;Bihor;45771692;APA CANAL BRATCA S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;151;B;BH;Bihor;44220440;APA CANAL TARCAIA S.R.L.;ACTIV;Operativa;3700;Apă și canalizare
+local;152;B+D;BH;Bihor;39765521;APA CANAL VADU CRISULUI S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;153;B;BH;Bihor;37052459;APA-CANAL SUNCUIUS SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;154;B;BH;Bihor;24994977;SERVICIUL PUBLIC DE INTERES COMUNAL TAU;ACTIV;Operativa;3600;Apă și canalizare
+local;155;B;BH;Bihor;8274621;ADMINISTRATIA DOMENIULUI PUBLIC BEIUS SA;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;156;B;BH;Bihor;18019510;OCOLUL SILVIC CODRII BEIUSULUI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;157;B+D;BH;Bihor;36749130;ADMINISTRATIA DOMENIULUI PUBLIC SANTANDREI;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;158;B+D;BH;Bihor;11584282;GOSPODARIRE COMUNALA TINCA SA;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;159;B+D;BH;Bihor;33935490;PREST SERV DIOSIG S.R.L.;ACTIV;Operativa;4120;Drumuri și construcții
+local;160;B+D;BH;Bihor;42926890;GOSPODARIRE COMUNALA BIHARIA S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;161;B+D;BH;Bihor;27965160;COMUNALE CRISTIOR SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;162;B+D;BH;Bihor;34865210;AQUA VALEA IADULUI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;163;B+D;BH;Bihor;21737529;GOSPODARIRE COMUNALA COCIUBA MARE SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;164;B;BH;Bihor;24296893;OCOLUL SILVIC CRISUL VARATEC RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;165;B+D;BH;Bihor;27779140;CODRU LUNCA SRL;ACTIV;Operativa;0220;Păduri (ocoale silvice)
+local;166;B;BH;Bihor;41146390;KOHAN VASCAU S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;167;B+D;BH;Bihor;27354450;SERVICIUL PUBLIC ORASUL VASCAU SRL;ACTIV;Operativa;8010;Pază și protecție
+local;168;B+D;BH;Bihor;31151518;IZBUCUL CARPINET SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;169;B+D;BH;Bihor;36806945;APA CANAL DERNA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;170;B+D;BH;Bihor;32419318;ECOCHISLAZ SRL;ACTIV;Intrerupere temporara;3811;Salubritate și deșeuri
+local;171;B;BH;Bihor;35998419;VAMOSLAZ TRAVEL SA;ACTIV;Operativa;9329;Sport, cultură, turism, agrement
+local;172;B+D;BH;Bihor;39968496;APA - CANAL POPESTI S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;173;B;BH;Bihor;43873467;SOCIETATEA DE ADMINISTRARE A DOMENIULU;ACTIV;Operativa;4120;Drumuri și construcții
+local;174;B;BH;Bihor;43731101;GOSPODARUL HOLOD S.R.L.;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;175;B+D;BH;Bihor;28962463;APA CANAL BALC SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;176;B;BH;Bihor;26371584;POIANA ROSIA SRL;ACTIV;Operativa;0220;Păduri (ocoale silvice)
+local;177;B;BH;Bihor;16907635;OCOLUL SILVIC CODRII CAMARII RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;178;B;BH;Bihor;38103160;SALUBRITATE DOBRESTI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;179;B;BN;Bistrița-Năsăud;16067546;OCOLUL SILVIC CORMAIA ANIES RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;180;B+D;BN;Bistrița-Năsăud;25336481;OCOLUL SILVIC TIHUTA-COLIBITA RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;181;B;BN;Bistrița-Năsăud;27924739;OCOLUL SILVIC COMUNAL JOSENII BIRGAULUI;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;182;B;BN;Bistrița-Năsăud;39317056;REGIA PUBLICA LOCALA OCOLUL SILVIC BISTR;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;183;B;BN;Bistrița-Năsăud;32740988;PROTECTIE SI PAZA BISTRITA-NASAUD SRL;ACTIV;Operativa;8010;Pază și protecție
+local;184;B;BN;Bistrița-Năsăud;25742072;OCOLUL SILVIC AL MUNICIPIULUI BISTRITA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;185;B+D;BN;Bistrița-Năsăud;30735390;BUSINESS PARK BISTRITA SUD SRL;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;186;B+D;BN;Bistrița-Năsăud;31547777;LOCAL SERV NASAUD SRL;ACTIV;Operativa;8129;Spații verzi, curățenie, întreținere
+local;187;B;BN;Bistrița-Năsăud;39145325;OCOLUL SILVIC TIHA BIRGAULUI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;188;B;BN;Bistrița-Năsăud;52447010;SERVICII EDILITARE RODNA;ACTIV;Operativa;4931;Transport public și marfă
+local;189;B;BN;Bistrița-Năsăud;52025369;AQUA SIEUT S.R.L.;ACTIV;Operativa;3599;Energie, gaze, combustibil
+local;190;B;BN;Bistrița-Năsăud;48505121;GOSPODARIRE RURALA MAGURA POIANA S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;191;B;BN;Bistrița-Năsăud;25472076;OCOLUL SILVIC COMUNAL ROMULI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;192;B;BN;Bistrița-Năsăud;25327840;OCOLUL SILVIC COMUNAL TELCIU RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;193;B;BN;Bistrița-Năsăud;17429946;OCOLUL SILVIC MAIERU RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;194;B+D;BN;Bistrița-Năsăud;41144445;TRANSPORT PUBLIC URBAN BECLEAN SRL;ACTIV;Operativa;4931;Transport public și marfă
+local;195;B;BN;Bistrița-Năsăud;51797662;PARC SPECIALIZARE INTELIGENTA BECLEAN;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;196;B;BN;Bistrița-Năsăud;25725314;REGIA AUTONOMA OCOLUL SILVIC VALEA SIEULUI;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;197;B;BN;Bistrița-Năsăud;25492677;OCOLUL SILVIC PLAIURILE HENIULUI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;198;B;BN;Bistrița-Năsăud;566787;AQUABIS SA;ACTIV;Operativa;3600;Apă și canalizare
+local;199;B;BN;Bistrița-Năsăud;32521937;RA OCOLUL SILVIC IZVORUL SOMESULUI MARE;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;200;B+D;BT;Botoșani;24440734;LOCAL SERVICII SRL;ACTIV;Operativa;4211;Drumuri și construcții
+local;201;B+D;BT;Botoșani;38612376;GOSPODARIE COMUNALA UNISERV S.R.L.;ACTIV;Operativa;3700;Apă și canalizare
+local;202;B;BT;Botoșani;10863041;ELTRANS SA;ACTIV;Operativa;4931;Transport public și marfă
+local;203;B+D;BT;Botoșani;10863076;URBAN SERV SA;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;204;B;BT;Botoșani;10863084;LOCATIVA SA;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;205;B+D;BT;Botoșani;26892574;MODERN CALOR SA;ACTIV;Operativa;3530;Termoficare
+local;206;B;BT;Botoșani;26161230;NOVA APASERV SA;ACTIV;Operativa;3600;Apă și canalizare
+local;207;B+D;BT;Botoșani;17094034;ORIZONTURI NOI SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;208;B+D;BT;Botoșani;32247646;GOSPODARIE COMUNALA LUNCA BASEULUI SRL;ACTIV;Operativa;0150;Agricultură și pescuit
+local;209;B+D;BT;Botoșani;27456085;SERVICII PUBLICE LOCALE SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;210;B+D;BT;Botoșani;37737746;GOSPODARII CORLATENI SRL;ACTIV;Operativa;0322;Agricultură și pescuit
+local;211;B;BT;Botoșani;32865035;GOSPODARIA COMUNALA COSULA SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;212;B;BR;Brăila;6088916;ADMINISTRATIA ZONEI LIBERE BRAILA RA;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;213;B;BR;Brăila;7179966;COMPANIA DE UTILITATI PUBLICE DUNAREA SA;ACTIV;Operativa;3600;Apă și canalizare
+local;214;B+D;BR;Brăila;10597853;BRAICAR SA;ACTIV;Operativa;4931;Transport public și marfă
+local;215;B;BR;Brăila;10625635;ECO SA;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;216;B;BR;Brăila;27338691;ADMINISTRATIA PIETELOR SI TARGURILOR SA;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;217;B;BR;Brăila;34567639;CIOCILE SERVICII ECOLOGIZARE SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;218;B+D;BR;Brăila;34567655;SES IGIENA CIOCILE SRL;ACTIV;Operativa;9602;Sport, cultură, turism, agrement
+local;219;B;BR;Brăila;32106264;SERVICII DE UTILITATE PUBLICA JIRLAU SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;220;B+D;BR;Brăila;37372887;SALUBRIZARE SI GOSPODARIE CAZASU SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;221;B;BR;Brăila;45238844;AMENAJARE SI INTRETINERE COMUNALA MAXINENI;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;222;B;BV;Brașov;18856511;REGIA PUBLICA LOCALA A PADURILOR SACELE;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;223;B;BV;Brașov;15786039;CARFIL INDUSTRIAL PARC SA;ACTIV;Operativa;8299;Imobiliare, piețe, parcuri industriale
+local;224;B+D;BV;Brașov;15786047;METROM INDUSTRIAL PARC SA;ACTIV;Operativa;8299;Imobiliare, piețe, parcuri industriale
+local;225;B+D;BV;Brașov;41940179;AEROPORTUL INTERNATIONAL BRASOV-GHIMBAV;ACTIV;Operativa;5223;Porturi, aeroporturi, parcări
+local;226;B;BV;Brașov;1107650;RIAL SRL;INACTIV;Insolventa;6832;Imobiliare, piețe, parcuri industriale
+local;227;B;BV;Brașov;48507190;DISTRIBUTIE APA BRAN S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;228;B;BV;Brașov;17730816;REGIA PUBLICA LOCALA A PADURILOR KRONSTADT;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;229;B+D;BV;Brașov;27272953;TETKRON SRL;ACTIV;Operativa;4322;Drumuri și construcții
+local;230;B+D;BV;Brașov;14891753;SALCO SERV SA;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;231;B;BV;Brașov;18478122;NITROPARC SRL;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;232;B;BV;Brașov;29759816;PIETE, TARGURI SI OBOARE FAGARAS SRL;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;233;B+D;BV;Brașov;28112594;ECOSAL RE-LI-VO SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;234;B+D;BV;Brașov;17023866;SERCPREST SRL;ACTIV;Intrerupere temporara;8121;Spații verzi, curățenie, întreținere
+local;235;B;BV;Brașov;26798225;RURAL-SAL SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;236;B+D;BV;Brașov;16683066;SERVICII MANDREANA SRL;ACTIV;Intrerupere temporara;8121;Spații verzi, curățenie, întreținere
+local;237;B;BV;Brașov;26284950;REGIA PUBLICA LOCALA OCOLUL SILVIC PADURILE;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;238;B;BV;Brașov;9922624;GOSCOM CETATEA RASNOV SA;ACTIV;Operativa;3600;Apă și canalizare
+local;239;B;BV;Brașov;17373721;OCOLUL SILVIC AL ORASULUI RASNOV RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;240;B;BV;Brașov;33928409;ASALTUL CETATII SRL;ACTIV;Operativa;4931;Transport public și marfă
+local;241;B;BV;Brașov;28285129;SERVICIUL PUBLIC RUPEA SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;242;B;BV;Brașov;22225284;REGIA PUBLICA LOCALA OCOLUL SILVIC PADURILE;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;243;B+D;BV;Brașov;24455930;CINCU TEIS SRL;ACTIV;Intrerupere temporara;8299;Imobiliare, piețe, parcuri industriale
+local;244;B;BV;Brașov;34497533;LOCAL CINCU SRL;ACTIV;Operativa;8299;Imobiliare, piețe, parcuri industriale
+local;245;B+D;BV;Brașov;28424073;AROMAPA SERV SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;246;B+D;BV;Brașov;20762885;VICTORIA PARC INDUSTRIAL SRL;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;247;B+D;BV;Brașov;29445066;ECOSISTEM VICTORIA SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;248;B;BV;Brașov;7933821;ALTITUDINEA 1040 PREDEAL SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;249;B;BV;Brașov;19113639;REGIA PUBLICA LOCALA A PADURILOR PIATRA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;250;B;BV;Brașov;32061553;COMPANIA DE SERVICII PUBLICE ZARNESTI SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;251;B;BV;Brașov;45463226;PARC INDUSTRIAL U.A.T. ZARNESTI S.R.L.;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;252;B;BV;Brașov;25302454;REGIA PUBLICA LOCALA OCOLUL SILVIC PADUREA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;253;B;BV;Brașov;15464254;HIDRO-SAL COM SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;254;B;BV;Brașov;28046318;UTILITATI PUBLICE BRAN SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;255;B+D;BV;Brașov;18311875;VAB 5004 SRL;ACTIV;Intrerupere temporara;4619;Comerț și altele
+local;256;B+D;BV;Brașov;36403969;ECO-SERV HALCHIU SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;257;B+D;BV;Brașov;36103929;MARIENBURG SCUP SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;258;B;BV;Brașov;17484436;DOROBEIUL SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;259;B;BV;Brașov;23389463;REGIA PUBLICA LOCALA OCOLUL SILVIC BUCEGI;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;260;B;BV;Brașov;17420548;OCOLUL SILVIC CODRII CETATILOR RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;261;B;BV;Brașov;38596092;GOSPODARIRE COMUNALA DUMBRAVA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;262;B;BV;Brașov;18333164;OCOLUL SILVIC CIUCAS RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;263;B;BV;Brașov;36920906;TARLUNGENI SERVICII APE SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;264;B+D;BV;Brașov;39493303;CLB TRANSRUT S.R.L.;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;265;B;BV;Brașov;43510453;CLB TRANS S.R.L.;ACTIV;Operativa;4931;Transport public și marfă
+local;266;B;BV;Brașov;30350806;REGIA PUBLICA LOCALA A PADURILOR MAIERUS RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;267;B+D;BV;Brașov;31362639;PRESTARI SERVICII CATA SRL;ACTIV;Operativa;8110;Spații verzi, curățenie, întreținere
+local;268;B;BV;Brașov;23550461;REGIA PUBLICA LOCALA A PADURILOR STEJARUL;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;269;B+D;BV;Brașov;31042391;SERVICII COMUNALE JIBERT SRL;ACTIV;Operativa;4312;Drumuri și construcții
+local;270;B;BV;Brașov;31710504;SERVICII PUBLICE SAMBETEANA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;271;B;BV;Brașov;17447489;SERVICII DRAGUSANA SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;272;B+D;BV;Brașov;1096128;COMPANIA APA BRASOV SA;ACTIV;Operativa;3600;Apă și canalizare
+local;273;B;BV;Brașov;1102556;RATBV S.A.;ACTIV;Operativa;4931;Transport public și marfă
+local;274;B;BV;Brașov;16976481;SERVICII DE GOSPODARIRE MAGURA CODLEI SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;275;B+D;B;București;41268559;COMPANIA MUNICIPALA ENERGETICA SERVICII;ACTIV;Operativa;4322;Drumuri și construcții
+local;276;B+D;B;București;1589886;SOCIETATEA DE TRANSPORT BUCURESTI STB S.A.;ACTIV;Operativa;4931;Transport public și marfă
+local;277;B;B;București;11573879;SERVICE CICLOP SA;ACTIV;Operativa;4520;Comerț și altele
+local;278;B+D;B;București;37764910;COMPANIA MUNICIPALA IMOBILIARA BUCURESTI;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;279;B;B;București;37832101;COMPANIA MUNICIPALA MANAGEMENTUL TRAFICULUI;ACTIV;Operativa;4321;Drumuri și construcții
+local;280;B;B;București;37832144;COMPANIA MUNICIPALA ILUMINAT PUBLIC BUCURESTI;ACTIV;Operativa;4321;Drumuri și construcții
+local;281;B;B;București;37832152;COMPANIA MUNICIPALA PARKING BUCURESTI S.A.;ACTIV;Operativa;5221;Porturi, aeroporturi, parcări
+local;282;B+D;B;București;37992692;TRUSTUL DE CLADIRI METROPOLITANE BUCURESTI;ACTIV;Operativa;7111;Cercetare și inginerie
+local;283;B;B;București;41886070;CENTRUL DE SANATATE STB S.A.;ACTIV;Operativa;8622;Sănătate
+local;284;B;B;București;14665500;TOTUL VERDE. S.A.;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;285;B;B;București;47995505;CENTRUL DE INOVARE SI PROIECTARE URBANA;ACTIV;Operativa;7111;Cercetare și inginerie
+local;286;B+D;B;București;10020943;ADMINISTRAREA DOMENIULUI PUBLIC BUCURESTI;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;287;B+D;B;București;31012790;ADMINISTRARE ACTIVE SECTOR 3 SRL;ACTIV;Operativa;2361;Drumuri și construcții
+local;288;B;B;București;37409960;ALGORITHM RESIDENTIAL S3 SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;289;B+D;B;București;37714360;ALGORITHM CONSTRUCTII S3 SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;290;B+D;B;București;37804020;SD3 - SALUBRITATE SI DESZAPEZIRE S3 SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;291;B;B;București;38189005;INTERNET SI TEHNOLOGIE S3 SRL;ACTIV;Operativa;6203;Media, IT, telecom, poștă
+local;292;B+D;B;București;27515874;AMENAJARE EDILITARA S5 S.A.;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;293;B+D;B;București;42049115;INFRASTRUCTURA S5 S.A.;ACTIV;Operativa;4211;Drumuri și construcții
+local;294;B+D;B;București;42049930;SALUBRIZARE SECTOR 5 S.A.;ACTIV;Operativa;3821;Salubritate și deșeuri
+local;295;B;B;București;48089712;ECO-COMPLEX VEST S.R.L.;ACTIV;Operativa;3832;Salubritate și deșeuri
+local;296;B;B;București;15811175;CET GRIVITA SA;ACTIV;Operativa;3530;Termoficare
+local;297;B+D;B;București;40311936;COMPANIA DE INVESTITII SI DEZVOLTARE SECTOR 1;ACTIV;Operativa;4120;Drumuri și construcții
+local;298;B;B;București;41269473;COMPANIA MUNICIPALA TERMOENERGETICA BUCURESTI;ACTIV;Operativa;3530;Termoficare
+local;299;B+D;BZ;Buzău;10152871;TRANSPORT URBAN DE CALATORI SA;ACTIV;Operativa;4931;Transport public și marfă
+local;300;B+D;BZ;Buzău;10152880;ACVATERM SA;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;301;B+D;BZ;Buzău;27946109;PAZA SI PROTECTIE FORSE SRL;ACTIV;Operativa;8010;Pază și protecție
+local;302;B;BZ;Buzău;33618149;GOSPODARIE COMUNALA STILPU SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;303;B+D;BZ;Buzău;31702633;SERVPRIM BALTA ALBA SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;304;B;BZ;Buzău;37777066;SALUBRITATE ECOLOGICA CISLAU SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;305;B;BZ;Buzău;38483921;SERVICIUL PUBLIC SALUBRIZARE PIRSCOV SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;306;B+D;BZ;Buzău;33093065;DOMENII PREST SERV SRL;ACTIV;Operativa;3821;Salubritate și deșeuri
+local;307;B;BZ;Buzău;29557493;APAPRIMA BERCA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;308;B+D;BZ;Buzău;36386965;AMENAJARE PEISAGISTICA BERCA SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;309;B+D;BZ;Buzău;30830529;SERVICII DE GOSPODARIRE UNICE CILIBIA SRL;ACTIV;Intrerupere temporara;8130;Spații verzi, curățenie, întreținere
+local;310;B+D;BZ;Buzău;31029392;SISTEM CONSLOC ZARNESTI 2012 SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;311;B;BZ;Buzău;38584012;SERVICIUL SALUBRIZARE COMUNALA SAHATENI SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;312;B;BZ;Buzău;39339020;SERVICIUL SALUBRIZARE SI GOSPODARIRE TISAU;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;313;B;BZ;Buzău;36595635;TERMO PREST PON SRL;ACTIV;Operativa;3530;Termoficare
+local;314;B+D;BZ;Buzău;16086688;PREST SERV PATIRLAGELE SRL;ACTIV;Operativa;2511;Industrie, apărare, minerit
+local;315;B+D;BZ;Buzău;36064234;SERVPRIM VERNESTI SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;316;B+D;BZ;Buzău;32621634;OVERSET SERDIS SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;317;B;BZ;Buzău;1154822;PIETE TIRGURI SI OBOARE SA;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;318;B+D;BZ;Buzău;7158440;URBIS SERV SRL;ACTIV;Operativa;4211;Drumuri și construcții
+local;319;B;BZ;Buzău;42886590;RAM TERMO VERDE S.R.L.;ACTIV;Operativa;3530;Termoficare
+local;320;B+D;BZ;Buzău;18060498;SERVICE CONSLOC SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;321;B+D;BZ;Buzău;22987337;COMPANIA DE APA SA;ACTIV;Operativa;3600;Apă și canalizare
+local;322;B+D;BZ;Buzău;10622337;TRANS BUS SA;ACTIV;Operativa;4931;Transport public și marfă
+local;323;B;BZ;Buzău;40577009;ECO SERVICIUL SALUBRIZARE FLORICA S.R.L;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;324;B+D;CL;Călărași;38690706;CIOCANESTI APA CANAL S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;325;B;CL;Călărași;36202884;GOSPODARIRE COMUNALA CASCIOARELE SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;326;B;CL;Călărași;31069737;MANAGEMENT SERVICII PUBLICE RURALE VLAD TEPES;ACTIV;Operativa;3600;Apă și canalizare
+local;327;B;CL;Călărași;40171042;APA CANAL MANASTIREA S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;328;B;CL;Călărași;27330116;ECO - SCUP SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;329;B;CL;Călărași;34511530;ZOOAGRA PLATARESTI SRL;ACTIV;Operativa;0145;Agricultură și pescuit
+local;330;B+D;CL;Călărași;39313186;SALUBRIS CURCANI S.R.L.;ACTIV;Operativa;4221;Drumuri și construcții
+local;331;B+D;CL;Călărași;39377279;ECO-UTIL FRUMUSANI S.R.L.;ACTIV;Intrerupere temporara;4322;Drumuri și construcții
+local;332;B;CL;Călărași;37495499;SERVICIUL PUBLIC ALEXANDRU ODOBESCU SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;333;B+D;CL;Călărași;35230738;GOSPODARUL MITRENI SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;334;B+D;CL;Călărași;10631629;DRUMURI SI PODURI SA;ACTIV;Operativa;4211;Drumuri și construcții
+local;335;B;CL;Călărași;30818568;ECOSAL SERVICII OLTENITA SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;336;B;CL;Călărași;46297199;ADMINISTRATIV SERV ROSETI S.R.L.;ACTIV;Operativa;3511;Energie, gaze, combustibil
+local;337;B;CL;Călărași;32823617;SOCIETATEA MANAGEMENT SERVICII PUBLICE RURALE;ACTIV;Operativa;3600;Apă și canalizare
+local;338;B+D;CL;Călărași;31117192;SATUL NOU GRADISTEA SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;339;B;CL;Călărași;16730672;ECOAQUA SA;ACTIV;Operativa;3600;Apă și canalizare
+local;340;B;CS;Caraș-Severin;27754111;APA - CANAL SICHEVITA SRL;ACTIV;Operativa;3700;Apă și canalizare
+local;341;B;CS;Caraș-Severin;46443081;SOCIETATEA TRANSPORTURI NAVALE MOLDOVA NOUA;ACTIV;Operativa;5030;Transport public și marfă
+local;342;B+D;CS;Caraș-Severin;27519450;S.T. SALTIM SLATINA - TIMIS SRL;ACTIV;Operativa;4221;Drumuri și construcții
+local;343;B;CS;Caraș-Severin;45866806;UTIL TURNU RUIENI S.R.L.;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;344;B+D;CS;Caraș-Severin;22621416;CTDA EDILITAR SERVICII SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;345;B+D;CS;Caraș-Severin;35675892;APA SI CANAL LAPUSNICU MARE SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;346;B;CS;Caraș-Severin;39168442;GOSPODARIA COMUNALA CORONINI S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;347;B+D;CS;Caraș-Severin;36127693;GOSPODARUL PRIGOREAN SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;348;B+D;CS;Caraș-Severin;27855450;E.C. RUSCOM BEST SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;349;B+D;CS;Caraș-Severin;29839249;NEMANU CONSBUC SERVICII SRL;ACTIV;Intrerupere temporara;4221;Drumuri și construcții
+local;350;B+D;CS;Caraș-Severin;37479698;CORNEREVINTANA TRADITIONALA SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;351;B+D;CS;Caraș-Severin;36326149;DALBO INTER SERV SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;352;B+D;CS;Caraș-Severin;18454727;SCHILIFT SRL;ACTIV;Operativa;4939;Transport public și marfă
+local;353;B+D;CS;Caraș-Severin;11563182;B.H.PRIM-TRANS SRL;ACTIV;Operativa;4711;Comerț și altele
+local;354;B;CS;Caraș-Severin;22976664;ECOLOGICA BAILE HERCULANE SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;355;B+D;CS;Caraș-Severin;34559202;PUBLIC SERV BAILE HERCULANE SRL;ACTIV;Operativa;8129;Spații verzi, curățenie, întreținere
+local;356;B+D;CS;Caraș-Severin;34559210;ADMINISTRARE BAILE HERCULANE SRL;ACTIV;Operativa;9103;Sport, cultură, turism, agrement
+local;357;B+D;CS;Caraș-Severin;34559229;SPATII VERZI BAILE HERCULANE SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;358;B+D;CS;Caraș-Severin;36435600;TRANS LOC BOCSA SRL;ACTIV;Operativa;4931;Transport public și marfă
+local;359;B;CS;Caraș-Severin;18310039;TRANSAL URBIS SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;360;B+D;CS;Caraș-Severin;27325950;CAZARE SI SERVICII PUBLICE SRL;ACTIV;Operativa;5590;Sport, cultură, turism, agrement
+local;361;B;CS;Caraș-Severin;27325969;POL - COM CARANSEBES SRL;ACTIV;Operativa;8010;Pază și protecție
+local;362;B+D;CS;Caraș-Severin;27873180;GUGULANIA LAND SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;363;B+D;CS;Caraș-Severin;35901736;ORATEXT SRL;ACTIV;Operativa;1413;Industrie, apărare, minerit
+local;364;B+D;CS;Caraș-Severin;27453305;AQUAPREST ARMENIS SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;365;B;CS;Caraș-Severin;21248670;REGIA PUBLICA LOCALA OCOLUL SILVIC BANIA RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;366;B+D;CS;Caraș-Severin;33745754;SPATII VERZI BAUTAR CARAS-SEVERIN SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;367;B+D;CS;Caraș-Severin;34167608;APA CANAL BERZASCA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;368;B;CS;Caraș-Severin;27325934;NERA GOSP BOZOVICI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;369;B+D;CS;Caraș-Severin;42144524;TRANS REGIOBANAT S.R.L.;ACTIV;Operativa;3832;Salubritate și deșeuri
+local;370;B;CS;Caraș-Severin;43488283;AGENTIA DE DEZVOLTARE LOCALA RESITA S.A.;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;371;B;CS;Caraș-Severin;18588753;PIETE RESITA SRL;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;372;B+D;CS;Caraș-Severin;32041718;TERMO SERV CET SRL;ACTIV;Operativa;3530;Termoficare
+local;373;B;CS;Caraș-Severin;36871978;SOCIETATEA TRANSPORT URBAN RESITA;ACTIV;Operativa;4931;Transport public și marfă
+local;374;B;CS;Caraș-Severin;39502746;R.A. OCOLUL SILVIC BANATUL MONTAN;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;375;B;CS;Caraș-Severin;16868757;AQUACARAS SA;ACTIV;Operativa;3600;Apă și canalizare
+local;376;B;CS;Caraș-Severin;48685138;CARAS SERV S.R.L.;ACTIV;Operativa;5030;Transport public și marfă
+local;377;B+D;CJ;Cluj;257293;UNIVERS T SA;ACTIV;Operativa;5610;Sport, cultură, turism, agrement
+local;378;B+D;CJ;Cluj;2882425;AEROPORTUL INTERNATIONAL AVRAM IANCU CLUJ RA;ACTIV;Operativa;5223;Porturi, aeroporturi, parcări
+local;379;B;CJ;Cluj;14343629;TETAROM SA;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;380;B;CJ;Cluj;16369218;CENTRUL AGRO TRANSILVANIA CLUJ SA;ACTIV;Operativa;4611;Comerț și altele
+local;381;B;CJ;Cluj;201195;COMPANIA DE TRANSPORT PUBLIC CLUJ NAPOCA SA;ACTIV;Operativa;4931;Transport public și marfă
+local;382;B+D;CJ;Cluj;201233;DOMENIUL PUBLIC NAPOCA S.A.;ACTIV;Operativa;4211;Drumuri și construcții
+local;383;B;CJ;Cluj;201330;TERMOFICARE NAPOCA S.A.;ACTIV;Operativa;3530;Termoficare
+local;384;B+D;CJ;Cluj;13884936;SOCIETATEA DE PARCAJE AVRAM IANCU SRL;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;385;B+D;CJ;Cluj;33168451;CLUJ INNOVATION PARK S.A.;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;386;B;CJ;Cluj;33602967;SALA POLIVALENTA S.A.;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;387;B+D;CJ;Cluj;201284;REGIA AUTONOMA DE GOSPODARIE COMUNALA GHERLA;ACTIV;Operativa;3600;Apă și canalizare
+local;388;B;CJ;Cluj;227969;ADMINISTRAREA DOMENIULUI PUBLIC GHERLA SA;ACTIV;Operativa;7500;Sănătate
+local;389;B;CJ;Cluj;201357;TRANSURB SA;ACTIV;Operativa;4931;Transport public și marfă
+local;390;B;CJ;Cluj;33885642;PARC INDUSTRIAL CAMPIA TURZII S.A.;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;391;B+D;CJ;Cluj;39195234;TRANSPORT LOCAL CAMPIA TURZII S.R.L.;ACTIV;Operativa;4931;Transport public și marfă
+local;392;B+D;CJ;Cluj;201250;DOMENIUL PUBLIC TURDA SA;ACTIV;Operativa;4211;Drumuri și construcții
+local;393;B;CJ;Cluj;20330054;COMPANIA DE APA ARIES SA;ACTIV;Operativa;3600;Apă și canalizare
+local;394;B+D;CJ;Cluj;22347095;FOTBAL CLUB ARIESUL TURDA SA;ACTIV;Operativa;9312;Sport, cultură, turism, agrement
+local;395;B;CJ;Cluj;26128977;SALINA TURDA S.A.;ACTIV;Operativa;9103;Sport, cultură, turism, agrement
+local;396;B+D;CJ;Cluj;37709819;TRANSPORT URBAN PUBLIC SRL;ACTIV;Operativa;4931;Transport public și marfă
+local;397;B+D;CJ;Cluj;17828432;OCOLUL SILVIC MARGAU RA;ACTIV;Operativa;0220;Păduri (ocoale silvice)
+local;398;B+D;CJ;Cluj;33331973;BELIS SERVICII SRL;ACTIV;Operativa;0240;Păduri (ocoale silvice)
+local;399;B+D;CJ;Cluj;34376205;UTILITATI PUBLICE GIRBAU SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;400;B+D;CJ;Cluj;202344;TRANSIM SA;ACTIV;Operativa;4939;Transport public și marfă
+local;401;B;CJ;Cluj;43156365;SALUBRITERM SERV S.R.L.;ACTIV;Operativa;3511;Energie, gaze, combustibil
+local;402;B;CJ;Cluj;34376183;LA SALA PARC SRL;ACTIV;Operativa;5610;Sport, cultură, turism, agrement
+local;403;B;CJ;Cluj;40685604;CLPCJ CONSTRUCTOR S.R.L.;ACTIV;Operativa;4312;Drumuri și construcții
+local;404;B;CJ;Cluj;16830620;BAI COJOCNA SRL;ACTIV;Operativa;9604;Sport, cultură, turism, agrement
+local;405;B+D;CJ;Cluj;41191862;ASTRAGALUS SERV S.R.L.;ACTIV;Operativa;4312;Drumuri și construcții
+local;406;B+D;CJ;Cluj;25718864;RAIAR DEVELOPMENT SRL;ACTIV;Intrerupere temporara;4110;Drumuri și construcții
+local;407;B+D;CJ;Cluj;18672438;SAB TURISM SRL;ACTIV;Intrerupere temporara;9319;Sport, cultură, turism, agrement
+local;408;B;CJ;Cluj;34185086;TRANS FAGET VLADEASA SRL;ACTIV;Intrerupere temporara;0220;Păduri (ocoale silvice)
+local;409;B+D;CJ;Cluj;31041582;EDIL NEGRENI SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;410;B+D;CT;Constanța;14004916;OVI-PRESTCON SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;411;B;CT;Constanța;36809569;OVI-PROTECT SRL;ACTIV;Operativa;8424;Pază și protecție
+local;412;B;CT;Constanța;27477177;UTILITATI PUBLICE CERNAVODA SRL;ACTIV;Operativa;3530;Termoficare
+local;413;B+D;CT;Constanța;30860945;UTILITATI PUBLICE-GOSPODARIA COMUNALA SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;414;B+D;CT;Constanța;31640549;GOSPODARIRE SI SERVICII PUBLICE CIOCARLIA;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;415;B;CT;Constanța;31032657;RURAL SALUBRITATE MIRCEA VODA SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;416;B+D;CT;Constanța;37070471;GOSPODARIE SEIMENI SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;417;B;CT;Constanța;43419585;ALACAP S.R.L.;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;418;B;CT;Constanța;15989092;ADMINISTRAREA PARCULUI INDUSTRIAL MANGALIA;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;419;B+D;CT;Constanța;30750004;GOLDTERM MANGALIA S.A.;ACTIV;Operativa;3530;Termoficare
+local;420;B;CT;Constanța;27257384;SERVICII PUBLICE DE MENTENANTA MIHAIL KOGALNICEANU;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;421;B+D;CT;Constanța;28507306;M.K. PAZA SI PROTECTIE SRL;ACTIV;Operativa;8010;Pază și protecție
+local;422;B+D;CT;Constanța;22032410;EDILPREST SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;423;B+D;CT;Constanța;32240249;EFO URBAN SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;424;B+D;CT;Constanța;38738707;ADMINISTRAREA PATRIMONIULUI COMUNEI 23 AUGUST;ACTIV;Operativa;8110;Spații verzi, curățenie, întreținere
+local;425;B;CT;Constanța;27302965;SALUBRIZARE SI GOSPODARIE CUMPANA SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;426;B+D;CT;Constanța;27381730;TERMICA DISTRIBUTIE NAVODARI SRL;ACTIV;Operativa;4211;Drumuri și construcții
+local;427;B+D;CT;Constanța;37683905;LIMANU VERDE SERVICII DE CURATENIE SRL;ACTIV;Operativa;8129;Spații verzi, curățenie, întreținere
+local;428;B+D;CT;Constanța;30098173;GOSPODARIE COMUNALA VALU LUI TRAIAN SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;429;B+D;CT;Constanța;27275593;AGIGEASERV UTIL SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;430;B+D;CT;Constanța;41951917;AGIGEA SERV CONSTRUCT S.R.L.;ACTIV;Operativa;4211;Drumuri și construcții
+local;431;B+D;CT;Constanța;30860929;EDILITAR LOCAL TUZLA SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;432;B+D;CT;Constanța;1875349;CONFORT URBAN SRL;ACTIV;Operativa;4211;Drumuri și construcții
+local;433;B+D;CT;Constanța;1883902;CT BUS SA;ACTIV;Operativa;4931;Transport public și marfă
+local;434;B;CT;Constanța;43709449;TERMOFICARE CONSTANTA SRL;ACTIV;Operativa;3530;Termoficare
+local;435;B;CT;Constanța;51496511;PATRIMONIU CONSTANTA LITORAL S.R.L.;ACTIV;Operativa;9122;Sport, cultură, turism, agrement
+local;436;B;CT;Constanța;46549920;TERMOCENTRALE CONSTANTA S.R.L;ACTIV;Operativa;3511;Energie, gaze, combustibil
+local;437;B+D;CT;Constanța;27336771;SERVICIUL GOSPODARESC SRL;ACTIV;Operativa;4334;Drumuri și construcții
+local;438;B+D;CT;Constanța;37351493;SERVICII EDILITARE BANEASA SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;439;B;CT;Constanța;36653647;ULMETUM SERVICE PANTELIMON SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;440;B;CT;Constanța;30558107;SARAIU-PROGRES,DEZVOLTARE,SERVICII SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;441;B+D;CT;Constanța;33682729;GOSPODARIRE COMUNALA INDEPENDENTA SRL;ACTIV;Intrerupere temporara;8130;Spații verzi, curățenie, întreținere
+local;442;B+D;CT;Constanța;18048010;AZUR SERV SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;443;B;CT;Constanța;27371558;EDILITAR DIVERS TOPALU SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;444;B+D;CT;Constanța;30562060;CIOBANASUL EDILITAR SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;445;B+D;CT;Constanța;32149524;CRUCEA MULTISERVICE SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;446;B+D;CT;Constanța;35290845;APA-CANAL HORIA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;447;B;CT;Constanța;30749948;GHINDARESTI EDIL SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;448;B+D;CT;Constanța;32743593;UTIL-ADSIC FANTANELE SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;449;B;CT;Constanța;1890420;RAJA SA;ACTIV;Operativa;3600;Apă și canalizare
+local;450;B;CV;Covasna;8510382;GOSP-COM SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;451;B;CV;Covasna;47947664;GPH CONSLOC S.R.L.;ACTIV;Operativa;;Comerț și altele
+local;452;B;CV;Covasna;38255508;PARCURI INDUSTRIALE TARGU-SECUIESC S.R.L.;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;453;B+D;CV;Covasna;33381084;BLAUENDORF S.R.L.;ACTIV;Intrerupere temporara;8130;Spații verzi, curățenie, întreținere
+local;454;B+D;CV;Covasna;7028793;DRUMURI SI PODURI COVASNA SA;ACTIV;Operativa;4211;Drumuri și construcții
+local;455;B;CV;Covasna;13174912;EXPLOCONSTRUCT SRL;ACTIV;Operativa;0811;Industrie, apărare, minerit
+local;456;B;CV;Covasna;33909580;CONSTRUCTORUL BATANI S.R.L.;ACTIV;Operativa;4120;Drumuri și construcții
+local;457;B+D;CV;Covasna;25428615;SALUBRITATEA IBSV SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;458;B;CV;Covasna;46030751;ENERGOTERM INTORSURA S.R.L.;ACTIV;Operativa;3511;Energie, gaze, combustibil
+local;459;B;CV;Covasna;17177326;OCOLUL SILVIC BUZAUL ARDELEAN RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;460;B;CV;Covasna;44472200;SEPSI PROTEKT S.A.;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;461;B;CV;Covasna;555397;MULTI-TRANS SA;ACTIV;Operativa;4931;Transport public și marfă
+local;462;B;CV;Covasna;8574327;GOSPODARIE COMUNALA SA SFANTU GHEORGHE;ACTIV;Operativa;3600;Apă și canalizare
+local;463;B;CV;Covasna;8670570;TEGA SA;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;464;B+D;CV;Covasna;25624425;URBAN-LOCATO SRL;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;465;B+D;CV;Covasna;33602606;SEPSIIPAR S.R.L.;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;466;B+D;CV;Covasna;35244130;SEPSI REKREATIV S.A.;ACTIV;Operativa;9329;Sport, cultură, turism, agrement
+local;467;B+D;CV;Covasna;39716308;SEPSI UT-EPITO S.R.L.;ACTIV;Operativa;4211;Drumuri și construcții
+local;468;B;CV;Covasna;7850009;GOS-TRANS-COM SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;469;B;CV;Covasna;7453653;TRANSLOC SA;ACTIV;Operativa;4931;Transport public și marfă
+local;470;B+D;CV;Covasna;33634560;GEREBENCZ S.R.L.;ACTIV;Intrerupere temporara;3600;Apă și canalizare
+local;471;B+D;DB;Dâmbovița;17870232;ECO-SAL 2005 SA;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;472;B+D;DB;Dâmbovița;27488656;MUNICIPAL SECURITY SRL;ACTIV;Operativa;8010;Pază și protecție
+local;473;B+D;DB;Dâmbovița;28075461;MUNICIPAL CONSTRUCT SA;ACTIV;Operativa;4321;Drumuri și construcții
+local;474;B+D;DB;Dâmbovița;39450469;SERVICII PUBLICE MUNICIPALE TARGOVISTE S.R.L.;ACTIV;Operativa;4321;Drumuri și construcții
+local;475;B+D;DB;Dâmbovița;31293598;PRESTARI SERVICII PRIMAPREST COM BEZDEAD;ACTIV;Operativa;8110;Spații verzi, curățenie, întreținere
+local;476;B+D;DB;Dâmbovița;10638988;LUCRARI DRUMURI SI PODURI DAMBOVITA SA;ACTIV;Operativa;4211;Drumuri și construcții
+local;477;B;DB;Dâmbovița;14512191;MORENI PARC INDUSTRIAL SA;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;478;B;DB;Dâmbovița;24023214;PARC INDUSTRIAL PRIBOIU SA;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;479;B+D;DB;Dâmbovița;26832874;CARPATMONTANA SERV SA;ACTIV;Operativa;5510;Sport, cultură, turism, agrement
+local;480;B+D;DB;Dâmbovița;29949152;POTLOGI TARG 2011 SRL;ACTIV;Operativa;4211;Drumuri și construcții
+local;481;B+D;DB;Dâmbovița;30531586;SERVICII COMUNITARE DE UTILITATI PUBLICE PUCIOASA;ACTIV;Operativa;8129;Spații verzi, curățenie, întreținere
+local;482;B+D;DB;Dâmbovița;38308297;PRES SERV GURA OCNITEI S.R.L.;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;483;B+D;DB;Dâmbovița;27216635;URBAN TITU SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;484;B+D;DB;Dâmbovița;37868890;SALUB TITU S.R.L.;ACTIV;Operativa;8129;Spații verzi, curățenie, întreținere
+local;485;B+D;DB;Dâmbovița;28210860;VOINTA CANDESTI SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;486;B;DB;Dâmbovița;10084149;COMPANIA DE APA TARGOVISTE-DAMBOVITA SA;ACTIV;Operativa;3600;Apă și canalizare
+local;487;B+D;DJ;Dolj;10300854;REGIA AUTONOMA AEROPORTUL INTERNATIONAL CRAIOVA;ACTIV;Operativa;5223;Porturi, aeroporturi, parcări
+local;488;B+D;DJ;Dolj;10639878;SOCIETATEA PENTRU LUCRARI DE DRUMURI SI PODURI DOLJ;ACTIV;Operativa;4211;Drumuri și construcții
+local;489;B;DJ;Dolj;47664935;EDILITARA OBARSIA S.R.L.;ACTIV;Operativa;4120;Drumuri și construcții
+local;490;B;DJ;Dolj;11940770;PARC-TURISM SA;ACTIV;Operativa;5610;Sport, cultură, turism, agrement
+local;491;B;DJ;Dolj;16689999;PARC INDUSTRIAL CRAIOVA SA;ACTIV;Operativa;9411;Imobiliare, piețe, parcuri industriale
+local;492;B;DJ;Dolj;33012575;HIGH-TECH INDUSTRY PARK CRAIOVA S.A.;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;493;B+D;DJ;Dolj;2315129;R.A.T. SRL;ACTIV;Operativa;4931;Transport public și marfă
+local;494;B+D;DJ;Dolj;7403230;ECO URBIS CRAIOVA SRL;ACTIV;Operativa;0119;Agricultură și pescuit
+local;495;B;DJ;Dolj;27969145;SALUBRITATE CRAIOVA SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;496;B;DJ;Dolj;28001235;PIETE SI TARGURI CRAIOVA SRL;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;497;B+D;DJ;Dolj;35182401;TERMO URBAN CRAIOVA SRL;ACTIV;Operativa;3530;Termoficare
+local;498;B+D;DJ;Dolj;26065984;INDUSTRIAL PARK ISALNITA SRL;ACTIV;Operativa;6020;Media, IT, telecom, poștă
+local;499;B;DJ;Dolj;39271242;APA CANAL MOTATEI S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;500;B;DJ;Dolj;45767500;GOSPODARIE COMUNALA MOTATEI S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;501;B+D;DJ;Dolj;40180482;PARC INDUSTRIAL FILIASI S.R.L.;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;502;B;DJ;Dolj;48113225;BRAFI ENERGY S.R.L.;ACTIV;Operativa;3821;Salubritate și deșeuri
+local;503;B;DJ;Dolj;43828113;SERVICIU DE PAZA PODARI S.R.L.;ACTIV;Operativa;8424;Pază și protecție
+local;504;B+D;DJ;Dolj;25687750;ENERGO SADOVA SRL;ACTIV;Operativa;7022;Comerț și altele
+local;505;B+D;DJ;Dolj;27910237;ECOEDILITAR SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;506;B+D;DJ;Dolj;29320470;CETATEA DUNARII SRL;ACTIV;Intrerupere temporara;5222;Porturi, aeroporturi, parcări
+local;507;B;DJ;Dolj;42633431;SERVICIUL PUBLIC DE APA SI CANALIZARE DANETI;ACTIV;Operativa;3600;Apă și canalizare
+local;508;B+D;DJ;Dolj;39332560;SERVICIUL PUBLIC DE APA SI CANALIZARE APELE VII;ACTIV;Operativa;3600;Apă și canalizare
+local;509;B;DJ;Dolj;39593701;SERVICIUL DE UTILITATI PUBLICE DIOSTI S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;510;B;DJ;Dolj;27179928;SERVICII DE UTILITATI PUBLICE LEU SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;511;B;DJ;Dolj;45845471;SERVICIUL DE APA SI CANAL BOTOSESTI-PAIA;ACTIV;Operativa;3600;Apă și canalizare
+local;512;B;DJ;Dolj;39098100;PREST CERNATESTI S.R.L.;ACTIV;Operativa;4120;Drumuri și construcții
+local;513;B;DJ;Dolj;45716116;ENERGIE VERDE BRADESTI S.R.L.;ACTIV;Operativa;3511;Energie, gaze, combustibil
+local;514;B+D;DJ;Dolj;29552941;GOSPODARIRE COMUNALA NEGOI SRL;ACTIV;Operativa;0161;Agricultură și pescuit
+local;515;B;DJ;Dolj;37857742;APA-CANAL PIELESTI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;516;B;DJ;Dolj;42495070;SERVICIUL APA POTABILA PREDESTI S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;517;B+D;DJ;Dolj;41419252;APA CANAL UNIREA-DOLJ S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;518;B+D;DJ;Dolj;38096704;SERVICIUL DE UTILITATI PUBLICE MISCHII SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;519;B;DJ;Dolj;38701589;SERVICIUL DE UTILITATI PUBLICE SCAESTI S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;520;B;DJ;Dolj;39248231;APA-CANAL ARGETOAIA S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;521;B+D;DJ;Dolj;29482943;SERVICII PUBLICE GOIESTI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;522;B;DJ;Dolj;45076580;SERVICIUL COMUNITAR DE UTILITATI PUBLICE DRAGOTESTI;ACTIV;Operativa;3600;Apă și canalizare
+local;523;B;DJ;Dolj;40745617;SERVICIUL PUBLIC DE ALIMENTARE CU APA CASTRANOVA;ACTIV;Operativa;3600;Apă și canalizare
+local;524;B+D;DJ;Dolj;38130539;SERVICII DE GOSPODARIE URBANA SRL;ACTIV;Operativa;8010;Pază și protecție
+local;525;B+D;DJ;Dolj;28085619;SALUBRITATE SEGARCEA SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;526;B+D;DJ;Dolj;42649594;SERVICIUL PUBLIC DE APA SI CANALIZARE MARSANI;ACTIV;Operativa;3600;Apă și canalizare
+local;527;B;DJ;Dolj;37801598;GOSPODARIE COMUNALA CIUPERCENII NOI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;528;B;DJ;Dolj;39835414;AGROMIXT CALARASI S.R.L.;ACTIV;Operativa;4631;Comerț și altele
+local;529;B+D;DJ;Dolj;25774546;ENERGIG 2009 SRL;ACTIV;Operativa;7022;Comerț și altele
+local;530;B;DJ;Dolj;39248274;SERVICII PENTRU UTILITATI GIGHERA S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;531;B+D;DJ;Dolj;40203667;UTILITATI PUBLICE AFUMATI S.R.L.;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;532;B;DJ;Dolj;43437697;TRANSPORT PUBLIC DABULENI S.R.L.;ACTIV;Operativa;4931;Transport public și marfă
+local;533;B;DJ;Dolj;44275984;SERVICIUL PUBLIC DE ALIMENTARE CU APA ROBANESTI;ACTIV;Operativa;3600;Apă și canalizare
+local;534;B+D;DJ;Dolj;38789301;SERVICIUL PUBLIC DE APA SI CANALIZARE DRANIC;ACTIV;Operativa;3600;Apă și canalizare
+local;535;B;DJ;Dolj;43721310;A.D.P. BARCA S.R.L.;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;536;B+D;DJ;Dolj;27751700;PAZA C.L.B. SRL;ACTIV;Operativa;8010;Pază și protecție
+local;537;B;DJ;Dolj;39459239;TRANSPORT PUBLIC URBAN BAILESTI S.R.L.;ACTIV;Operativa;4931;Transport public și marfă
+local;538;B+D;DJ;Dolj;44046700;SERVICIUL PUBLIC DE APA SI CANALIZARE BRATOVOESTI;ACTIV;Operativa;3600;Apă și canalizare
+local;539;B+D;DJ;Dolj;29158018;SERVICIUL DE UTILITATI PUBLICE GHERCESTI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;540;B;DJ;Dolj;43651169;SERVICIUL APA SI CANAL SECU S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;541;B;DJ;Dolj;30469123;PREST GRECESTI SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;542;B+D;DJ;Dolj;29841761;SERVICII DE ADMINISTRARE A DOMENIULUI PUBLIC;ACTIV;Operativa;3600;Apă și canalizare
+local;543;B;DJ;Dolj;27304567;SERVICII PUBLICE CARCEA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;544;B;DJ;Dolj;11400673;COMPANIA DE APA OLTENIA SA;ACTIV;Operativa;3600;Apă și canalizare
+local;545;B+D;GL;Galați;14749814;CONS MANAGEMENT PARC DE SOFT SRL;ACTIV;Operativa;8299;Imobiliare, piețe, parcuri industriale
+local;546;B+D;GL;Galați;36555827;APATUL BRATES SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;547;B+D;GL;Galați;34788311;ECOPREST BRAHA 2015 SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;548;B;GL;Galați;5796752;ADMINISTRATIA ZONEI LIBERE GALATI RA;ACTIV;Operativa;5210;Porturi, aeroporturi, parcări
+local;549;B+D;GL;Galați;10843605;ADMINISTRATIA PIETELOR AGROALIMENTARE SA;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;550;B+D;GL;Galați;10890801;TRANSURB SA;ACTIV;Operativa;4931;Transport public și marfă
+local;551;B+D;GL;Galați;15339073;INDUSTRIAL PARC SRL;ACTIV;Operativa;8299;Imobiliare, piețe, parcuri industriale
+local;552;B+D;GL;Galați;27413181;GOSPODARIRE URBANA SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;553;B+D;GL;Galați;30925017;CALORGAL SRL;ACTIV;Operativa;3530;Termoficare
+local;554;B+D;GL;Galați;29358725;COMPANIA DE UTILITATI PUBLICE TECUCI SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;555;B+D;GL;Galați;31434115;PIETE PREST TEC SRL;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;556;B;GL;Galați;45452987;PRIMATCA ACTIV TRANS S.R.L.;ACTIV;Operativa;4931;Transport public și marfă
+local;557;B;GL;Galați;16914128;APA CANAL SA;ACTIV;Operativa;3600;Apă și canalizare
+local;558;B;GL;Galați;44662174;SERVICII COMUNITARE NICORESTI S.R.L.;ACTIV;Operativa;4120;Drumuri și construcții
+local;559;B;GR;Giurgiu;8941369;ADMINISTRATIA ZONEI LIBERE GIURGIU SA;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;560;B+D;GR;Giurgiu;10887008;TRACUM SA;ACTIV;Operativa;4931;Transport public și marfă
+local;561;B+D;GR;Giurgiu;27361708;PAZA PUBLICA GIURGIU SA;ACTIV;Operativa;8010;Pază și protecție
+local;562;B+D;GR;Giurgiu;29780028;GIURGIU SERVICII PUBLICE S.A.;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;563;B;GR;Giurgiu;41227761;UZINA TERMOELECTRICA PRODUCTION GIURGIU S.A.;ACTIV;Operativa;3511;Energie, gaze, combustibil
+local;564;B+D;GR;Giurgiu;41746335;GIURGIU CONSTRUCTII EDILITARE S.R.L.;ACTIV;Operativa;8413;Administrație și servicii publice
+local;565;B+D;GR;Giurgiu;43491742;JUDSERV 2020 S.R.L.;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;566;B;GR;Giurgiu;44605551;SOCIETATEA DE ADMINISTRARE A DOMENIULUI PUBLIC;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;567;B;GR;Giurgiu;37191481;APA, CANAL , SALUBRITATE FRATESTI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;568;B+D;GR;Giurgiu;32941426;ECO SERV PUTINEIU SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;569;B+D;GR;Giurgiu;30738434;GOSPODARIA DE INTRETINERE PEISAGISTICA COLIBASI;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;570;B+D;GR;Giurgiu;37635622;MULTICREATIV COLIBASI SRL;ACTIV;Operativa;8121;Spații verzi, curățenie, întreținere
+local;571;B+D;GR;Giurgiu;37635630;DECO AMBIENTAL COLIBASI SRL;ACTIV;Operativa;2511;Industrie, apărare, minerit
+local;572;B+D;GR;Giurgiu;34143412;GOSPODARIRE COMUNALA SI INTRETINERE PEISAJISTICA;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;573;B+D;GR;Giurgiu;29483329;SALUBRITATE RURALA PRUNDU SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;574;B+D;GR;Giurgiu;29884584;APA SI CANALIZARE PRUNDU SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;575;B+D;GR;Giurgiu;31561534;SPATII VERZI PRUNDU SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;576;B+D;GR;Giurgiu;43545753;SERVICII SI CONSTRUCTII BULBUCATA S.R.L.;ACTIV;Operativa;8413;Administrație și servicii publice
+local;577;B+D;GR;Giurgiu;30583763;GOSPODARUL COMUNAL GREACA SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;578;B+D;GR;Giurgiu;34796560;GOSPODARIRE COMUNALA SI INTRETINERE PEISAGISTICA;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;579;B;GR;Giurgiu;50955730;GHIMPATI SERVICII INTRETINERE S.R.L;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;580;B;GR;Giurgiu;43502930;SOCIETATE DE ADMINISTRARE A DOMENIULUI PUBLIC;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;581;B+D;GR;Giurgiu;30696398;SERVICII COMUNALE BANEASA SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;582;B;GR;Giurgiu;46522002;SERVICII CONSTRUCTII BANEASA S.R.L.;ACTIV;Operativa;4120;Drumuri și construcții
+local;583;B+D;GR;Giurgiu;27409407;GOSPODARIA IZVOARELE SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;584;B+D;GR;Giurgiu;29315554;ADCOP GRUP SRL;ACTIV;Operativa;8121;Spații verzi, curățenie, întreținere
+local;585;B;GR;Giurgiu;31178661;AQUATERA ADUNATII COPACENI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;586;B+D;GR;Giurgiu;34600956;AGRO PRIM CONSTRUCT SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;587;B;GR;Giurgiu;47485875;ECO PEISAGISTICA S.R.L.;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;588;B+D;GR;Giurgiu;34902890;HOT SALUBRITY SERV SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;589;B+D;GR;Giurgiu;44934384;INTRETINERE HOT CONS S.R.L.;ACTIV;Operativa;4120;Drumuri și construcții
+local;590;B+D;GR;Giurgiu;46026645;HOTARPREST SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;591;B;GR;Giurgiu;22131317;APA SERVICE SA;ACTIV;Operativa;3600;Apă și canalizare
+local;592;B+D;GJ;Gorj;23226130;MATSALUBRIS SRL;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;593;B;GJ;Gorj;28557592;CTC DESALUBRIS SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;594;B;GJ;Gorj;38389410;SPGC PRESTSERV SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;595;B;GJ;Gorj;48589564;PUBLIC TRANSPORT SERV S.R.L.;ACTIV;Operativa;4931;Transport public și marfă
+local;596;B;GJ;Gorj;28109807;ALIMPESTI UTIL SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;597;B;GJ;Gorj;49152184;ALIMENTARE CU APA BENGESTI S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;598;B;GJ;Gorj;36722771;CRASCUP UTIL SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;599;B;GJ;Gorj;42692306;ALIMENTARE CU APA BUMBESTI-PITIC S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;600;B;GJ;Gorj;48428436;EDILITAR GRUP PESTISANI S.R.L.;ACTIV;Operativa;4120;Drumuri și construcții
+local;601;B;GJ;Gorj;48142450;BAIA SERVUTIL PREST S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;602;B+D;GJ;Gorj;29188485;GOSPOLOCAFAR SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;603;B+D;GJ;Gorj;39264032;POLOVRAGII SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;604;B+D;GJ;Gorj;25285957;TURCENISAL SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;605;B;GJ;Gorj;27301897;SALUBRIS GILORT SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;606;B+D;GJ;Gorj;29205888;JUPSAL SALUBRIS SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;607;B;GJ;Gorj;38231835;APA SADISOR SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;608;B;GJ;Gorj;47262156;APA - BARBATESTI S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;609;B;GJ;Gorj;27268839;UTIL LOCAL SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;610;B;GJ;Gorj;47150063;GOSPODARIA LOCALA GODINESTI S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;611;B+D;GJ;Gorj;30426424;BUSTEDIL PREST SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;612;B;GJ;Gorj;49009380;SERVICIUL PUBLIC ANINOASA S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;613;B;GJ;Gorj;45739861;BALASERVPUBLIC GROUP S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;614;B+D;GJ;Gorj;38622353;SACELATA PREST SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;615;B+D;GJ;Gorj;37521857;UTIL GOSPMOD LOCAL SRL;ACTIV;Intrerupere temporara;3811;Salubritate și deșeuri
+local;616;B+D;GJ;Gorj;28664262;PADES UTIL SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;617;B;GJ;Gorj;15400994;PARC INDUSTRIAL GORJ SA;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;618;B;GJ;Gorj;10682703;TRANSLOC SA;ACTIV;Operativa;4931;Transport public și marfă
+local;619;B+D;GJ;Gorj;27295841;EDILITARA PUBLIC SA;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;620;B+D;GJ;Gorj;36836644;BILT GOSPOLOC SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;621;B+D;GJ;Gorj;33412636;GOSPOBER-PREST SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;622;B;GJ;Gorj;37516885;SERVICII PUBLICE LOCALE ROVINARI SRL;ACTIV;Operativa;8129;Spații verzi, curățenie, întreținere
+local;623;B;GJ;Gorj;38660896;SERVICIUL DE BAZA PAZA SI PROTECTIE S.R.L.;ACTIV;Operativa;8010;Pază și protecție
+local;624;B+D;GJ;Gorj;13914972;UZINA DE AGENT TERMIC SI ALIMENTARE CU APA MOTRU;ACTIV;Operativa;3530;Termoficare
+local;625;B+D;GJ;Gorj;27419583;DIRECTIA PUBLICA MOTRU SA;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;626;B;GJ;Gorj;20415711;APAREGIO GORJ SA;ACTIV;Operativa;3600;Apă și canalizare
+local;627;B+D;HR;Harghita;29085218;VITALISSIMA SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;628;B;HR;Harghita;27256087;AQUA CALIMANI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;629;B;HR;Harghita;47783197;MENZA S.R.L.;ACTIV;Operativa;5629;Sport, cultură, turism, agrement
+local;630;B;HR;Harghita;31932837;WELLNESS TUSNAD SRL;ACTIV;Operativa;9604;Sport, cultură, turism, agrement
+local;631;B+D;HR;Harghita;24642172;DEZVOLTARE URBANA SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;632;B+D;HR;Harghita;24890607;BALNEOCLIMATERICA-GYOGYFURDO SA;ACTIV;Operativa;7990;Sport, cultură, turism, agrement
+local;633;B;HR;Harghita;47168273;FONTANA BALNEO S.R.L.;ACTIV;Operativa;9604;Sport, cultură, turism, agrement
+local;634;B;HR;Harghita;10138656;GOSCOM SA;ACTIV;Operativa;3530;Termoficare
+local;635;B+D;HR;Harghita;24499588;HARVIZ SA;ACTIV;Operativa;3600;Apă și canalizare
+local;636;B;HR;Harghita;25741662;ECO-CSIK SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;637;B+D;HR;Harghita;26416163;CSIKI TRANS SRL;ACTIV;Operativa;5221;Porturi, aeroporturi, parcări
+local;638;B+D;HR;Harghita;45417319;CSIKI SPORTCENTRUM S.R.L.;ACTIV;Operativa;9311;Sport, cultură, turism, agrement
+local;639;B;HR;Harghita;51865112;PERLA STRAND SRL;ACTIV;Operativa;9321;Sport, cultură, turism, agrement
+local;640;B+D;HR;Harghita;27256079;HONLINE MEDIA SRL;ACTIV;Operativa;5813;Media, IT, telecom, poștă
+local;641;B+D;HR;Harghita;42785235;INTRETINERE DRUMURI HARGHITA S.R.L.;ACTIV;Operativa;4211;Drumuri și construcții
+local;642;B;HR;Harghita;45340827;DOM-NUS-AQUA S.R.L.;ACTIV;Operativa;5629;Sport, cultură, turism, agrement
+local;643;B;HR;Harghita;9444597;GOSPODARIE COMUNALA SANSIMION SRL;ACTIV;Operativa;4311;Drumuri și construcții
+local;644;B+D;HR;Harghita;17406209;GOSP-COMUNCOR SRL;ACTIV;Intrerupere temporara;3811;Salubritate și deșeuri
+local;645;B;HR;Harghita;31516290;CSIKI JEGKORONG SRL;ACTIV;Operativa;9311;Sport, cultură, turism, agrement
+local;646;B+D;HR;Harghita;22075438;SZEPKOZTAR SRL;ACTIV;Intrerupere temporara;8129;Spații verzi, curățenie, întreținere
+local;647;B+D;HR;Harghita;24288580;ALPATVAR 2008 SRL;ACTIV;Operativa;4211;Drumuri și construcții
+local;648;B;HR;Harghita;32300235;ECKEN KOZMU SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;649;B;HR;Harghita;11086130;URBANA SA;ACTIV;Operativa;3530;Termoficare
+local;650;B+D;HR;Harghita;5523671;ACATEL SRL;ACTIV;Intrerupere temporara;3530;Termoficare
+local;651;B+D;HR;Harghita;24864080;REDISZA SA;ACTIV;Operativa;3700;Apă și canalizare
+local;652;B;HR;Harghita;42793270;AQUASERV MAROS S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;653;B;HR;Harghita;28025730;GOSCOM ZETEA SRL;ACTIV;Operativa;3700;Apă și canalizare
+local;654;B+D;HR;Harghita;17054889;GOSPOD SERV SRL;ACTIV;Operativa;4321;Drumuri și construcții
+local;655;B+D;HR;Harghita;28469733;KULTUR CENTRUM SRL;ACTIV;Operativa;9004;Sport, cultură, turism, agrement
+local;656;B;HR;Harghita;32455094;GOSCOM LUPENI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;657;B;HR;Harghita;34441109;WELLNESS CENTER PRAID SRL;ACTIV;Operativa;9604;Sport, cultură, turism, agrement
+local;658;B;HR;Harghita;50634152;CLV PREST SERV SRL;ACTIV;Operativa;8299;Imobiliare, piețe, parcuri industriale
+local;659;B;HR;Harghita;16808496;SYLCOTUR SRL;ACTIV;Operativa;8110;Spații verzi, curățenie, întreținere
+local;660;B;HR;Harghita;34423315;AQUA SIC HEVIZ SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;661;B+D;HR;Harghita;37666831;PATAKLOKA-SZEGES SRL;ACTIV;Operativa;4211;Drumuri și construcții
+local;662;B;HD;Hunedoara;15018316;PARC INDUSTRIAL SRL;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;663;B+D;HD;Hunedoara;26305696;NEWECO HD SRL;ACTIV;Operativa;3832;Salubritate și deșeuri
+local;664;B+D;HD;Hunedoara;34253920;PRIM TRANSPREST HUNEDOARA S.R.L.;ACTIV;Operativa;4931;Transport public și marfă
+local;665;B+D;HD;Hunedoara;34446726;SALUBPREST HUNEDOARA S.R.L.;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;666;B;HD;Hunedoara;47422800;ECOSERV-HD S.R.L.;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;667;B;HD;Hunedoara;30663811;CERNA TOPLITA S.R.L.;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;668;B+D;HD;Hunedoara;43327090;ELIMARILI COLECT S.R.L.;ACTIV;Intrerupere temporara;4120;Drumuri și construcții
+local;669;B+D;HD;Hunedoara;27716550;ZONE VERZI SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;670;B+D;HD;Hunedoara;38961929;TRANSPORT PUBLIC LOCAL DEVA S.R.L.;ACTIV;Operativa;4931;Transport public și marfă
+local;671;B+D;HD;Hunedoara;35332932;PARC INDUSTRIAL CALAN S.R.L.;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;672;B+D;HD;Hunedoara;43119855;SOCIETATEA DE TRANSPORT PUBLIC ZONAL GREENLINE;ACTIV;Operativa;4931;Transport public și marfă
+local;673;B+D;HD;Hunedoara;27396250;TERMICA BRAD SA;ACTIV;Operativa;3530;Termoficare
+local;674;B;HD;Hunedoara;36443211;EDIL SAL PREST S.A.;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;675;B+D;HD;Hunedoara;30948835;SIMPRESTUTIL S.R.L.;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;676;B+D;HD;Hunedoara;27251055;SOIM CONS SRL;ACTIV;Operativa;8010;Pază și protecție
+local;677;B+D;HD;Hunedoara;26300230;AGROBERIANUL SRL;ACTIV;Operativa;0162;Agricultură și pescuit
+local;678;B+D;HD;Hunedoara;15955049;RACHITOVEANA SRL;ACTIV;Operativa;4931;Transport public și marfă
+local;679;B+D;HD;Hunedoara;27809411;RIBITA 2010 SERVCOM SRL;ACTIV;Operativa;7732;Comerț și altele
+local;680;B+D;HD;Hunedoara;37365308;GOSPODARUL BRETEAN SERV SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;681;B+D;HD;Hunedoara;17716323;RIUDEMOREANA SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;682;B+D;HD;Hunedoara;17815688;LELESE TRANSCOM SRL;ACTIV;Operativa;4931;Transport public și marfă
+local;683;B;HD;Hunedoara;3186960;ACTIVITATEA GOSCOM SA;ACTIV;Operativa;3600;Apă și canalizare
+local;684;B;HD;Hunedoara;20064092;REGIA PUBLICA LOCALA OCOLUL SILVIC VALEA ORASTIEI;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;685;B+D;HD;Hunedoara;22029210;REGIA PUBLICA LOCALA OCOLUL SILVIC TINUTUL;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;686;B+D;HD;Hunedoara;28133465;GOSPOCERNA LUNCA CERNII SRL;ACTIV;Operativa;4939;Transport public și marfă
+local;687;B;HD;Hunedoara;18348246;DENSUSIANA PROD SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;688;B;HD;Hunedoara;22412452;REGIA PUBLICA LOCALA OCOLUL SILVIC VALEA HATEGULUI;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;689;B;HD;Hunedoara;24840196;BUCURA PREST S.R.L.;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;690;B;HD;Hunedoara;7392416;APA SERV VALEA JIULUI SA;ACTIV;Operativa;3600;Apă și canalizare
+local;691;B;HD;Hunedoara;14071095;APA PROD SA;ACTIV;Operativa;3600;Apă și canalizare
+local;692;B+D;IL;Ialomița;2653243;DRUMURI SI PODURI SA;ACTIV;Operativa;4211;Drumuri și construcții
+local;693;B+D;IL;Ialomița;28213025;ADI ECOO 2009 SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;694;B+D;IL;Ialomița;39328420;SC INFRASTRUCTURA DRUMURI SI PODURI SA;ACTIV;Operativa;4211;Drumuri și construcții
+local;695;B+D;IL;Ialomița;28449701;ECO VEST CODRII VLASIEI SRL;ACTIV;Intrerupere temporara;3811;Salubritate și deșeuri
+local;696;B;IL;Ialomița;41685602;SALUBRITATE-URZICENI S.R.L;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;697;B;IL;Ialomița;28269794;APA SI CANAL SALCIOARA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;698;B;IL;Ialomița;12130683;TRANSBUS SA;ACTIV;Operativa;4931;Transport public și marfă
+local;699;B+D;IL;Ialomița;32175566;DRUMURI MUNICIPALE S.R.L.;ACTIV;Operativa;4211;Drumuri și construcții
+local;700;B;IL;Ialomița;36500953;APA-CANALIZARE PROGRESUL SFINTU GHEORGHE;ACTIV;Operativa;3600;Apă și canalizare
+local;701;B;IL;Ialomița;36850452;ADI 7 S.R.L.;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;702;B+D;IL;Ialomița;28145290;ECO EURO CAB SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;703;B;IL;Ialomița;11316859;URBAN SA;ACTIV;Operativa;3600;Apă și canalizare
+local;704;B+D;IL;Ialomița;27744762;PAZA SI SERVICII COMUNITARE SRL;ACTIV;Operativa;8010;Pază și protecție
+local;705;B+D;IL;Ialomița;32571412;PLATFORMA INDUSTRIALA IMM SLOBOZIA S.R.L.;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;706;B+D;IL;Ialomița;32656110;SERVICII PUBLICE SLOBOZIA S.R.L.;ACTIV;Operativa;8411;Administrație și servicii publice
+local;707;?;IL;Ialomița;;(rând lipsă în extragere);NECUNOSCUT;NECUNOSCUT;;Comerț și altele
+local;708;B+D;IL;Ialomița;30497727;OPERATORUL DE SERVICII COMUNITARE AMARA S.A.;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;709;B+D;IL;Ialomița;37990900;APA - CANALIZARE MILOSESTI S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;710;B+D;IL;Ialomița;28021739;SELECTIV DESEURI 2010 SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;711;B+D;IL;Ialomița;33132059;GOSPODARIRE URBANA FIERBINTI S.R.L.;ACTIV;Operativa;8121;Spații verzi, curățenie, întreținere
+local;712;B+D;IL;Ialomița;39623586;APA-CANAL LUNCA DUNARII S.R.L.;ACTIV;Operativa;3700;Apă și canalizare
+local;713;B+D;IL;Ialomița;37430694;UTILITATI SI GOSPODARIRE COMUNALA COLELIA S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;714;B;IL;Ialomița;44124388;SERVICII PUBLICE COMUNALE S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;715;B;IL;Ialomița;44500172;UTILITATI SI GOSPODARIRE COMUNA SAVENI S.R.L.;ACTIV;Operativa;3700;Apă și canalizare
+local;716;B+D;IL;Ialomița;44139109;SALUBRITATE BARBULESTI S.R.L.;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;717;B+D;IS;Iași;24599943;SERVICII PUBLICE MIROSLAVA SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;718;B;IS;Iași;33962885;MIROSLAVA INDUSTRIAL PARC SRL;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;719;B+D;IS;Iași;29798475;SERVICII PUBLICE CIUREA SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;720;B;IS;Iași;9671409;AEROPORTUL IASI RA;ACTIV;Operativa;5223;Porturi, aeroporturi, parcări
+local;721;B+D;IS;Iași;32977543;IASI INDUSTRIAL PARK SRL;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;722;B+D;IS;Iași;31055251;ECOSALUBRIS HIRLAU SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;723;B+D;IS;Iași;34707333;BCU CONSTRUCT MOTCA SRL;ACTIV;Intrerupere temporara;2361;Drumuri și construcții
+local;724;B+D;IS;Iași;29167911;CLP ECOSERV SRL;ACTIV;Operativa;8129;Spații verzi, curățenie, întreținere
+local;725;B;IS;Iași;14134878;TERMO-SERVICE SA;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;726;B;IS;Iași;14816433;SALUBRIS SA;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;727;B+D;IS;Iași;15946407;CITADIN SA;ACTIV;Operativa;4211;Drumuri și construcții
+local;728;B;IS;Iași;16704673;TEHNOPOLIS SRL;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;729;B;IS;Iași;27272228;ECOPIATA SA;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;730;B+D;IS;Iași;27277063;SERVICII PUBLICE IASI SA;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;731;B;IS;Iași;32175213;COMPANIA DE TRANSPORT PUBLIC IASI S.A.;ACTIV;Operativa;4931;Transport public și marfă
+local;732;B;IS;Iași;1959768;APAVITAL SA;ACTIV;Operativa;3600;Apă și canalizare
+local;733;B+D;IF;Ilfov;41368620;MAGURELE SCIENCE PARK S.R.L.;ACTIV;Intrerupere temporara;6832;Imobiliare, piețe, parcuri industriale
+local;734;B+D;IF;Ilfov;16217287;GLOBAL MEDIA EXPERT SRL;ACTIV;Operativa;6010;Media, IT, telecom, poștă
+local;735;B;IF;Ilfov;41629998;PUBLIVOL CREATIV S.A.;ACTIV;Operativa;7311;Comerț și altele
+local;736;B;IF;Ilfov;41639118;EVENTCULINAR VOL S.A.;ACTIV;Operativa;5621;Sport, cultură, turism, agrement
+local;737;B;IF;Ilfov;14685770;SERVICIUL TRANSPORT VOLUNTARI SA;ACTIV;Operativa;4931;Transport public și marfă
+local;738;B;IF;Ilfov;21551614;ECOVOL ILFOV S.A.;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;739;B+D;IF;Ilfov;23708724;ELECTROVOL SA;ACTIV;Operativa;4321;Drumuri și construcții
+local;740;B+D;IF;Ilfov;26761188;TELEVOL SYSTEMS SA;ACTIV;Operativa;6110;Media, IT, telecom, poștă
+local;741;B+D;IF;Ilfov;26786565;AURORA CONSTRUCT MONTAJ SA;ACTIV;Operativa;4211;Drumuri și construcții
+local;742;B+D;IF;Ilfov;27212889;FOTBAL CLUB VOLUNTARI SA;ACTIV;Operativa;9312;Sport, cultură, turism, agrement
+local;743;B;IF;Ilfov;27778056;EURO APAVOL S.A.;ACTIV;Operativa;3600;Apă și canalizare
+local;744;B;IF;Ilfov;30229295;SERVICII FUNERARE ABS. VOLUNTARI SRL;ACTIV;Operativa;9603;Sport, cultură, turism, agrement
+local;745;B;IF;Ilfov;32111333;MEDICALA SFANTA CUVIOASA PARASCHEVA VOLUNTARI SRL;ACTIV;Operativa;8622;Sănătate
+local;746;B;IF;Ilfov;32314206;GREEN CITY VOLUNTARI S.A.;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;747;B+D;IF;Ilfov;33137064;ACMVOL DESIGN S.A.;ACTIV;Operativa;4120;Drumuri și construcții
+local;748;B+D;IF;Ilfov;35635448;SECURITY VOL S.A.;ACTIV;Operativa;8010;Pază și protecție
+local;749;B;IF;Ilfov;46494883;CERC VERDE VOLUNTARI - ILFOV S.A.;ACTIV;Operativa;9321;Sport, cultură, turism, agrement
+local;750;B+D;IF;Ilfov;27472293;ECOSAL SERV DOBROESTI SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;751;B+D;IF;Ilfov;30813854;ADP CORNETU SERV SRL;ACTIV;Operativa;8110;Spații verzi, curățenie, întreținere
+local;752;B+D;IF;Ilfov;29498869;UTILITATI PUBLICE MAGURELE SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;753;B;IF;Ilfov;30890954;ALIMENTARE CU APA SI CANALIZARE AFUMATI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;754;B+D;IF;Ilfov;37019312;EVENT PETRACHIOAIA SRL;ACTIV;Operativa;9004;Sport, cultură, turism, agrement
+local;755;B+D;IF;Ilfov;30510397;GOSPODARIRE, MONITORIZARE SI TRANSPORT BRANESTI SRL;ACTIV;Operativa;4211;Drumuri și construcții
+local;756;B;IF;Ilfov;48274736;ILUMINAT PUBLIC BRANESTI S.R.L.;ACTIV;Operativa;4321;Drumuri și construcții
+local;757;B;IF;Ilfov;36641006;SALUBRITATE BRANESTI SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;758;B+D;IF;Ilfov;40333730;SALUBRITATE CERNICA S.R.L.;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;759;B;IF;Ilfov;46730747;ENERGOGREEN ILFOV CONCEPT S.R.L.;ACTIV;Operativa;3511;Energie, gaze, combustibil
+local;760;B+D;IF;Ilfov;29848867;PARCURI SERVICII & PROD PANTELIMON SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;761;B+D;IF;Ilfov;37563771;GOSPODARIE STEFANESTI SRL;ACTIV;Operativa;8411;Administrație și servicii publice
+local;762;B;IF;Ilfov;38639754;EURO PREST SERV JILAVA S.R.L.;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;763;B;IF;Ilfov;32035988;GRADISTEA PRIMA SRL;ACTIV;Operativa;8121;Spații verzi, curățenie, întreținere
+local;764;B+D;IF;Ilfov;27307997;COLECTARE DESEURI MOGOSOAIA SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;765;B;IF;Ilfov;39950464;ECOTRANS STCM S.R.L.;ACTIV;Operativa;4931;Transport public și marfă
+local;766;B;IF;Ilfov;26962254;BUFTEA ADMIN CONS SRL;ACTIV;Operativa;8411;Administrație și servicii publice
+local;767;B+D;IF;Ilfov;29094518;GENERAL PUBLIC SERV SA;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;768;B;IF;Ilfov;41509010;REGIO SERV TRANSPORT S.R.L.;ACTIV;Operativa;4931;Transport public și marfă
+local;769;B+D;IF;Ilfov;27305066;SERVICIUL PUBLIC DE GOSPODARIE COMUNALA CIOLPANI SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;770;B+D;IF;Ilfov;27412402;SERVICIUL SALUBRIZARE VIDRA SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;771;B+D;IF;Ilfov;27826579;INTER PREST 1 DECEMBRIE SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;772;B+D;IF;Ilfov;39597606;UTILPUB PREST ECO SERV PPL S.R.L.;ACTIV;Operativa;4211;Drumuri și construcții
+local;773;B+D;IF;Ilfov;32190191;TUNARI SALUBRIZARE SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;774;B+D;IF;Ilfov;31045070;ADMINISTRAREA DOMENIULUI PUBLIC SI PRIVAT BALOTESTI SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;775;B;IF;Ilfov;25850937;CODRII VLASIEI SRL;ACTIV;Operativa;4211;Drumuri și construcții
+local;776;B+D;IF;Ilfov;30070067;TRANS AUTO CORBEANCA SRL;ACTIV;Operativa;4931;Transport public și marfă
+local;777;B;IF;Ilfov;44070709;SOCIETATEA DE GOSPODARIRE COMUNALA GRUIU S.R.L.;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;778;B+D;IF;Ilfov;27387074;SERVICIUL PUBLIC DE GOSPODARIE COMUNALA SNAGOV SRL;ACTIV;Operativa;8121;Spații verzi, curățenie, întreținere
+local;779;B+D;IF;Ilfov;42606844;CASA DE CULTURA ANTIM IVIREANU S.R.L.;ACTIV;Intrerupere temporara;9002;Sport, cultură, turism, agrement
+local;780;B+D;IF;Ilfov;42616589;SOCIETATEA DE APA SI CANAL SNAGOV S.R.L.;ACTIV;Intrerupere temporara;3600;Apă și canalizare
+local;781;B;IF;Ilfov;42620644;SOCIETATEA DE SALUBRIZARE SNAGOV S.R.L.;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;782;B;IF;Ilfov;25709173;APA-CANAL ILFOV SA;ACTIV;Operativa;3600;Apă și canalizare
+local;783;B;MM;Maramureș;46166070;COROIENI TOP S.R.L.;ACTIV;Operativa;4211;Drumuri și construcții
+local;784;B+D;MM;Maramureș;19240411;PRIMA TAUTI SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;785;B+D;MM;Maramureș;2944544;AEROPORTUL INTERNATIONAL BAIA MARE RA;ACTIV;Operativa;5223;Porturi, aeroporturi, parcări
+local;786;B+D;MM;Maramureș;10783082;DRUMURI-PODURI MARAMURES SA;ACTIV;Operativa;4211;Drumuri și construcții
+local;787;B;MM;Maramureș;17897432;OCOLUL SILVIC ALPINA BORSA RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;788;B+D;MM;Maramureș;25573585;CAV. CONS. LOC SRL;ACTIV;Intrerupere temporara;0811;Industrie, apărare, minerit
+local;789;B+D;MM;Maramureș;36555967;PROIECTE DE DEZVOLTARE LOCALA MIRESU MARE S.R.L.;ACTIV;Intrerupere temporara;3600;Apă și canalizare
+local;790;B;MM;Maramureș;17432100;OCOLUL SILVIC MUNICIPAL BAIA MARE RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;791;B+D;MM;Maramureș;26010237;CENTRUL DE AFACERI RO-UA SRL;ACTIV;Operativa;7022;Comerț și altele
+local;792;B+D;MM;Maramureș;40772760;ROZVITAL APA-CANAL S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;793;B+D;MM;Maramureș;20202365;BAIUT SERV SRL;ACTIV;Operativa;0145;Agricultură și pescuit
+local;794;B;MM;Maramureș;36550358;APA SI CANAL VALEA CHIOARULUI SRL;ACTIV;Intrerupere temporara;3600;Apă și canalizare
+local;795;B+D;MM;Maramureș;33418965;SPRIA TECHNOLOGY PARK SRL;ACTIV;Operativa;3511;Energie, gaze, combustibil
+local;796;B+D;MM;Maramureș;10481211;ACATERM SA;ACTIV;Operativa;3600;Apă și canalizare
+local;797;B+D;MM;Maramureș;10688510;TRANSPORT MARA NORD SA;ACTIV;Operativa;4939;Transport public și marfă
+local;798;B;MM;Maramureș;9710087;VITAL SA;ACTIV;Operativa;3600;Apă și canalizare
+local;799;B+D;MM;Maramureș;37238843;PRIM ONCESTEANA SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;800;B;MM;Maramureș;10250004;URBIS SA;ACTIV;Operativa;4931;Transport public și marfă
+local;801;B+D;MM;Maramureș;44227545;PARCURI INDUSTRIALE MARAMURES S.A.;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;802;B+D;MM;Maramureș;45190622;SKI BORSA S.R.L.;ACTIV;Operativa;4939;Transport public și marfă
+local;803;B;MM;Maramureș;46750477;KATCOLT S.R.L.;ACTIV;Operativa;4939;Transport public și marfă
+local;804;B;MH;Mehedinți;27266331;GOSPODARIE COMUNALA ESELNITA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;805;B;MH;Mehedinți;27266340;GOSPODARIRE COMUNALA DUBOVA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;806;B+D;MH;Mehedinți;16914861;COMPANIA PENTRU SERVICII PUBLICE MEHEDINTI SA;ACTIV;Operativa;7112;Cercetare și inginerie
+local;807;B+D;MH;Mehedinți;31242390;ILOCONS & SERV 2012 ILOVAT SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;808;B+D;MH;Mehedinți;41056580;TERMOFICARE GAZ DROBETA SRL;ACTIV;Operativa;3530;Termoficare
+local;809;B;MH;Mehedinți;32435593;PODENI SERVICII SI PRODUCTIE SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;810;B;MH;Mehedinți;32074006;SERVICII GIRLA MARE SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;811;B+D;MH;Mehedinți;41314361;DUNAREA SALCIA SRL;ACTIV;Intrerupere temporara;3600;Apă și canalizare
+local;812;B;MH;Mehedinți;42512022;DISTRIGAZ SIMIAN S.R.L.;ACTIV;Operativa;3522;Energie, gaze, combustibil
+local;813;B;MH;Mehedinți;49602963;INSTAL GAZ SIMIAN S.R.L.;ACTIV;Operativa;3522;Energie, gaze, combustibil
+local;814;B;MH;Mehedinți;27279072;DOBRA VODA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;815;B;MH;Mehedinți;41490449;SERVICIUL DE UTILITATI PUBLICE OPRISOR SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;816;B;MH;Mehedinți;24340468;PRIMTRANS - COM SRL;ACTIV;Intrerupere temporara;4120;Drumuri și construcții
+local;817;B;MH;Mehedinți;37996252;APA-CANAL DESNATUI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;818;B+D;MH;Mehedinți;32950858;C.L. AIADALV AGRO SRL;ACTIV;Operativa;4211;Drumuri și construcții
+local;819;B;MH;Mehedinți;28310079;PRIMPAD-SERV SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;820;B+D;MH;Mehedinți;32843274;AGROTURISM OBIRSIA SRL;ACTIV;Operativa;0145;Agricultură și pescuit
+local;821;B;MH;Mehedinți;29355176;SERVICII DE GOSPODARIRE COMUNALA DEVESEL SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;822;B;MH;Mehedinți;1605884;SECOM SA;ACTIV;Operativa;3600;Apă și canalizare
+local;823;B;MH;Mehedinți;45079749;GOSPODARIA COMUNALA GODEANU S.R.L.;ACTIV;Operativa;8129;Spații verzi, curățenie, întreținere
+local;824;B+D;MS;Mureș;1234735;RAGCL SA;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;825;B+D;MS;Mureș;1219301;TRANSPORT LOCAL SA;ACTIV;Operativa;4931;Transport public și marfă
+local;826;B;MS;Mureș;10755066;LOCATIV SA;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;827;B;MS;Mureș;16405213;ADMINISTRATOR IMOBILE SI PIETE SRL;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;828;B+D;MS;Mureș;30537074;THE SCIENCE CITY FOR RESEARCH AND MEDICAL INFORMATICS S.A.;ACTIV;Intrerupere temporara;4110;Drumuri și construcții
+local;829;B+D;MS;Mureș;4276000;REGIA AUTONOMA AEROPORTUL TRANSILVANIA TARGU MURES;ACTIV;Operativa;5223;Porturi, aeroporturi, parcări
+local;830;B;MS;Mureș;15349689;PARC INDUSTRIAL MURES SA;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;831;B;MS;Mureș;42599003;TUTTI WELLNESS S.R.L.;ACTIV;Operativa;9329;Sport, cultură, turism, agrement
+local;832;B+D;MS;Mureș;27802057;CAMPIA TRANSILVANA SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;833;B+D;MS;Mureș;31980931;SERVICII EDILITAR - GOSPODARESTI RICIU SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;834;B+D;MS;Mureș;39523889;STRAND IDECIU S.R.L.;ACTIV;Operativa;9329;Sport, cultură, turism, agrement
+local;835;B+D;MS;Mureș;41456099;ADP ICLANZEL S.R.L.;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;836;B+D;MS;Mureș;1225869;APA TERMIC TRANSPORT SA;ACTIV;Operativa;4939;Transport public și marfă
+local;837;B+D;MS;Mureș;28696329;ECOSERV SIG SRL;ACTIV;Operativa;4211;Drumuri și construcții
+local;838;B+D;MS;Mureș;38547405;ADMINISTRATIV SERV LUDUS S.R.L.;ACTIV;Operativa;8129;Spații verzi, curățenie, întreținere
+local;839;B;MS;Mureș;10755074;COMPANIA AQUASERV SA;ACTIV;Operativa;3600;Apă și canalizare
+local;840;B+D;NT;Neamț;9126534;PUBLISERV S.A.;ACTIV;Operativa;4211;Drumuri și construcții
+local;841;B;NT;Neamț;9966140;SALUBRITAS SA;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;842;B;NT;Neamț;12661090;PARKING SA;ACTIV;Operativa;5221;Porturi, aeroporturi, parcări
+local;843;B;NT;Neamț;4145349;DRUPO NEAMT SA;ACTIV;Operativa;4211;Drumuri și construcții
+local;844;B;NT;Neamț;7613398;TROLEIBUZUL SA;ACTIV;Operativa;4931;Transport public și marfă
+local;845;B;NT;Neamț;15346437;COMPANIA JUDETEANA APA SERV SA;ACTIV;Operativa;3600;Apă și canalizare
+local;846;B+D;NT;Neamț;27040783;GOSPODARII PINGARATI SRL;ACTIV;Intrerupere temporara;4211;Drumuri și construcții
+local;847;B+D;NT;Neamț;28418969;LOCALSERV COMTAM SRL;ACTIV;Operativa;4211;Drumuri și construcții
+local;848;B;NT;Neamț;9845831;CIVITAS COM SRL;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;849;B+D;NT;Neamț;12530884;STATIUNEA OGLINZI SA;ACTIV;Operativa;5510;Sport, cultură, turism, agrement
+local;850;B+D;NT;Neamț;18919474;CRUCEA TALIENILOR SRL;ACTIV;Operativa;0220;Păduri (ocoale silvice)
+local;851;B;NT;Neamț;43020923;ELECTRICA GRUMAZESTI S.R.L.;ACTIV;Intrerupere temporara;4321;Drumuri și construcții
+local;852;B;NT;Neamț;37190290;PUBLISERV BICAZ SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;853;B;NT;Neamț;36608581;TERMO SERV COM TASCA SRL;ACTIV;Operativa;3530;Termoficare
+local;854;B+D;NT;Neamț;34695948;PATI - PAN DRAGANESTI SRL;ACTIV;Intrerupere temporara;1071;Industrie, apărare, minerit
+local;855;B;NT;Neamț;27807208;ROZNOVSAL SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;856;B;OT;Olt;36364711;APA CANAL SERV BALDOVINESTI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;857;B+D;OT;Olt;35362925;PRES CONS REDEA SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;858;B+D;OT;Olt;30509368;PRESERV VEDITA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;859;B+D;OT;Olt;27668673;PRESTARI DOBRUN SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;860;B;OT;Olt;10881110;OLT DRUM SA;ACTIV;Operativa;4211;Drumuri și construcții
+local;861;B+D;OT;Olt;27608930;DIVIZIA DE PAZA SI ORDINE SJP SRL;ACTIV;Operativa;8010;Pază și protecție
+local;862;B;OT;Olt;1517006;LOCTRANS SA;ACTIV;Operativa;4931;Transport public și marfă
+local;863;B+D;OT;Olt;32410025;SLATINA INDUSTRIAL PARC S.A.;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;864;B;OT;Olt;37192177;DEZVOLTARE URBANA SLATINA SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;865;B;OT;Olt;29940919;SERVICII PUBLICE IANCU JIANU SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;866;B+D;OT;Olt;32327974;MULTIPREST SERVICII VITOMIRESTI SRL;ACTIV;Operativa;8129;Spații verzi, curățenie, întreținere
+local;867;B;OT;Olt;36783515;APA CANAL BIRZA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;868;B+D;OT;Olt;41261380;S.A.C.C. DOBROSLOVENI S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;869;B;OT;Olt;32692511;A.D.P.P. CARACAL SRL;ACTIV;Operativa;4211;Drumuri și construcții
+local;870;B;OT;Olt;27293115;PRESTARI BARASTI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;871;B+D;OT;Olt;35978101;APA CANAL BOBICESTI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;872;B+D;OT;Olt;30834296;SCARISOARA PRICONSERV SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;873;B+D;OT;Olt;34665483;PAINE PE VATRA CIRLOGANI SRL;ACTIV;Operativa;1071;Industrie, apărare, minerit
+local;874;B+D;OT;Olt;37766199;APA CANAL SERV OBOGA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;875;B+D;OT;Olt;37226385;APA CANAL SALUBRIZARE DRAGHICENI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;876;B+D;OT;Olt;39227670;APA CANAL DOBRETU SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;877;B+D;OT;Olt;31268314;CONSLOC PREST STUDINA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;878;B+D;OT;Olt;36312763;PRESTARI SERVICII VLADILA SRL;ACTIV;Operativa;4329;Drumuri și construcții
+local;879;B+D;OT;Olt;29218217;SALUBRIZARE SORTIS COM SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;880;B;OT;Olt;52028330;SERVICIUL PUBLIC DE ALIMENTARE CU APA IZVOARELE ALIMANESTI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;881;B+D;OT;Olt;31626366;SECTOR PRESTARI SERVICII POTCOAVA SRL;ACTIV;Operativa;8129;Spații verzi, curățenie, întreținere
+local;882;B+D;OT;Olt;38823454;SERVICII COMUNITARE CORABIA SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;883;B+D;OT;Olt;36353380;APA CANALIZARE EPURARE APE UZATE STREJESTI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;884;B;OT;Olt;35201430;APAVER UTILITATI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;885;B;OT;Olt;29879537;VALENIPRIM SERV SRL;ACTIV;Operativa;1071;Industrie, apărare, minerit
+local;886;B;OT;Olt;31142447;AQUAVERA COTEANA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;887;B;OT;Olt;37074007;SERVICIU PUBLIC DE ALIMENTARE CU APA CURTISOARA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;888;B+D;OT;Olt;34672251;BRUTARIE PAN OPTASI SRL;ACTIV;Operativa;1071;Industrie, apărare, minerit
+local;889;B+D;OT;Olt;30468403;CRISTALPRIM TITULESCU SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;890;B+D;OT;Olt;30721920;PRESTARI SERVICII GRADINARI SRL;ACTIV;Operativa;8129;Spații verzi, curățenie, întreținere
+local;891;B;OT;Olt;16862460;PRESLUC SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;892;B;OT;Olt;30656687;PRESTARI SERVICII TATULESTI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;893;B+D;OT;Olt;30923679;SALSERV GROJDIBODU SRL;ACTIV;Operativa;8129;Spații verzi, curățenie, întreținere
+local;894;B;OT;Olt;40227909;PRESTARI SERVICII STOICANESTI S.R.L.;ACTIV;Operativa;3599;Energie, gaze, combustibil
+local;895;B;OT;Olt;39757510;PRESTARI SERVICII TOPANA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;896;B;OT;Olt;38918813;GOSPODARIREA UTILITATILOR PUBLICE MIHAIESTI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;897;B;OT;Olt;37517511;UTILSERV IANCA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;898;B;OT;Olt;32267317;URBAN ACTIV SERV SRL;ACTIV;Operativa;8413;Administrație și servicii publice
+local;899;B;OT;Olt;35604867;PRESTSERV GHIMPETENI SRL;ACTIV;Operativa;1071;Industrie, apărare, minerit
+local;900;B;OT;Olt;33537869;PREST ADP GRADINILE SRL;ACTIV;Operativa;3700;Apă și canalizare
+local;901;B+D;OT;Olt;37742513;APA SI CANAL CALUI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;902;B+D;OT;Olt;30744673;EDILITARA GURA PADINII SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;903;B;OT;Olt;37101306;OSICAPREST SERVCONS SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;904;B;OT;Olt;36470879;APA CANAL GAVANESTI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;905;B;OT;Olt;47144541;APA CANALIZARE EPURARE APE UZATE SOPARLITA S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;906;B;OT;Olt;21307548;COMPANIA DE APA OLT SA;ACTIV;Operativa;3600;Apă și canalizare
+local;907;B;PH;Prahova;14334078;PRAHOVA INDUSTRIAL PARC SA;ACTIV;Operativa;9411;Imobiliare, piețe, parcuri industriale
+local;908;B+D;PH;Prahova;14380546;PLOIESTI INDUSTRIAL PARC SA;ACTIV;Operativa;9411;Imobiliare, piețe, parcuri industriale
+local;909;B+D;PH;Prahova;14781823;COMPANIA DE SERVICII PUBLICE SI ENERGII REGENERABILE PRAHOVA S.A.;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;910;B;PH;Prahova;15201924;PLOPENI INDUSTRIAL PARC SA;ACTIV;Operativa;9411;Imobiliare, piețe, parcuri industriale
+local;911;B+D;PH;Prahova;16451651;BRAZI INDUSTRIAL PARC SA;ACTIV;Operativa;9411;Imobiliare, piețe, parcuri industriale
+local;912;B;PH;Prahova;28744019;SERVICIUL PUBLIC DE ALIMENTARE CU APA ARICESTII RAHTIVANI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;913;B;PH;Prahova;55142690;A.R.I.P.I. - ARICESTII RAHTIVANI INDUSTRIAL PARC INVEST S.R.L;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;914;B;PH;Prahova;47851224;SERVICII DE GOSPODARIRE COMUNALA ARICESTII RAHTIVANI SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;915;B;PH;Prahova;37027617;SERVICII DE GOSPODARIRE LOCALA VALEA DOFTANEI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;916;B;PH;Prahova;46595659;TURISM VALEA DOFTANEI S.R.L.;ACTIV;Operativa;9329;Sport, cultură, turism, agrement
+local;917;B+D;PH;Prahova;28308893;SERVICII APA, CANAL, SALUBRITATE, FILIPESTII DE PADURE SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;918;B;PH;Prahova;39505360;APA-CANAL MANECIU S.R.L;ACTIV;Operativa;3600;Apă și canalizare
+local;919;B;PH;Prahova;36016121;APA SI CANAL BUCOV SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;920;B+D;PH;Prahova;41177183;AQUA IMPECABIL S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;921;B+D;PH;Prahova;26638950;CONCORDIA UZINA ELECTRICA FLORESTI SRL;ACTIV;Operativa;3511;Energie, gaze, combustibil
+local;922;B+D;PH;Prahova;27334533;FLOR ECO SERVICII DE CURATENIE SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;923;B+D;PH;Prahova;30069852;COLECT RECUNOSTINTA SERV SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;924;B+D;PH;Prahova;28085937;SERVICII EDILITARE PLOPENI SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;925;B+D;PH;Prahova;30774291;SERVICII URBANE STATIUNEA AZUGA SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;926;B+D;PH;Prahova;24304481;APACONS SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;927;B;PH;Prahova;49052550;APA-CANAL PAULESTI S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;928;B+D;PH;Prahova;21610575;TRANSPORT URBAN SINAIA SRL;ACTIV;Operativa;4939;Transport public și marfă
+local;929;B+D;PH;Prahova;27249969;SINAIA FOREVER SRL;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;930;B;PH;Prahova;45757485;COMPANIA DE SERVICII PUBLICE BANESTI S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;931;B+D;PH;Prahova;1343872;REGIA AUTONOMA DE SERVICII PUBLICE PLOIESTI RA;ACTIV;Operativa;8411;Administrație și servicii publice
+local;932;B+D;PH;Prahova;1355770;TRANSPORT CALATORI EXPRESS S.A.;ACTIV;Operativa;4931;Transport public și marfă
+local;933;B;PH;Prahova;1356295;HALE SI PIETE SA;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;934;B+D;PH;Prahova;27449967;SERVICII DE GOSPODARIRE URBANA PLOIESTI SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;935;B;PH;Prahova;46877331;TERMO PLOIESTI SRL;ACTIV;Operativa;3530;Termoficare
+local;936;B;PH;Prahova;49925930;AQUACEPTURA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;937;B;PH;Prahova;41712847;PARC INDUSTRIAL STREJNICU S.R.L.;ACTIV;Operativa;9411;Imobiliare, piețe, parcuri industriale
+local;938;B;PH;Prahova;33576280;ECO SERVICIUL APA-CANAL-SALUBRIZARE TIRGSORU VECHI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;939;B+D;PH;Prahova;40119192;SERVICII COMUNALE TARGSORU VECHI S.R.L.;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;940;B+D;PH;Prahova;26338049;VODNA-ECOSAL SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;941;B;PH;Prahova;27758318;AQUASAL UTILSERV SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;942;B;PH;Prahova;31229161;EDIL CANAL SERV GORGOTA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;943;B;PH;Prahova;39526451;PARC INDUSTRIAL BREAZA S.R.L.;ACTIV;Operativa;9411;Imobiliare, piețe, parcuri industriale
+local;944;B;PH;Prahova;42026545;APA FILIPESTII DE TARG S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;945;B;PH;Prahova;46572574;APA CANAL CORNU S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;946;B+D;PH;Prahova;43476688;CARAIMAN COMSERV S.R.L.;ACTIV;Operativa;8299;Imobiliare, piețe, parcuri industriale
+local;947;B;PH;Prahova;26670500;APACOC-MISLII SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;948;B;PH;Prahova;26584132;SALUB INTERSERV SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;949;B;PH;Prahova;27576308;MERENDA PRIM SRL;ACTIV;Intrerupere temporara;5621;Sport, cultură, turism, agrement
+local;950;B+D;PH;Prahova;16826034;HIDRO PRAHOVA SA;ACTIV;Operativa;3600;Apă și canalizare
+local;951;B+D;SJ;Sălaj;10683385;TRANSURBIS SA;ACTIV;Operativa;4931;Transport public și marfă
+local;952;B+D;SJ;Sălaj;27243753;CITADIN ZALAU SRL;ACTIV;Operativa;4211;Drumuri și construcții
+local;953;B+D;SJ;Sălaj;27840794;NUSFALAU SERV SRL;ACTIV;Operativa;4211;Drumuri și construcții
+local;954;B+D;SJ;Sălaj;27314102;GOSPODARIE COMUNALA SARMASAG SRL;ACTIV;Operativa;4211;Drumuri și construcții
+local;955;B+D;SJ;Sălaj;27850739;PAZA OBIECTIVE SI INTERVENTIE SRL;ACTIV;Operativa;8010;Pază și protecție
+local;956;B+D;SJ;Sălaj;14543228;PARC INDUSTRIAL SRL;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;957;B+D;SJ;Sălaj;27314064;CRASNA-SERV SRL;ACTIV;Operativa;4211;Drumuri și construcții
+local;958;B;SJ;Sălaj;45666506;CRASNA SERV CONSTRUCT S.R.L.;ACTIV;Operativa;4312;Drumuri și construcții
+local;959;B;SJ;Sălaj;45666522;CRASNA PREST S.R.L.;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;960;B+D;SJ;Sălaj;28478049;COMPANIA DE SERVICII FILDU SRL;ACTIV;Intrerupere temporara;4211;Drumuri și construcții
+local;961;B;SJ;Sălaj;201217;COMPANIA DE APA SOMES SA;ACTIV;Operativa;3600;Apă și canalizare
+local;962;B;SJ;Sălaj;44983166;UPL ZIMBOR S.R.L.;ACTIV;Operativa;4120;Drumuri și construcții
+local;963;B;SM;Satu Mare;38575251;BELSALROM S.R.L.;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;964;B+D;SM;Satu Mare;38679821;SERVICII PUBLICE BOGDAND S.R.L.;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;965;B;SM;Satu Mare;47794250;PUBLISERV ECO OAS S.R.L.;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;966;B;SM;Satu Mare;41669410;APA-CANAL ANDRID-PISCOLT S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;967;B+D;SM;Satu Mare;32537992;TUR-SOMES LIVADA SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;968;B+D;SM;Satu Mare;41691442;TUR-OAS S.R.L.;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;969;B+D;SM;Satu Mare;41902558;SERVICIUL DE APA SI CANAL GHERTA MICA S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;970;B;SM;Satu Mare;38698980;SALUBRIZARE SUPUR S.R.L.;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;971;B;SM;Satu Mare;27256818;SALGARDENPREST TASNAD SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;972;B;SM;Satu Mare;27389563;OCOLUL SILVIC ARDUD RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;973;B+D;SM;Satu Mare;642787;AEROPORTUL SATU MARE RA;ACTIV;Operativa;5223;Porturi, aeroporturi, parcări
+local;974;B+D;SM;Satu Mare;13658823;PALAT JUD SRL;ACTIV;Operativa;5621;Sport, cultură, turism, agrement
+local;975;B;SM;Satu Mare;38644335;CRASNA ACAS S.R.L.;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;976;B;SM;Satu Mare;32818882;VALEA MEDISA SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;977;B;SM;Satu Mare;25950367;IERUL TIREAM SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;978;B;SM;Satu Mare;33624337;SCHWABEN BUSINESS PARK PETRESTI SRL;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;979;B+D;SM;Satu Mare;38580606;SERVICII PUBLICE HODOD S.R.L.;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;980;B+D;SM;Satu Mare;18171186;TRANSURBAN SA;ACTIV;Operativa;4931;Transport public și marfă
+local;981;B;SM;Satu Mare;33676263;PIETE -PARCARI SRL;ACTIV;Operativa;6831;Imobiliare, piețe, parcuri industriale
+local;982;B+D;SM;Satu Mare;41439578;CAREI TRANS BUS S.R.L.;ACTIV;Operativa;4931;Transport public și marfă
+local;983;B+D;SM;Satu Mare;43526565;APA-CANAL CAMIN S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;984;B;SM;Satu Mare;16844952;APASERV SATU MARE SA;ACTIV;Operativa;3600;Apă și canalizare
+local;985;B+D;SB;Sibiu;9735812;MEDITUR SA;ACTIV;Operativa;4931;Transport public și marfă
+local;986;B;SB;Sibiu;27856405;PIATA PRIM-COM SA;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;987;B;SB;Sibiu;16915867;REGIA PUBLICA LOCALA OCOLUL SILVIC CINDREL RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;988;B;SB;Sibiu;28644672;REGIA PUBLICA LOCALA OCOLUL SILVIC GURA RAULUI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;989;B;SB;Sibiu;46622524;CENPELCO S.R.L.;ACTIV;Operativa;4673;Comerț și altele
+local;990;B+D;SB;Sibiu;11766659;GOSPODARIRE ORASENEASCA AVRIG SA;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;991;B;SB;Sibiu;18490657;OCOLUL SILVIC IZVORUL FLORII RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;992;B+D;SB;Sibiu;14377605;PARCURI INDUSTRIALE SIBIU - SURA MICA SA;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;993;B;SB;Sibiu;44912025;GOSPODARIRE COMUNALA LOCALA SURA MARE S.R.L.;ACTIV;Operativa;4211;Drumuri și construcții
+local;994;B;SB;Sibiu;17454834;OCOLUL SILVIC DEALUL SIBIULUI RA;ACTIV;Operativa;0220;Păduri (ocoale silvice)
+local;995;B;SB;Sibiu;22140498;REGIA PUBLICA LOCALA OCOLUL SILVIC TALMACIU RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;996;B;SB;Sibiu;28396127;APA-CANAL TALMACIU SRL;ACTIV;Operativa;3700;Apă și canalizare
+local;997;B+D;SB;Sibiu;789401;TURSIB SA;ACTIV;Operativa;4931;Transport public și marfă
+local;998;B;SB;Sibiu;2684932;URBANA SA;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;999;B;SB;Sibiu;27249764;PIETE SIBIU SA;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;1000;B+D;SB;Sibiu;17181335;SERVICII C.L.SALISTE SRL;ACTIV;Operativa;4211;Drumuri și construcții
+local;1001;B;SB;Sibiu;17613913;REGIA PUBLICA LOCALA OCOLUL SILVIC VALEA FRUMOASEI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;1002;B;SB;Sibiu;21602815;REGIA PUBLICA LOCALA-OCOLUL SILVIC VALEA SADULUI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;1003;B+D;SB;Sibiu;33599993;GOSPODARIE ORASENEASCA CISNADIE S.A.;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;1004;B+D;SB;Sibiu;39648971;SOPA SELIMBAR S.R.L.;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;1005;B;SB;Sibiu;16727448;OCOLUL SILVIC RASINARI RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;1006;B+D;SB;Sibiu;27804376;GOSPODARIRE COMUNALA LOCALA RASINARI SRL;ACTIV;Operativa;4211;Drumuri și construcții
+local;1007;B+D;SB;Sibiu;2577146;AEROPORTUL INTERNATIONAL SIBIU RA;ACTIV;Operativa;5223;Porturi, aeroporturi, parcări
+local;1008;B+D;SB;Sibiu;11766640;DRUMURI SI PODURI SA;ACTIV;Operativa;4211;Drumuri și construcții
+local;1009;B;SB;Sibiu;28355992;LACURILE NATURALE OCNA SIBIULUI SA;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;1010;B+D;SB;Sibiu;30029890;EDIL PORUMBACU SRL;ACTIV;Intrerupere temporara;4221;Drumuri și construcții
+local;1011;B;SB;Sibiu;29587621;APA CANAL TURNU ROSU SRL;ACTIV;Operativa;3700;Apă și canalizare
+local;1012;B;SB;Sibiu;19502679;APA TARNAVEI MARI SA;ACTIV;Operativa;3600;Apă și canalizare
+local;1013;B;SB;Sibiu;2684940;APA CANAL SIBIU S.A.;ACTIV;Operativa;3600;Apă și canalizare
+local;1014;B+D;SB;Sibiu;24898139;ECO - SAL SA;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;1015;B;SV;Suceava;2563140;SERVICII COMUNALE SA;ACTIV;Operativa;3530;Termoficare
+local;1016;B+D;SV;Suceava;713454;AEROPORTUL STEFAN CEL MARE SUCEAVA RA;ACTIV;Operativa;5223;Porturi, aeroporturi, parcări
+local;1017;B;SV;Suceava;41948687;PARCURI INDUSTRIALE BUCOVINA S.A.;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;1018;B;SV;Suceava;17791716;TRANSPORT PUBLIC LOCAL SA;ACTIV;Operativa;4931;Transport public și marfă
+local;1019;B+D;SV;Suceava;34419659;TRANSAGENT S.R.L.;ACTIV;Operativa;3530;Termoficare
+local;1020;B;SV;Suceava;47387460;SERVICII COMUNALE FUNDU MOLDOVEI S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;1021;B;SV;Suceava;50195359;COMARB-SERVICII COMUNALE S.R.L;ACTIV;Operativa;3700;Apă și canalizare
+local;1022;B;SV;Suceava;27306940;SERVICII COMUNALE SIRET SA;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;1023;B;SV;Suceava;35886504;INDUSTRIAL PARK EAST EUROPEAN BORDER S.R.L.;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;1024;B;SV;Suceava;50765344;PARC INDUSTRIAL SIRET S.R.L;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;1025;B+D;SV;Suceava;27256656;UTILITATI COMUNALE OSTRA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1026;B+D;SV;Suceava;44321002;SERVICII COMUNALE MANASTIREA HUMORULUI S.R.L.;ACTIV;Operativa;3700;Apă și canalizare
+local;1027;B;SV;Suceava;713519;ACET SA;ACTIV;Operativa;3600;Apă și canalizare
+local;1028;B;SV;Suceava;43482469;HDS-SERVICII PUBLICE S.R.L.;ACTIV;Operativa;4211;Drumuri și construcții
+local;1029;B;SV;Suceava;47940534;HDS CASUTA CU BUCATE S.R.L.;ACTIV;Operativa;5610;Sport, cultură, turism, agrement
+local;1030;B;SV;Suceava;29813109;APA CANAL CIPRIAN PORUMBESCU SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1031;B+D;TR;Teleorman;30055849;LOCAL URBAN SRL;ACTIV;Operativa;8413;Administrație și servicii publice
+local;1032;B;TR;Teleorman;31892929;SALUBRITATE-TURNU SRL;ACTIV;Operativa;8129;Spații verzi, curățenie, întreținere
+local;1033;B+D;TR;Teleorman;27223071;POROSCHIA COM SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;1034;B;TR;Teleorman;44084496;GOSPODARIA COMUNALA NANOV S.R.L.;ACTIV;Operativa;8129;Spații verzi, curățenie, întreținere
+local;1035;B;TR;Teleorman;47768898;SERVICII ADMINISTRATIV-PUBLICE PUTINEIU S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;1036;B;TR;Teleorman;22566249;STEAUA ROSIE RASMIRESTI SRL;ACTIV;Operativa;0111;Agricultură și pescuit
+local;1037;B;TR;Teleorman;36140757;CONSTRUCT CONTESTI SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;1038;B;TR;Teleorman;43777753;ADMINISTRATIV SERVICII LITA S.R.L.;ACTIV;Operativa;8129;Spații verzi, curățenie, întreținere
+local;1039;B;TR;Teleorman;30555135;APA COM LUNCA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1040;B;TR;Teleorman;22224874;APA SERV SA;ACTIV;Operativa;3600;Apă și canalizare
+local;1041;B+D;TR;Teleorman;27259180;ADMINISTRATIA STRAZILOR,CONSTRUCTII EDILITARE SRL;ACTIV;Operativa;2399;Drumuri și construcții
+local;1042;B+D;TR;Teleorman;27259199;SERVICIUL SANITAR VETERINAR SRL;ACTIV;Operativa;7500;Sănătate
+local;1043;B;TR;Teleorman;27259202;SERVICII PUBLICE ALEXANDRIA S.R.L.;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;1044;B+D;TR;Teleorman;33930760;PRIMALEX PROIECT TEL SRL;ACTIV;Operativa;7112;Cercetare și inginerie
+local;1045;B;TR;Teleorman;17670528;EUROBAC SRL;ACTIV;Operativa;5030;Transport public și marfă
+local;1046;B+D;TR;Teleorman;25648815;PISCICOLA TELEORMAN SRL;ACTIV;Operativa;8411;Administrație și servicii publice
+local;1047;B+D;TR;Teleorman;26454388;URBIS SERVCONSTRUCT S.R.L.;ACTIV;Operativa;8129;Spații verzi, curățenie, întreținere
+local;1048;B+D;TR;Teleorman;28268713;URBANA SERV SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;1049;B;TR;Teleorman;38149574;SERVICIUL PUBLIC DE GOSPODARIRE COMUNALA AL COMUNEI MAGURA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1050;B;TR;Teleorman;30859266;PLOSCA SERV SRL;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;1051;B+D;TR;Teleorman;39020143;AQUA STOROBANEASA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1052;B+D;TR;Teleorman;18543689;PLOPCONSTRUCT SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;1053;B;TR;Teleorman;30853905;APA PLOPII-SLAVITESTI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1054;B;TR;Teleorman;15643101;PRIMAS SRL;ACTIV;Operativa;4711;Comerț și altele
+local;1055;B;TR;Teleorman;27321746;APA SAT SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1056;B;TR;Teleorman;43937854;A.D.P. IZVOR S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;1057;B;TR;Teleorman;43152096;PIATA AGROALIMENTARA SMARDIOASA S.R.L.;ACTIV;Operativa;4781;Comerț și altele
+local;1058;B+D;TR;Teleorman;29521783;SERVICIUL DE GOSPODARIRE COMUNALA CALINESTI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1059;B;TR;Teleorman;27274156;GRATIASERV SRL;ACTIV;Operativa;8411;Administrație și servicii publice
+local;1060;B+D;TR;Teleorman;27264080;PRESTOSERV COSMESTI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1061;B+D;TR;Teleorman;24353417;CONSTAL TALPA SRL;ACTIV;Operativa;0111;Agricultură și pescuit
+local;1062;B;TR;Teleorman;33293110;AQA TALPA - TR SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1063;B+D;TR;Teleorman;39500672;URBIS VEDEA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1064;B+D;TR;Teleorman;25040361;SPITALUL ORASENESC SRL;ACTIV;Operativa;8610;Sănătate
+local;1065;B+D;TR;Teleorman;35521745;SALUBRIS OLT SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;1066;B;TR;Teleorman;37953138;APA CANAL CLP TR SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1067;B+D;TR;Teleorman;31726268;PRESTARI SERVICII SILISTEA SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;1068;B+D;TR;Teleorman;31001189;PROSALUBRIS SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;1069;B;TR;Teleorman;42439142;SERVICIUL PUBLIC DE GOSPODARIRE COMUNALA AL COMUNEI RADOIESTI S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;1070;B;TR;Teleorman;44062749;SCRIOASTEA INVEST S.R.L.;ACTIV;Operativa;4211;Drumuri și construcții
+local;1071;B;TR;Teleorman;45467210;SERVICII ADMINISTRATIV-PUBLICE DRACEA S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;1072;B;TR;Teleorman;44766906;APA BECIU S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;1073;B+D;TR;Teleorman;42895424;APA SERV COMUNA PURANI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1074;B+D;TR;Teleorman;30638745;SERVLOC FRASINET SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1075;B;TR;Teleorman;40507704;APA CANAL SAELELE S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;1076;B+D;TR;Teleorman;23686774;SAL PROIECT SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;1077;B+D;TM;Timiș;7283303;PEISAJ HOSTA SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;1078;B+D;TM;Timiș;30163492;STRAND TERMAL DETA SRL;ACTIV;Operativa;9329;Sport, cultură, turism, agrement
+local;1079;B;TM;Timiș;2507922;TRANSPORT MIXT FAGETEANA SA;ACTIV;Operativa;4939;Transport public și marfă
+local;1080;B;TM;Timiș;2509478;ROMSTRAND SA;ACTIV;Operativa;5630;Sport, cultură, turism, agrement
+local;1081;B+D;TM;Timiș;12649037;CONS PRIFAD SRL;ACTIV;Operativa;8412;Administrație și servicii publice
+local;1082;B;TM;Timiș;18663200;REGIA PUBLICA LOCALA-OCOLUL SILVIC STEJARUL RA;ACTIV;Operativa;0210;Păduri (ocoale silvice)
+local;1083;D;TM;Timiș;11193209;RUWATIM SMDP SRL;INACTIV;Lichidare;7022;Comerț și altele
+local;1084;B;TM;Timiș;32539748;SERVICE CONS PREST SRL;ACTIV;Operativa;4520;Comerț și altele
+local;1085;B;TM;Timiș;35307629;CONSLOCSERV PECIU NOU SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1086;B+D;TM;Timiș;27645548;GOSPODARIE COMUNALA LENAUHEIM SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1087;B;TM;Timiș;31628499;RURAL DEVELOPMENT TORMAC SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;1088;B;TM;Timiș;45749237;APA-CANAL DAROVA S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;1089;B;TM;Timiș;29559184;PRIMA VARIAS SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1090;B+D;TM;Timiș;17866940;ARANKA SERVCOM SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1091;B+D;TM;Timiș;32530994;MAURA STAR BISNOV SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;1092;B+D;TM;Timiș;32531051;ZELENATA TREVA SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;1093;B+D;TM;Timiș;32531094;KAMAK STAR BISNOV SRL;ACTIV;Operativa;4211;Drumuri și construcții
+local;1094;B;TM;Timiș;16906125;GOSAN SRL;ACTIV;Operativa;3530;Termoficare
+local;1095;B+D;TM;Timiș;28888987;STV SANNICOLAU MARE SRL;ACTIV;Operativa;6020;Media, IT, telecom, poștă
+local;1096;B+D;TM;Timiș;28403313;MOSNITEANA SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;1097;B;TM;Timiș;34703536;GREEN - SES PREST SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;1098;B+D;TM;Timiș;38810764;MOSNITEANA SECURITY S.R.L.;ACTIV;Operativa;8010;Pază și protecție
+local;1099;B;TM;Timiș;42046577;DUMBRAVITA TV S.R.L.;ACTIV;Operativa;6020;Media, IT, telecom, poștă
+local;1100;B;TM;Timiș;31394843;AQUA DUMBRAVITA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1101;B;TM;Timiș;31696884;DUMBRAVITA INVESTITII SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;1102;B;TM;Timiș;32003420;ECO 6 SATCHINEZ SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;1103;B+D;TM;Timiș;39363621;AQUA PERIAM S.R.L.;ACTIV;Operativa;4322;Drumuri și construcții
+local;1104;B;TM;Timiș;14717383;GIROCEANA SRL;ACTIV;Operativa;4939;Transport public și marfă
+local;1105;B+D;TM;Timiș;28408302;SERVICIU PUBLIC PRESTARI SERVICII BEBA VECHE SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;1106;B;TM;Timiș;34550637;CONSTRUCTII BEBA VECHE 2015 SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;1107;B;TM;Timiș;34693785;SPATII VERZI BEBA VECHE SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;1108;B+D;TM;Timiș;37306760;SOCIETATEA DE ADMINISTRARE A DOMENIULUI PUBLIC GHIRODA SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;1109;B+D;TM;Timiș;27235572;GOSPODARIE COMUNALA GIARMATA SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;1110;B+D;TM;Timiș;1816890;HORTICULTURA SA;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;1111;B;TM;Timiș;2487361;PIETE SA;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;1112;B+D;TM;Timiș;2490570;SOCIETATEA DE TRANSPORT PUBLIC TIMISOARA S.A.;ACTIV;Operativa;4931;Transport public și marfă
+local;1113;B+D;TM;Timiș;3286536;DRUMURI MUNICIPALE TIMISOARA SA;ACTIV;Operativa;4211;Drumuri și construcții
+local;1114;B;TM;Timiș;34542642;START AFACERI T & D SRL;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;1115;B;TM;Timiș;45751873;AGENTIA DE ACHIZITII PUBLICE TIMISOARA S.R.L.;ACTIV;Operativa;8411;Administrație și servicii publice
+local;1116;B;TM;Timiș;46123060;ENERGYPROD SUNNY S.R.L.;ACTIV;Operativa;3511;Energie, gaze, combustibil
+local;1117;B;TM;Timiș;47568857;UZINA ENERGETICA TIMISOARA S.R.L;ACTIV;Operativa;3511;Energie, gaze, combustibil
+local;1118;B;TM;Timiș;47568962;UZINA ENERGIE SOLARA TIMISOARA S.R.L.;ACTIV;Operativa;3511;Energie, gaze, combustibil
+local;1119;B+D;TM;Timiș;28924478;PARTANA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1120;B+D;TM;Timiș;43502159;EDIL UIHEI S.R.L.;ACTIV;Operativa;8121;Spații verzi, curățenie, întreținere
+local;1121;B;TM;Timiș;33237519;BM - DN TORONTAL SRL;ACTIV;Operativa;8110;Spații verzi, curățenie, întreținere
+local;1122;B+D;TM;Timiș;34650504;AQUATORONTAL SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1123;B;TM;Timiș;39112506;APA-CANAL TOMNATIC S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;1124;B;TM;Timiș;3041480;AQUATIM SA;ACTIV;Operativa;3600;Apă și canalizare
+local;1125;B+D;TM;Timiș;44095479;TRANSPORT LOCAL LUGOJ S.R.L.;ACTIV;Operativa;4931;Transport public și marfă
+local;1126;B+D;TM;Timiș;44098424;APA-CANAL LUGOJ S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;1127;B;TM;Timiș;45053137;ADMINISTRARE PATRIMONIU LUGOJ S.R.L.;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;1128;B;TL;Tulcea;44713464;SERVICII PUBLICE ISACCEA S.R.L.;ACTIV;Operativa;4931;Transport public și marfă
+local;1129;B+D;TL;Tulcea;27642550;EDILITAR SALUB-TERM SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;1130;B;TL;Tulcea;27287849;A.S.P.L. SULINA SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;1131;B;TL;Tulcea;10644513;TRANSPORT PUBLIC SA;ACTIV;Operativa;4931;Transport public și marfă
+local;1132;B+D;TL;Tulcea;16775941;AQUASERV SA;ACTIV;Operativa;3600;Apă și canalizare
+local;1133;B;TL;Tulcea;17747931;ENERGOTERM SA;INACTIV;Insolventa;3530;Termoficare
+local;1134;B;TL;Tulcea;18632522;AGROPIETE SA;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;1135;B+D;TL;Tulcea;22618640;SERVICII PUBLICE SA;ACTIV;Operativa;3900;Salubritate și deșeuri
+local;1136;B+D;TL;Tulcea;2647128;REGIA AUTONOMA AEROPORTUL DELTA DUNARII TULCEA RA;ACTIV;Operativa;5223;Porturi, aeroporturi, parcări
+local;1137;B;TL;Tulcea;3053425;ADMINISTRATIA ZONEI LIBERE SULINA RA;ACTIV;Operativa;5222;Porturi, aeroporturi, parcări
+local;1138;B;TL;Tulcea;27436894;SERVICII LOCALE IZVOARELE SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1139;B;TL;Tulcea;27261300;UTILITATI PUBLICE LUNCAVITA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1140;B;TL;Tulcea;36526414;APA SERV TOPOLOG SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1141;B;TL;Tulcea;36480325;GOSPODARIREA APELOR SI SERVICIILOR FRECATEI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1142;B+D;TL;Tulcea;30744045;UTILITATI PUBLICE NALBANT SRL;ACTIV;Intrerupere temporara;8010;Pază și protecție
+local;1143;B;TL;Tulcea;29557787;UTILITATI PUBLICE NUFARU SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1144;B+D;TL;Tulcea;30765218;SERVICII PUBLICE GOSCOM SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1145;B+D;TL;Tulcea;28260493;SERVICII PUBLICE CASIMCEA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1146;B+D;TL;Tulcea;27275976;UZINA DE APA SFANTU GHEORGHE SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1147;B;TL;Tulcea;39177157;ALIMENTARE CU APA DOROBANTU S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;1148;B+D;TL;Tulcea;27326778;PATRIMONIU LOCALITATE C. A.ROSETTI SRL;ACTIV;Intrerupere temporara;4312;Drumuri și construcții
+local;1149;B+D;TL;Tulcea;30673769;SERVICII LOCALE TURCOAIA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1150;B;TL;Tulcea;27662328;SERVICII LOCALE PECENEAGA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1151;B;TL;Tulcea;35890211;SERVICII PUBLICE JURILOVCA SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1152;B+D;TL;Tulcea;32081372;EDILITAR GRECI SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1153;B+D;TL;Tulcea;27811667;UTILITATI SI SERVICII PUBLICE MURIGHIOL SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;1154;B;TL;Tulcea;39074720;SERVICII PUBLICE CERNA S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;1155;B;TL;Tulcea;42312822;SERVICII PUBLICE OSTROV S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;1156;B;TL;Tulcea;29448577;SERVICII PUBLICE BESTEPE SRL;ACTIV;Operativa;3600;Apă și canalizare
+local;1157;B+D;TL;Tulcea;33504764;ECOSALTECH S.A.;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;1158;B+D;VL;Vâlcea;30486167;CONTIL PREST DAESTI S.R.L.;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;1159;B;VL;Vâlcea;10524177;ETA SA;ACTIV;Operativa;4931;Transport public și marfă
+local;1160;B;VL;Vâlcea;13462877;CENTRUL DE AFACERI FLANDRA-VALCEA SA;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;1161;B;VL;Vâlcea;16468149;APAVIL SA;ACTIV;Operativa;3600;Apă și canalizare
+local;1162;B+D;VL;Vâlcea;27289734;PIETE PREST SA;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;1163;B+D;VL;Vâlcea;7796899;REGIA AUTONOMA JUDETEANA DE DRUMURI SI PODURI VALCEA RA;ACTIV;Operativa;4211;Drumuri și construcții
+local;1164;B+D;VL;Vâlcea;24423199;PRELCET SA;ACTIV;Operativa;3311;Industrie, apărare, minerit
+local;1165;B+D;VL;Vâlcea;27058888;VILCET ENERGY SRL;ACTIV;Operativa;3511;Energie, gaze, combustibil
+local;1166;B+D;VL;Vâlcea;31557797;PARC IND VALCEA S.A.;ACTIV;Operativa;9411;Imobiliare, piețe, parcuri industriale
+local;1167;B;VL;Vâlcea;34964388;CETPREST S.R.L.;ACTIV;Operativa;8010;Pază și protecție
+local;1168;B;VL;Vâlcea;48277899;EDIL TRANS HOREZU S.R.L.;ACTIV;Operativa;4931;Transport public și marfă
+local;1169;B;VL;Vâlcea;50245813;BALCESTI SERVICII PUBLICE S.R.L.;ACTIV;Operativa;8129;Spații verzi, curățenie, întreținere
+local;1170;B;VL;Vâlcea;18917384;PREST SERV GRADISTEA SRL;ACTIV;Operativa;2511;Industrie, apărare, minerit
+local;1171;B+D;VL;Vâlcea;32891565;GOSPODARIE COM MATEESTI SRL;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;1172;B+D;VL;Vâlcea;30955972;GOSPODARIRE LOCALA BERBESTI S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;1173;B;VL;Vâlcea;38348755;PRIMCOM ZATRENI S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;1174;B+D;VL;Vâlcea;30896051;ROESTI PREST S.R.L.;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;1175;B;VL;Vâlcea;36476464;APA CANAL COSTESTI S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;1176;B;VL;Vâlcea;37057162;APA CANAL SLATIOARA S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;1177;B+D;VL;Vâlcea;31924214;GOSPODARIRE LOCALA FIRTATESTI S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;1178;B+D;VL;Vâlcea;40623741;DOMENIUL SKIABIL VOINEASA S.R.L.;ACTIV;Operativa;4939;Transport public și marfă
+local;1179;B;VL;Vâlcea;36210321;APA CANAL BUILA S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;1180;B+D;VL;Vâlcea;32361828;SEDRAMUN ACTIV S.R.L.;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;1181;B;VL;Vâlcea;36526384;APA-CANAL ORLESTI-SCUNDU S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;1182;B;VL;Vâlcea;43668284;PRESADMIN S.R.L.;ACTIV;Operativa;4211;Drumuri și construcții
+local;1183;B;VS;Vaslui;11711424;TRANSURB SA;ACTIV;Operativa;4931;Transport public și marfă
+local;1184;B+D;VS;Vaslui;11711432;GOSCOM VASLUI SA;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;1185;B;VS;Vaslui;32380315;LOCATIVA VASLUI SRL;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;1186;B;VS;Vaslui;10946600;LUCRARI DRUMURI SI PODURI SA VASLUI;ACTIV;Operativa;4211;Drumuri și construcții
+local;1187;B;VS;Vaslui;25377422;CENTRUL DE RESURSE PENTRU AFACERI VASLUI - CRAV SA;ACTIV;Operativa;6820;Imobiliare, piețe, parcuri industriale
+local;1188;B;VS;Vaslui;30371485;STEFSALUBSERV SRL;ACTIV;Operativa;8110;Spații verzi, curățenie, întreținere
+local;1189;B+D;VS;Vaslui;28147657;ECOSALUBRIZARE PREST SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;1190;B+D;VS;Vaslui;28323214;PARCURI VERZI&URBAN TRANS S.R.L.;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;1191;B+D;VS;Vaslui;10470956;SOCIETATE PENTRU LUCRARI DE DRUMURI SI PODURI REISER S.A.;ACTIV;Operativa;4211;Drumuri și construcții
+local;1192;B+D;VS;Vaslui;18916672;COMPANIA DE UTILITATI PUBLICE SA;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;1193;B+D;VS;Vaslui;25929640;UTILITATI SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;1194;B;VS;Vaslui;17986823;AQUAVAS SA;ACTIV;Operativa;3600;Apă și canalizare
+local;1195;B+D;VN;Vrancea;36942270;SERVICIUL UTILITATI PUBLICE TULNICI SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;1196;B;VN;Vrancea;44084178;PRESTARI SERVICII MAICANESTI S.R.L.;ACTIV;Operativa;4120;Drumuri și construcții
+local;1197;B+D;VN;Vrancea;30964121;SERVICII URBANE ODOBESTI SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;1198;B;VN;Vrancea;35196636;PRESTARI SERVICII TATARANU SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;1199;B+D;VN;Vrancea;44375312;PARC INDUSTRIAL VRANCEA S.R.L.;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;1200;B+D;VN;Vrancea;30459529;PRESTARI SERVICII CIORASTI SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;1201;B+D;VN;Vrancea;27962317;UTILITATI PUBLICE MUNICIPALE ADJUD SRL;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;1202;B;VN;Vrancea;1455655;APOTERM SA;ACTIV;Operativa;8130;Spații verzi, curățenie, întreținere
+local;1203;B;VN;Vrancea;27430581;ADMINISTRATIA PIETELOR FOCSANI SA;ACTIV;Operativa;6832;Imobiliare, piețe, parcuri industriale
+local;1204;B+D;VN;Vrancea;36650489;PRESTARI SERVICII HOMOCEA SRL;ACTIV;Intrerupere temporara;4120;Drumuri și construcții
+local;1205;B;VN;Vrancea;43476130;PRESTARI SERVICII SLOBOZIA BRADULUI S.R.L.;ACTIV;Operativa;3600;Apă și canalizare
+local;1206;B+D;VN;Vrancea;27700057;D.U.S.P.I. SERV PANCIU SRL;ACTIV;Operativa;8129;Spații verzi, curățenie, întreținere
+local;1207;B+D;VN;Vrancea;36437589;SERVICII RURALE PAULESTI SRL;ACTIV;Operativa;8129;Spații verzi, curățenie, întreținere
+local;1208;B+D;VN;Vrancea;37905750;PRESTARI SERVICII RASTOACA SRL;ACTIV;Operativa;4120;Drumuri și construcții
+local;1209;B;VN;Vrancea;1443170;COMPANIA DE UTILITATI PUBLICE SA;ACTIV;Operativa;3600;Apă și canalizare
+local;1210;B;VN;Vrancea;25616767;SALUBRIZARE SI SERVICII PUBLICE FOCSANI SA;ACTIV;Operativa;3811;Salubritate și deșeuri
+local;1211;B;VN;Vrancea;10099760;TRANSPORT PUBLIC SA;ACTIV;Operativa;4931;Transport public și marfă
+local;1212;B;VL;Vâlcea;10102377;C.E.T. GOVORA SA;INACTIV;Reorganizare;3530;Termoficare
+local;1213;B;VN;Vrancea;44041401;UAT CONSTRUCT ADJUD S.R.L.;INACTIV;Reorganizare;4120;Drumuri și construcții
+local;1214;B;PH;Prahova;16756117;COMPANIA PUBLICA BANESTI SA;INACTIV;Reorganizare;3600;Apă și canalizare
+local;1215;B+D;CJ;Cluj;7929510;DOMENIUL PUBLIC CIMPIA TURZII SA;INACTIV;Reorganizare;4211;Drumuri și construcții
+local;1216;B;CT;Constanța;28111335;CARSIUM EDIL SRL;INACTIV;Reorganizare;4120;Drumuri și construcții
+local;1217;B;NT;Neamț;7089677;COMPANIA MUNICIPALA DE INVESTITII URBAN S.R.L.;INACTIV;Reorganizare;6820;Imobiliare, piețe, parcuri industriale
+local;1218;B+D;NT;Neamț;19101430;PERLA INVEST SRL;INACTIV;Reorganizare;4939;Transport public și marfă
+local;1219;B+D;SB;Sibiu;3097146;DRUMURI SI PRESTARI CONSTRUCTII SA;INACTIV;Reorganizare;4211;Drumuri și construcții
+local;1220;B;B;București;37804055;COMPANIA MUNICIPALA ECO IGIENIZARE BUCURESTI S.A.;INACTIV;Insolventa;8129;Spații verzi, curățenie, întreținere
+local;1221;B+D;B;București;37991409;COMPANIA MUNICIPALA MANAGEMENTUL TRANSPORTULUI S.A.;INACTIV;Insolventa;6120;Media, IT, telecom, poștă
+local;1222;B+D;BN;Bistrița-Năsăud;571198;LUCRARI DRUMURI SI PODURI SA;INACTIV;Insolventa;4211;Drumuri și construcții
+local;1223;B+D;CT;Constanța;2749993;DRUMURI JUDETENE CONSTANTA S.A.;ACTIV;Operativa;4211;Drumuri și construcții
+local;1224;B+D;B;București;37804080;AS3 - ADMINISTRARE STRAZI S3 SRL;INACTIV;Insolventa;4211;Drumuri și construcții
+local;1225;B+D;B;București;38188050;SMART CITY INVEST S3 SRL;INACTIV;Insolventa;4120;Drumuri și construcții
+local;1226;B+D;B;București;14330840;ECONOMAT SECTOR 5 SRL;INACTIV;Insolventa;4722;Comerț și altele
+local;1227;B;TR;Teleorman;15691834;TR ADMINISTRARE IMOBILE SRL;INACTIV;Insolventa;6832;Imobiliare, piețe, parcuri industriale
+local;1228;B+D;BC;Bacău;36886430;SOCIETATEA DE SERVICII PUBLICE MUNICIPALE BACAU S.A.;INACTIV;Insolventa;8130;Spații verzi, curățenie, întreținere
+local;1229;B;CJ;Cluj;25430666;COMUNAL ECO SRL;INACTIV;Insolventa;3811;Salubritate și deșeuri
+local;1230;B+D;HR;Harghita;7416957;GOSPODARIE COMUNALA TUSNAD SRL;INACTIV;Insolventa;3600;Apă și canalizare
+local;1231;B+D;MM;Maramureș;39146967;BRADUL BAIUT S.R.L.;INACTIV;Insolventa;0210;Păduri (ocoale silvice)
+local;1232;B;CJ;Cluj;23503516;COMPANIA DE SALUBRITATE CAMPIA TURZII S.A.;INACTIV;Insolventa;3811;Salubritate și deșeuri
+local;1233;B;DJ;Dolj;39946056;SERVICIUL PUBLIC DE APA SI CANALIZARE CELARU S.R.L.;INACTIV;Insolventa;3600;Apă și canalizare
+local;1234;B;DJ;Dolj;40227356;APA GHINDENI S.R.L.;INACTIV;Insolventa;3600;Apă și canalizare
+local;1235;B+D;IF;Ilfov;40418917;ECO PREST JILAVA S.R.L.;INACTIV;Insolventa;8130;Spații verzi, curățenie, întreținere
+local;1236;B+D;HD;Hunedoara;14136224;CALOR SA;INACTIV;Insolventa;3530;Termoficare
+local;1237;B+D;VN;Vrancea;8123890;ENET SA;INACTIV;Insolventa;3530;Termoficare
+local;1238;B+D;GR;Giurgiu;31039442;GIURGIU SERVICII LOCALE S.A.;INACTIV;Insolventa;8411;Administrație și servicii publice
+local;1239;B+D;TM;Timiș;1846548;MERIDIAN 22 SA;INACTIV;Insolventa;3600;Apă și canalizare
+local;1240;B;VN;Vrancea;48473410;SOCIETATEA UTILITATI PUBLICE LOCALE MARASESTI S.R.L.;INACTIV;Insolventa;8129;Spații verzi, curățenie, întreținere
+local;1241;B+D;CT;Constanța;27312152;APOLLO ECOTERM SRL;INACTIV;Insolventa;3530;Termoficare
+local;1242;B+D;BV;Brașov;1129209;SERVICII SACELENE SRL;INACTIV;Insolventa;4931;Transport public și marfă
+local;1243;B;DJ;Dolj;32636112;DASACON STAL SRL;INACTIV;Insolventa;4120;Drumuri și construcții
+local;1244;B+D;TM;Timiș;16063013;COMPANIA LOCALA DE TERMOFICARE COLTERM SA;INACTIV;Insolventa;3530;Termoficare
+local;1245;B+D;TR;Teleorman;27253188;PUBLISERV VIDELE-POENI SRL;INACTIV;Insolventa;4399;Drumuri și construcții
+local;1246;B+D;DJ;Dolj;38636995;SERVICIUL DE UTILITATI PUBLICE VIRVORU DE JOS S.R.L.;INACTIV;Insolventa;3600;Apă și canalizare
+local;1247;D;CJ;Cluj;27312810;PAZA SI PROTECTIE CLUJ SRL;INACTIV;Faliment;8010;Pază și protecție
+local;1248;D;DB;Dâmbovița;31204132;PRESTARI SERVICII MUNICIPALE MORENI S.R.L.;INACTIV;Faliment;8130;Spații verzi, curățenie, întreținere
+local;1249;D;NT;Neamț;24607639;LOCATIVSERV SRL;INACTIV;Lichidare;6832;Imobiliare, piețe, parcuri industriale
+local;1250;D;AB;Alba;18843422;PARC INDUSTRIAL BLAJ-ALBA SA;INACTIV;Lichidare;6832;Imobiliare, piețe, parcuri industriale
+local;1251;D;AB;Alba;1770261;PREGO SA;INACTIV;Faliment;4120;Drumuri și construcții
+local;1252;D;AB;Alba;16228510;REGIA AUTONOMA LOCALA-OCOLUL SILVIC VALEA PIANULUI RA;INACTIV;Faliment;0210;Păduri (ocoale silvice)
+local;1253;D;AR;Arad;14593668;CENTRALA ELECTRICA DE TERMOFICARE ARAD SA;INACTIV;Faliment;3511;Energie, gaze, combustibil
+local;1254;D;BC;Bacău;14639374;C.E.T. SA;INACTIV;Faliment;3530;Termoficare
+local;1255;D;BC;Bacău;964383;COMUNAL SERVICE SA;INACTIV;Faliment;3600;Apă și canalizare
+local;1256;D;BC;Bacău;14382601;UZINA TERMICA COMANESTI SA;INACTIV;Faliment;3511;Energie, gaze, combustibil
+local;1257;D;BC;Bacău;966228;PREST SERV SA;INACTIV;Faliment;3600;Apă și canalizare
+local;1258;D;BC;Bacău;19129902;TERMON CT SA;INACTIV;Faliment;3530;Termoficare
+local;1259;D;BH;Bihor;7826698;SALUBRAM SA;INACTIV;Lichidare;3811;Salubritate și deșeuri
+local;1260;D;BH;Bihor;14790708;ELECTROCENTRALE ORADEA SA;INACTIV;Faliment;3530;Termoficare
+local;1261;D;BN;Bistrița-Năsăud;7216908;PRODITERM SA;INACTIV;Faliment;3530;Termoficare
+local;1262;D;BN;Bistrița-Năsăud;575491;GOSPODARIE COMUNALA SI LOCATIVA SA;INACTIV;Faliment;3600;Apă și canalizare
+local;1263;D;BT;Botoșani;17152208;APA GRUP SA;INACTIV;Faliment;3600;Apă și canalizare
+local;1264;D;BT;Botoșani;12918330;TERMICA SA;INACTIV;Faliment;3530;Termoficare
+local;1265;D;BT;Botoșani;11423049;GOSCOM SA;INACTIV;Faliment;3600;Apă și canalizare
+local;1266;D;BR;Brăila;3106589;CET SA;INACTIV;Faliment;3530;Termoficare
+local;1267;D;BR;Brăila;34567604;CIOCILE PANIFICATIE SES SRL;INACTIV;Faliment;1071;Industrie, apărare, minerit
+local;1268;D;BV;Brașov;14940619;COMPANIA DE CONSTRUCTII GENERALE SA;INACTIV;Lichidare;4211;Drumuri și construcții
+local;1269;D;BV;Brașov;14716787;CENTRALA ELECTRICA DE TERMOFICARE BRASOV SA;INACTIV;Faliment;3530;Termoficare
+local;1270;D;B;București;1590090;REGIA GENERALA DE APA BUCURESTI RA;INACTIV;Lichidare;3600;Apă și canalizare
+local;1271;D;B;București;13155899;ANTREPRIZA CONSTRUCTII MONTAJ LIRTRAC SA;INACTIV;Faliment;4299;Drumuri și construcții
+local;1272;D;B;București;37829351;COMPANIA MUNICIPALA SPORT PENTRU TOTI BUCURESTI S.A.;INACTIV;Faliment;9311;Sport, cultură, turism, agrement
+local;1273;D;B;București;37764937;COMPANIA MUNICIPALA CONSOLIDARI S.A.;INACTIV;Faliment;4399;Drumuri și construcții
+local;1274;D;B;București;37938251;COMPANIA MUNICIPALA MEDICALA BUCURESTI S.A.;INACTIV;Faliment;6832;Imobiliare, piețe, parcuri industriale
+local;1275;D;B;București;37991310;COMPANIA MUNICIPALA PROTECTIE CIVILA SI VOLUNTARIAT BUCURESTI S.A.;INACTIV;Dizolvare;8425;Pază și protecție
+local;1276;D;B;București;37992048;COMPANIA MUNICIPALA TEHNOLOGIA INFORMATIEI BUCURESTI S.A.;INACTIV;Lichidare;6203;Media, IT, telecom, poștă
+local;1277;D;B;București;38790403;COMPANIA MUNICIPALA CIMITIRE BUCURESTI S.A.;INACTIV;Lichidare;9603;Sport, cultură, turism, agrement
+local;1278;D;BZ;Buzău;23633001;PRESTCOM SERV SA;INACTIV;Dizolvare;4322;Drumuri și construcții
+local;1279;D;BZ;Buzău;25647640;NEWECO BUZAU SRL;INACTIV;Dizolvare;3832;Salubritate și deșeuri
+local;1280;D;CL;Călărași;14809819;ODOBESCU 2002 SRL;INACTIV;Lichidare;4939;Transport public și marfă
+local;1281;D;CL;Călărași;30427900;APA CANAL SALUBRIZARE PAZA SI GOSPODARIRE COMUNALA DRAGOS VODA SRL;INACTIV;Dizolvare;8130;Spații verzi, curățenie, întreținere
+local;1282;D;CL;Călărași;17921964;TERMOURBAN SRL;INACTIV;Faliment;3530;Termoficare
+local;1283;D;CL;Călărași;10888216;APA CANAL SA;INACTIV;Dizolvare;3600;Apă și canalizare
+local;1284;D;CL;Călărași;10888267;PAVAJE SPATII VERZI SA;INACTIV;Lichidare;4299;Drumuri și construcții
+local;1285;D;CS;Caraș-Severin;4606655;PRESCOM SA;INACTIV;Faliment;4931;Transport public și marfă
+local;1286;D;CS;Caraș-Severin;27082053;CET 2010 RESITA SRL;INACTIV;Faliment;3530;Termoficare
+local;1287;D;CS;Caraș-Severin;27728651;SALTRANS VEST SRL;INACTIV;Lichidare;3811;Salubritate și deșeuri
+local;1288;D;CJ;Cluj;199206;CLUJANA SA;INACTIV;Faliment;1520;Industrie, apărare, minerit
+local;1289;D;CJ;Cluj;253348;DRUMURI SI PODURI JUDETENE CLUJ S.A.;INACTIV;Faliment;4211;Drumuri și construcții
+local;1290;D;CJ;Cluj;20550190;CARTIERUL TINERETULUI CLUJ SRL;INACTIV;Lichidare;4110;Drumuri și construcții
+local;1291;D;CT;Constanța;30531101;GOSPODARIE APA CANAL SI SALUBRITATE COGEALAC SRL;INACTIV;Faliment;3821;Salubritate și deșeuri
+local;1292;D;CT;Constanța;8695086;EDIL URBAN SRL;INACTIV;Faliment;8299;Imobiliare, piețe, parcuri industriale
+local;1293;D;CT;Constanța;27432680;SERVICIUL ADMINISTRATIV LOCAL DELENI SRL;INACTIV;Faliment;3600;Apă și canalizare
+local;1294;D;CT;Constanța;23400073;GOSPOSERV HORIA SRL;INACTIV;Faliment;6832;Imobiliare, piețe, parcuri industriale
+local;1295;D;CT;Constanța;2414726;T.S.P. ECOTERM SA;INACTIV;Faliment;3530;Termoficare
+local;1296;D;CV;Covasna;26240848;LIKASKO SRL;INACTIV;Lichidare;9604;Sport, cultură, turism, agrement
+local;1297;D;CV;Covasna;13218946;KOVAND PROD SRL;INACTIV;Lichidare;0812;Industrie, apărare, minerit
+local;1298;D;DB;Dâmbovița;10497005;TERMICA SA;INACTIV;Faliment;3530;Termoficare
+local;1299;D;DJ;Dolj;39436715;UTILITATI PUBLICE TEASC S.R.L.;INACTIV;Faliment;3600;Apă și canalizare
+local;1300;D;DJ;Dolj;11842160;MIXTA GOICEAVEVEY SA;INACTIV;Lichidare;4520;Comerț și altele
+local;1301;D;DJ;Dolj;23345343;SERVICII PUBLICE PODARI SRL;INACTIV;Lichidare;8010;Pază și protecție
+local;1302;D;GL;Galați;10871486;APATERM SA;INACTIV;Faliment;3530;Termoficare
+local;1303;D;GL;Galați;31434166;CIMITIRUL ETERNITATEA SRL;INACTIV;Lichidare;9603;Sport, cultură, turism, agrement
+local;1304;D;?;;4269312;(nume trunchiat în sursă);INACTIV;NECUNOSCUT;;Comerț și altele
+local;1305;D;GR;Giurgiu;29884568;A.D.P. SERV VARASTI SRL;INACTIV;Lichidare;6820;Imobiliare, piețe, parcuri industriale
+local;1306;D;GJ;Gorj;15112169;INTREPRINDEREA DE DRUMURI SI PODURI GORJ SA;INACTIV;Faliment;4211;Drumuri și construcții
+local;1307;D;HR;Harghita;17886557;PRIM LAZ COM SRL;INACTIV;Lichidare;0220;Păduri (ocoale silvice)
+local;1308;D;HR;Harghita;25332889;CONTENDO SRL;INACTIV;Lichidare;4312;Drumuri și construcții
+local;1309;D;HD;Hunedoara;2112140;DRUMURI SI PODURI SA;INACTIV;Faliment;4211;Drumuri și construcții
+local;1310;D;HD;Hunedoara;2665043;UNIVERSAL EDIL SA;INACTIV;Faliment;3530;Termoficare
+local;1311;D;HD;Hunedoara;7784533;ACVACALOR SA;INACTIV;Faliment;3530;Termoficare
+local;1312;D;HD;Hunedoara;11765220;TERMOFICARE SA;INACTIV;Faliment;3530;Termoficare
+local;1313;D;HD;Hunedoara;11765238;GOSPODARIE PREST COM SA;INACTIV;Faliment;4399;Drumuri și construcții
+local;1314;D;HD;Hunedoara;24857082;SARMIZEGETUSA PROD COM SRL;INACTIV;Dizolvare;4931;Transport public și marfă
+local;1315;D;HD;Hunedoara;25538464;PREGOTERM SA;INACTIV;Faliment;3811;Salubritate și deșeuri
+local;1316;D;IS;Iași;10350240;TERMOSERV TG.FRUMOS SA;INACTIV;Faliment;3811;Salubritate și deșeuri
+local;1317;D;IS;Iași;27407309;TERMOSERV SALUB SA;INACTIV;Lichidare;8129;Spații verzi, curățenie, întreținere
+local;1318;D;IS;Iași;34611068;PATIPAN CIUREA SRL;INACTIV;Faliment;1071;Industrie, apărare, minerit
+local;1319;D;IS;Iași;34728182;GOSPODARUL ERBICENI SRL;INACTIV;Faliment;2361;Drumuri și construcții
+local;1320;D;IS;Iași;14718982;CENTRALA ELECTRICA DE TERMOFICARE IASI SA;INACTIV;Faliment;3530;Termoficare
+local;1321;D;IF;Ilfov;33585394;SERVICII GOSPODARIE BERCENI SRL;INACTIV;Lichidare;8129;Spații verzi, curățenie, întreținere
+local;1322;D;IF;Ilfov;29331835;INTRETINERE PEISAGISTICA DOMNESTI SRL;INACTIV;Lichidare;8130;Spații verzi, curățenie, întreținere
+local;1323;D;MM;Maramureș;31686554;SERVICII URBANE VISEU DE SUS SRL;INACTIV;Dizolvare;3811;Salubritate și deșeuri
+local;1324;D;MS;Mureș;13854579;ENERGOMUR SA;INACTIV;Faliment;3530;Termoficare
+local;1325;D;NT;Neamț;31716906;CENTRUL DE INTRETINERE URBANA SRL;INACTIV;Faliment;7500;Sănătate
+local;1326;D;NT;Neamț;26380973;ECO TG SRL;INACTIV;Faliment;3811;Salubritate și deșeuri
+local;1327;D;OT;Olt;15575716;AQUA TRANS SA;INACTIV;Faliment;3600;Apă și canalizare
+local;1328;D;OT;Olt;1533192;I.G.O. SA;INACTIV;Faliment;3600;Apă și canalizare
+local;1329;D;SV;Suceava;14682110;TERMICA SA;INACTIV;Faliment;3530;Termoficare
+local;1330;D;TR;Teleorman;31949359;TERMIC CALOR SERV SRL;INACTIV;Faliment;3530;Termoficare
+local;1331;D;TR;Teleorman;9829097;TRANSLOC PREST SRL;INACTIV;Faliment;4931;Transport public și marfă
+local;1332;D;TR;Teleorman;15691826;TERMA SERV SRL;INACTIV;Faliment;3530;Termoficare
+local;1333;D;TR;Teleorman;28354822;SPAAC BEUCA -TR SRL;INACTIV;Dizolvare;3600;Apă și canalizare
+local;1334;D;TR;Teleorman;29880159;PRESTSERV BRAGADIRU SRL;INACTIV;Dizolvare;7732;Comerț și altele
+local;1335;D;TR;Teleorman;29359658;SERV CRINGU SRL;INACTIV;Lichidare;8411;Administrație și servicii publice
+local;1336;D;TR;Teleorman;31408230;LOCAL SERV ISLAZ SRL;INACTIV;Lichidare;3811;Salubritate și deșeuri
+local;1337;D;TR;Teleorman;29167628;MOSTENI SERV SRL;INACTIV;Dizolvare;8129;Spații verzi, curățenie, întreținere
+local;1338;D;TR;Teleorman;18126118;TERMA CONFORT SRL;INACTIV;Faliment;3530;Termoficare
+local;1339;D;TR;Teleorman;32475555;S.B.C. PRORURAL SRL;INACTIV;Lichidare;8130;Spații verzi, curățenie, întreținere
+local;1340;D;TR;Teleorman;27679320;RURAL CIV - 2010 SRL;INACTIV;Faliment;3811;Salubritate și deșeuri
+local;1341;D;TR;Teleorman;27259210;ALEXSAL PREST SA;INACTIV;Dizolvare;7712;Comerț și altele
+local;1342;D;TM;Timiș;30348911;AQUA SANKTANDREAS SRL;INACTIV;Lichidare;3600;Apă și canalizare
+local;1343;D;VL;Vâlcea;37223699;GOSPODARIRE LOCALA BUJORENI S.R.L.;INACTIV;Lichidare;8130;Spații verzi, curățenie, întreținere
+local;1344;D;VS;Vaslui;840385;GOSCOMLOC SA;INACTIV;Faliment;3600;Apă și canalizare
+local;1345;D;VS;Vaslui;14330262;TERMICA VASLUI SA;INACTIV;Faliment;3530;Termoficare
+local;1346;D;VS;Vaslui;27200540;TERMPROD VASLUI SA;INACTIV;Faliment;3530;Termoficare
+local;1347;D;VN;Vrancea;1458627;ILGO SRL;INACTIV;Faliment;3811;Salubritate și deșeuri
+local;1348;D;B;București;37832110;COMPANIA MUNICIPALA PAZA SI SECURITATE BUCURESTI S.A.;INACTIV;Faliment;8010;Pază și protecție
+local;1349;D;B;București;37832160;COMPANIA MUNICIPALA STRAZI, PODURI SI PASAJE BUCURESTI S.A.;INACTIV;Faliment;4211;Drumuri și construcții
+local;1350;D;B;București;361218;REGIA AUTONOMA DE DISTRIBUTIE A ENERGIEI TERMICE BUCURESTI R.A.D.E.T.;INACTIV;Faliment;3530;Termoficare
+local;1351;D;GL;Galați;17007135;CONSPROIECT SRL;INACTIV;Dizolvare;7111;Cercetare și inginerie
+local;1352;D;CT;Constanța;1909840;REGIA AUTONOMA DE DISTRIBUIRE A ENERGIEI TERMICE CONSTANTA;INACTIV;Faliment;3530;Termoficare
+local;1353;D;DJ;Dolj;30818118;TERMO CRAIOVA SRL;INACTIV;Faliment;3530;Termoficare
+local;1354;D;BV;Brașov;1117760;ECOTERM SA;INACTIV;Faliment;3530;Termoficare
+local;1355;D;HR;Harghita;5471777;GOSPODARIE ORASENEASCA SA;INACTIV;Faliment;3600;Apă și canalizare
+local;1356;D;GR;Giurgiu;27329472;ADMINISTRATIA DOMENIULUI PUBLIC SI PRIVAT GIURGIU SA;INACTIV;Faliment;8411;Administrație și servicii publice
+local;1357;D;IS;Iași;1976041;REGIA AUTONOMA DE TRANSPORT PUBLIC IASI RA;INACTIV;Faliment;4931;Transport public și marfă
+local;1358;D;IS;Iași;1999398;REGIA AUTONOMA DE GOSPODARIE COMUNALA SI LOCATIVA PASCANI RA;INACTIV;Faliment;3530;Termoficare
+local;1359;D;OT;Olt;27271893;SECTOR PRESTARI PIATRA OLT SRL;INACTIV;Faliment;8129;Spații verzi, curățenie, întreținere
+local;1360;D;GJ;Gorj;24904869;APA CANAL SALUBRITATE SRL;INACTIV;Faliment;3811;Salubritate și deșeuri
+local;1361;D;BH;Bihor;24200278;COMPANIA REOSAL SA;INACTIV;Dizolvare;3811;Salubritate și deșeuri

@@ -122,7 +122,7 @@ footer{padding:36px 0 48px}footer ol{font-size:13px;color:var(--mute);padding-le
 
 <main class="wrap">
 <nav class="tabs" aria-label="Vederi">
-<a href="#statistici" data-v="statistici">Statistici</a><a href="#strategice" data-v="strategice">Strategice sau nu</a><a href="#structura" data-v="structura">Pe ministere</a><a href="#harta" data-v="harta">Hartă</a><a href="#comasari" data-v="comasari">Comasări</a><a href="#propuneri" data-v="propuneri">Propuneri</a><a href="#noi" data-v="noi">Noile companii</a><a href="#bursa" data-v="bursa">Bursă</a>
+<a href="#statistici" data-v="statistici">Statistici</a><a href="#toate" data-v="toate">Toate cele 1.695</a><a href="#eficienta" data-v="eficienta">Eficiență</a><a href="#strategice" data-v="strategice">Strategice sau nu</a><a href="#structura" data-v="structura">Pe ministere</a><a href="#harta" data-v="harta">Hartă</a><a href="#comasari" data-v="comasari">Comasări</a><a href="#propuneri" data-v="propuneri">Propuneri</a><a href="#noi" data-v="noi">Noile companii</a><a href="#bursa" data-v="bursa">Bursă</a>
 </nav>
 
 <section class="view" id="v-statistici">
@@ -136,6 +136,54 @@ footer{padding:36px 0 48px}footer ol{font-size:13px;color:var(--mute);padding-le
 <div class="card pad"><h3>Mixul pe ministere</h3><p class="note" style="margin:4px 0 14px">Câte companii are fiecare minister, colorate după clasificare</p><div id="sMin"></div>
 <h3 style="margin-top:22px">Valoarea de bursă a pachetelor statului</h3><p class="note" style="margin:4px 0 10px">mld lei, la 27.11.2026</p><div id="sCap"></div></div>
 </div>
+</section>
+
+<section class="view" id="v-toate">
+<h2>Toate întreprinderile publice</h2>
+<p class="sub">Lista unică a Ministerului Finanțelor (OMFP 2873/2016), publicată pe 21.10.2026: fiecare companie la care statul sau o autoritate locală este acționar, cu starea ei la zi. Apasă pe un județ sau pe un rând pentru detalii.</p>
+<div class="facts" id="tfacts"></div>
+<div class="card pad" style="margin-bottom:16px"><h3>De ce nu 1.346?</h3><p style="margin:8px 0 0;font-size:15px" id="trec"></p></div>
+<div class="tools"><div class="seg" role="group" aria-label="Harta arată" id="tseg"><button aria-pressed="true" data-m="n">Câte companii active</button><button aria-pressed="false" data-m="p">La 100.000 de locuitori</button><button aria-pressed="false" data-m="x">Ponderea celor în ieșire</button></div></div>
+<p class="note" id="tmnote" style="margin:-4px 0 16px"></p>
+<div class="mapbox" style="margin-bottom:16px"><div class="card fig" id="tfig"><svg id="tmap" viewBox="0 0 __W__ __H__" role="img" aria-label="Harta întreprinderilor locale pe județe"></svg><div class="tip" id="ttip"></div></div>
+<aside class="card side" id="tside"></aside></div>
+<div class="g2" style="margin-bottom:16px">
+<div class="card pad"><h3>Ce fac</h3><p class="note" style="margin:4px 0 14px">După codul CAEN. Partea deschisă: inactive (faliment, lichidare, insolvență). Apasă ca să filtrezi tabelul.</p><div id="tsec"></div></div>
+<div class="card pad"><h3>În ce stare sunt</h3><p class="note" style="margin:4px 0 14px">Toate cele <span id="tN"></span> de înregistrări</p><div id="tsta"></div>
+<h3 style="margin-top:22px">Cine le deține la nivel central</h3><p class="note" style="margin:4px 0 14px">Autoritatea publică tutelară, companii active</p><div id="tapt"></div></div>
+</div>
+<div class="tools"><input id="tq" type="search" placeholder="Caută după nume, CUI sau localitate" aria-label="Caută întreprinderi" style="flex:1 1 260px">
+<select id="tniv" aria-label="Nivel"><option value="">Central și local</option><option value="C">Doar central</option><option value="L">Doar local</option></select>
+<select id="tjud" aria-label="Județ"></select><select id="tsel" aria-label="Sector"></select>
+<select id="tst" aria-label="Stare"><option value="">Orice stare</option><option value="op">Activă</option><option value="pauza">Activitate întreruptă</option><option value="insolv">Insolvență / reorganizare</option><option value="iesire">Faliment / lichidare / dizolvare</option></select>
+<button class="chip" id="treset" style="margin:0">Resetează</button></div>
+<p class="note" id="tcount" style="margin:-4px 0 10px"></p>
+<div class="card scroll"><table id="ttab"><thead><tr><th data-k="6">Denumire</th><th data-k="3">Tutelă / județ</th><th data-k="11" class="hide-s">Sector</th><th data-k="8">Stare</th><th data-k="2" class="hide-s">Lista</th></tr></thead><tbody></tbody></table></div>
+<div style="text-align:center;margin:14px 0"><button class="chip" id="tmore">Arată încă 150</button> <a class="chip" id="tcsv" download="intreprinderi-publice.csv" href="#">Descarcă CSV</a></div>
+<p class="note">Lista A: întreprinderi centrale monitorizate. Lista B: întreprinderi locale monitorizate. Lista C: instituții financiare nebancare ale statului. Lista D: operatori economici care raportează în formularul S1001 (include firmele în faliment sau lichidare). Un rând local (707) n-a putut fi citit din PDF, iar la rândul 1304 numele e trunchiat în sursă.</p>
+</section>
+
+<section class="view" id="v-eficienta">
+<h2>Cât de eficiente sunt companiile mari</h2>
+<p class="sub">Angajați, venituri, cheltuieli, datorii și rezultat pentru companiile mari unde cifrele sunt publice. Sub tabel, o proiecție până în 2032: ce se întâmplă dacă reforma merge și ce se întâmplă dacă nu se face nimic. Ipotezele se pot modifica.</p>
+<div class="facts" id="efacts"></div>
+<div class="card scroll" style="margin-bottom:8px"><table id="etab"><thead><tr><th data-k="n">Companie</th><th data-k="ang" class="n">Angajați</th><th data-k="ven" class="n">Venituri</th><th data-k="ch" class="n hide-s">Cheltuieli</th><th data-k="profit" class="n">Rezultat net</th><th data-k="vpa" class="n">Venit / angajat</th><th data-k="ppa" class="n hide-s">Rezultat / angajat</th><th data-k="dat" class="n">Datorii</th></tr></thead><tbody></tbody></table></div>
+<p class="note" style="margin-bottom:22px">Sume în mld lei, cu excepția celor pe angajat (mii lei). Anul cifrelor e în fișă; unde lipsește o cifră, compania nu a publicat-o sau n-am găsit-o într-o sursă sigură. Romgaz: cifre consolidate pe grup.</p>
+<div class="g2" style="margin-bottom:16px">
+<div class="card pad"><h3>Venit pe angajat</h3><p class="note" style="margin:4px 0 14px">mii lei pe an. Diferența dintre energie și transportul feroviar e de peste 10 ori.</p><div id="evpa"></div></div>
+<div class="card pad"><h3>Unde sunt oamenii și unde sunt banii</h3><p class="note" style="margin:4px 0 14px">Pondere în totalul companiilor din tabel</p><div id="emix"></div></div>
+</div>
+<h2 style="margin-top:30px">Unde se poate ajunge până în 2032</h2>
+<p class="sub">Un model simplu, cu ipoteze la vedere. Pornește de la cifrele din tabel și compară două drumuri: fără reformă (pierderile și numărul de angajați rămân ca acum) și cu reformă (propunerile din tabul „Propuneri”). Nu e o prognoză: arată ordinul de mărime.</p>
+<div class="g2" style="margin-bottom:16px">
+<div class="card pad"><h3>Ipoteze</h3><div id="eass" style="margin-top:10px"></div><button class="chip" id="ereset" style="margin-top:6px">Revino la ipotezele inițiale</button></div>
+<div class="card pad"><h3>Rezultatul în 2032</h3><div class="kv" id="ekv" style="grid-template-columns:repeat(2,minmax(0,1fr))"></div><p class="note" id="enote" style="margin:0"></p></div>
+</div>
+<div class="g2" style="margin-bottom:16px">
+<div class="card pad"><h3>Rezultat net cumulat al companiilor din tabel</h3><p class="note" style="margin:4px 0 8px">mld lei pe an</p><svg id="ech1" viewBox="0 0 560 280" style="width:100%;height:auto" role="img" aria-label="Rezultat net, cu și fără reformă"></svg></div>
+<div class="card pad"><h3>Angajați în companiile cu pierderi</h3><p class="note" style="margin:4px 0 8px">mii de oameni</p><svg id="ech2" viewBox="0 0 560 280" style="width:100%;height:auto" role="img" aria-label="Angajați, cu și fără reformă"></svg></div>
+</div>
+<div class="card pad"><h3>Câte întreprinderi publice ar rămâne</h3><p class="note" style="margin:4px 0 14px">Din lista celor <span id="eN"></span>, pas cu pas. Fiecare pas se poate opri.</p><div id="ewf"></div></div>
 </section>
 
 <section class="view" id="v-strategice">
@@ -203,8 +251,9 @@ footer{padding:36px 0 48px}footer ol{font-size:13px;color:var(--mute);padding-le
 </main>
 
 <footer><div class="wrap">
-<p class="note"><b>Despre date.</b> Harta acoperă 37 de companii mari, nu toate întreprinderile publice; majoritatea celor 1.346 sunt ale primăriilor și consiliilor județene. Participațiile provin din rapoartele companiilor și din analiza OCDE și pot să se fi schimbat între timp. Profitul marcat „ult. an” vine din raportul de reformă al Guvernului. Încadrările fără eticheta „oficial” sunt ale mele. Situația la 3 decembrie 2026.</p>
+<p class="note"><b>Despre date.</b> Harta acoperă 37 de companii mari; tabul „Toate cele 1.695” are lista completă a întreprinderilor publice, fără cifre financiare individuale. Cifrele de eficiență vin din rapoartele companiilor și din presa economică. Participațiile provin din rapoartele companiilor și din analiza OCDE și pot să se fi schimbat între timp. Profitul marcat „ult. an” vine din raportul de reformă al Guvernului. Încadrările fără eticheta „oficial” sunt ale mele. Situația la 3 decembrie 2026.</p>
 <ol>
+<li><a href="https://static.anaf.ro/static/10/Anaf/Declaratii_R/S1001/liste.html">Ministerul Finanțelor – Lista unică a întreprinderilor publice (OMFP 2873/2016), 21.10.2026</a></li>
 <li><a href="https://m.bvb.ro/FinancialInstruments/Indices/IndicesProfiles.aspx?i=BET-NG">BVB – componența BET-NG, 27.11.2026</a></li>
 <li><a href="https://hotnews.ro/wp-content/uploads/2026/04/RAPORT-AMEPIP-Q1-2026_aprilie-2026.pdf">AMEPIP – Raport trimestrial Q1 2026</a></li>
 <li><a href="https://romania.europalibera.org/a/lista-celor-17-companii-de-stat-care-intra-in-procesul-de-reforma-cnr9-comitetul-care-coordoneaza-reforma-condus-de-oana-gheorghiu/33614564.html">Europa Liberă – cele 5 categorii și primele 17 companii (dec. 2025)</a></li>
@@ -497,8 +546,206 @@ document.getElementById('cands').innerHTML=CANDS.map(c=>`<div class="card cand">
  document.querySelector('#ntab tbody').innerHTML=FIN.map(c=>`<tr data-open="${c.id}"><td>${REN[c.id]?`<b style="color:#2563eb">${esc(REN[c.id])}</b>`:esc(c.n)}</td><td>${esc(c.min)}</td><td class="hide-s">${(DIN[c.id]||[c.id]).map(id=>esc(byId(id).n)).join(' + ')}</td><td><span class="badge" style="--c:${ACT[c.act].c}">${esc(ACT[c.act].n)}</span></td></tr>`).join('');
  document.getElementById('nout').textContent='Ies din portofoliul central: '+Object.entries(OUTN).map(([id,t])=>byId(id).n+' ('+t+')').join('; ')+'.';}
 
+/* ---------- Toate întreprinderile ---------- */
+{const IPD=__IP__;const J=IPD.J,R=IPD.R,SECN=Object.fromEntries(IPD.SEC);
+ // r: [nivel, nr, lista, apt, judet, cui, nume, activ(1/0/-1), stareGrup, status, caen, sector]
+ const POP={AB:325941,AR:410143,AG:569932,BC:601387,BH:551297,BN:295988,BT:392821,BR:281452,BV:546615,B:1716961,BZ:404979,CL:283458,CS:246588,CJ:679141,CT:655997,CV:200042,DB:479404,DJ:599442,GL:496892,GR:262066,GJ:314684,HR:291950,HD:361657,IL:250816,IS:760774,IF:542686,MM:452475,MH:234339,MS:518193,NT:454203,OT:389329,PH:696577,SJ:212224,SM:330668,SB:388325,SV:642551,TR:323435,TM:683540,TL:193355,VL:341861,VS:374700,VN:335312};
+ const STN={op:['Activă','var(--pos)'],pauza:['Activitate întreruptă','#d97706'],insolv:['Insolvență / reorganizare','#ea580c'],iesire:['Faliment / lichidare / dizolvare','var(--neg)'],nec:['Necunoscută','var(--mute)']};
+ const SCOL={apa:'#0ea5e9',termo:'#f43f5e',energ:'#f97316',salub:'#65a30d',verde:'#22c55e',trans:'#8b5cf6',infra:'#6366f1',drum:'#a16207',imob:'#0891b2',silv:'#15803d',cerc:'#7c3aed',ind:'#475569',agro:'#ca8a04',paza:'#334155',agre:'#db2777',media:'#2563eb',fin:'#0f766e',san:'#dc2626',adm:'#64748b',alt:'#94a3b8'};
+ const APTN={MENERG:'Ministerul Energiei',MEDAT:'Min. Economiei, Digitalizării, Antreprenoriatului și Turismului',MEDC:'Ministerul Educației și Cercetării',MTI:'Ministerul Transporturilor și Infrastructurii',MMAP:'Ministerul Mediului, Apelor și Pădurilor',SGG:'Secretariatul General al Guvernului',AAAS:'Autoritatea pentru Administrarea Activelor Statului','MADR (ADS)':'Agenția Domeniilor Statului (MADR)',MADR:'Ministerul Agriculturii',MApN:'Ministerul Apărării Naționale',MMFTSS:'Ministerul Muncii',MF:'Ministerul Finanțelor',MS:'Ministerul Sănătății',MC:'Ministerul Culturii',MDLPA:'Ministerul Dezvoltării',BNR:'Banca Națională a României',CD:'Camera Deputaților','CD - TVR':'Camera Deputaților – TVR',SRI:'Serviciul Român de Informații',ANPA:'Agenția Națională pentru Pescuit și Acvacultură'};
+ const fN=v=>v.toLocaleString('ro-RO');
+ const tot=R.length,cen=R.filter(r=>r[0]==='C'),loc=R.filter(r=>r[0]==='L'),mon=R.filter(r=>r[2]!=='D'&&r[2]!=='?'),act=R.filter(r=>r[8]==='op'||r[8]==='pauza');
+ const monAct=mon.filter(r=>r[8]==='op'||r[8]==='pauza');
+ const ies=R.filter(r=>r[8]==='iesire').length,ins=R.filter(r=>r[8]==='insolv').length;
+ document.getElementById('tN').textContent=fN(tot);
+ document.getElementById('tfacts').innerHTML=[
+  [fN(tot),'înregistrări în lista unică',`${fN(cen.length)} centrale · ${fN(loc.length)} locale`],
+  [fN(mon.length),'întreprinderi monitorizate (listele A, B, C)',`${fN(monAct.length)} dintre ele sunt active`],
+  [fN(act.length),'active în total','operative sau cu activitatea întreruptă temporar'],
+  [fN(ies),'în faliment, lichidare sau dizolvare',`plus ${fN(ins)} în insolvență sau reorganizare`],
+  [fN(loc.filter(r=>r[11]==='apa'&&r[8]==='op').length),'companii locale de apă și canalizare active','cea mai numeroasă categorie'],
+  [fN(loc.filter(r=>r[2]==='B'||r[2]==='B+D').length),'întreprinderi ale primăriilor și consiliilor județene','monitorizate (lista B)']
+ ].map(f=>`<div class="card fact"><b>${f[0]}</b><span>${f[1]}</span><small>${f[2]}</small></div>`).join('');
+ document.getElementById('trec').innerHTML=`AMEPIP raporta <b>1.346</b> întreprinderi publice monitorizate la 31.03.2026. Lista Ministerului Finanțelor din 21.10.2026 are <b>${fN(tot)}</b> de rânduri, pentru că include și lista D: ${fN(R.filter(r=>r[2]==='D').length)} de firme care doar raportează formularul S1001, cele mai multe în faliment sau lichidare. Fără ele rămân <b>${fN(mon.length)}</b> de întreprinderi monitorizate, dintre care <b>${fN(monAct.length)}</b> active. Diferența față de 1.346 vine din firmele înființate sau reintroduse după martie, din filialele raportate separat și din cele aflate în insolvență, pe care AMEPIP nu le mai urmărește. Partea centrală se potrivește: ${fN(cen.filter(r=>r[2]!=='D').length)} în lista A, față de „circa 230” anunțate de Guvern.`;
+
+ // ---- harta pe județe
+ const byJ={};Object.keys(J).forEach(k=>byJ[k]={n:0,a:0,x:0});
+ loc.forEach(r=>{if(!r[4]||!byJ[r[4]])return;const b=byJ[r[4]];b.n++;if(r[8]==='op'||r[8]==='pauza')b.a++;if(r[8]==='iesire'||r[8]==='insolv')b.x++});
+ let tm='n',curJ=null;
+ const tmap=document.getElementById('tmap'),ttip=document.getElementById('ttip');
+ const val=k=>tm==='n'?byJ[k].a:tm==='p'?byJ[k].a/POP[k]*1e5:byJ[k].x/byJ[k].n*100;
+ const fmtV=v=>tm==='n'?fN(Math.round(v)):tm==='p'?v.toLocaleString('ro-RO',{maximumFractionDigits:1}):Math.round(v)+'%';
+ const RAMP=['#eaf2fb','#c7dcf3','#94bde8','#5b98d6','#2f73bf','#1d4f91'],RAMPX=['#fdf0ec','#f9d3c6','#f2a58f','#e5735a','#c94a34','#93301f'];
+ function tdraw(){const ks=Object.keys(J),vs=ks.map(val),mx=Math.max(...vs),mn=Math.min(...vs);const ramp=tm==='x'?RAMPX:RAMP;
+  const ci=v=>Math.min(5,Math.floor((v-mn)/((mx-mn)||1)*6));
+  let h=`<path d="${G.ro}" fill="none" stroke="var(--line)" stroke-width="8" stroke-linejoin="round"/>`;
+  ks.forEach(k=>{h+=`<path d="${J[k].d}" fill="${ramp[ci(val(k))]}" stroke="var(--card)" stroke-width="${curJ===k?3:1}" ${curJ===k?'style="stroke:var(--acc)"':''} data-j="${k}" class="co" fill-rule="evenodd"/>`});
+  ks.forEach(k=>{const c=J[k].c;const big=val(k)>=mn+(mx-mn)*.66;const lab=k==='B'?[c[0]+14,c[1]-10]:c;h+=`<text x="${lab[0]}" y="${lab[1]+4}" text-anchor="middle" font-size="${k==='B'||k==='IF'?10:12}" font-weight="700" fill="${big?'#fff':'#0f1b2d'}" pointer-events="none">${k}</text>`});
+  tmap.innerHTML=h;
+  const L=[0,1,2,3,4,5].map(i=>mn+(mx-mn)*i/6);
+  document.getElementById('tmnote').innerHTML=`<span style="display:inline-flex;gap:0;vertical-align:middle;margin-right:8px">${ramp.map(c=>`<i style="display:inline-block;width:26px;height:10px;background:${c}"></i>`).join('')}</span> de la ${fmtV(mn)} la ${fmtV(mx)} ${tm==='n'?'companii locale active':tm==='p'?'companii locale active la 100.000 de locuitori (populație RPL 2021)':'din companiile locale sunt în faliment, lichidare sau insolvență'}. Doar întreprinderile locale; cele centrale nu au județ în listă.`;}
+ function tside(k){curJ=k;const side=document.getElementById('tside');
+  if(!k){const top=Object.keys(J).sort((a,b)=>byJ[b].a-byJ[a].a);side.innerHTML=`<h3>Județele, după companii active</h3>`+top.map(j=>`<button class="row" data-j="${j}"><span>${esc(J[j].n)}</span><span class="v">${byJ[j].a}</span><span class="s">${byJ[j].n} în listă · ${(byJ[j].a/POP[j]*1e5).toLocaleString('ro-RO',{maximumFractionDigits:1})} la 100.000 loc.</span></button>`).join('');return}
+  const L=loc.filter(r=>r[4]===k),sc={};L.filter(r=>r[8]==='op'||r[8]==='pauza').forEach(r=>sc[r[11]]=(sc[r[11]]||0)+1);
+  side.innerHTML=`<h3>${esc(J[k].n)} · ${L.length} companii locale <button class="chip" data-j="" style="float:right;margin:-6px 0 0;min-height:30px;padding:4px 10px">Toate județele</button></h3><div class="pad" style="padding-top:12px">`+
+   `<div class="kv" style="margin-top:0"><div><b>${byJ[k].a}</b><span>active</span></div><div><b>${byJ[k].x}</b><span>în ieșire / insolvență</span></div><div><b>${(byJ[k].a/POP[k]*1e5).toLocaleString('ro-RO',{maximumFractionDigits:1})}</b><span>active la 100.000 loc.</span></div></div>`+
+   Object.entries(sc).sort((a,b)=>b[1]-a[1]).map(([s,n])=>`<div class="hb" style="grid-template-columns:1fr 90px 34px"><span>${esc(SECN[s])}</span><span class="t"><i style="left:0;width:${n/Math.max(...Object.values(sc))*100}%;background:${SCOL[s]}"></i></span><span class="v">${n}</span></div>`).join('')+
+   `<button class="chip" style="margin-top:12px" id="tjgo">Vezi lista în tabel</button></div>`;
+  document.getElementById('tjgo').onclick=()=>{document.getElementById('tjud').value=k;page=150;trender();document.getElementById('tq').scrollIntoView({behavior:'smooth',block:'center'})};}
+ tmap.addEventListener('click',e=>{const k=e.target.dataset&&e.target.dataset.j;if(k){tside(curJ===k?null:k);tdraw()}});
+ document.getElementById('tside').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(!b)return;tside(b.dataset.j||null);tdraw()});
+ tmap.addEventListener('pointermove',e=>{const k=e.target.dataset&&e.target.dataset.j;if(!k){ttip.style.display='none';return}const fr=document.getElementById('tfig').getBoundingClientRect();
+  ttip.textContent=`${J[k].n}: ${byJ[k].a} active · ${fmtV(val(k))}${tm==='p'?' la 100.000 loc.':tm==='x'?' în ieșire':''}`;ttip.style.left=(e.clientX-fr.left)+'px';ttip.style.top=(e.clientY-fr.top)+'px';ttip.style.display='block'});
+ tmap.addEventListener('pointerleave',()=>ttip.style.display='none');
+ document.getElementById('tseg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tm=b.dataset.m;document.querySelectorAll('#tseg button').forEach(x=>x.setAttribute('aria-pressed',x===b));tdraw()});
+ tdraw();tside(null);
+
+ // ---- sectoare, stări, tutelă
+ const sc={};R.forEach(r=>{const s=sc[r[11]]??={a:0,i:0};(r[8]==='op'||r[8]==='pauza')?s.a++:s.i++});
+ const sk=Object.keys(sc).sort((a,b)=>(sc[b].a+sc[b].i)-(sc[a].a+sc[a].i)),smx=Math.max(...sk.map(k=>sc[k].a+sc[k].i));
+ document.getElementById('tsec').innerHTML=sk.map(k=>`<div class="div" data-sec="${k}" role="button" tabindex="0" style="grid-template-columns:200px 1fr 64px"><span>${esc(SECN[k])}</span><span class="stack" style="height:14px;width:${(sc[k].a+sc[k].i)/smx*100}%;background:none"><i style="width:${sc[k].a/(sc[k].a+sc[k].i)*100}%;background:${SCOL[k]}"></i><i style="width:${sc[k].i/(sc[k].a+sc[k].i)*100}%;background:${SCOL[k]};opacity:.3"></i></span><span class="v">${sc[k].a+sc[k].i}</span></div>`).join('');
+ const stc={};R.forEach(r=>stc[r[8]]=(stc[r[8]]||0)+1);
+ document.getElementById('tsta').innerHTML=`<div class="stack" style="height:22px">${Object.keys(STN).filter(k=>stc[k]).map(k=>`<i style="width:${stc[k]/tot*100}%;background:${STN[k][1]}" title="${STN[k][0]}"></i>`).join('')}</div><div style="display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin-top:10px">${Object.keys(STN).filter(k=>stc[k]).map(k=>`<span><i class="dot" style="--c:${STN[k][1]}"></i> ${STN[k][0]} <b>${fN(stc[k])}</b></span>`).join('')}</div>`;
+ const ap={};cen.filter(r=>r[8]==='op'||r[8]==='pauza').forEach(r=>ap[r[3]]=(ap[r[3]]||0)+1);const apk=Object.keys(ap).sort((a,b)=>ap[b]-ap[a]).slice(0,9),amx=ap[apk[0]];
+ document.getElementById('tapt').innerHTML=apk.map(k=>`<div class="hb" style="grid-template-columns:minmax(0,1fr) 120px 40px"><span title="${esc(APTN[k]||k)}" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(APTN[k]||k)}</span><span class="t"><i style="left:0;width:${ap[k]/amx*100}%;background:#0f1b2d"></i></span><span class="v">${ap[k]}</span></div>`).join('');
+
+ // ---- tabel
+ const tq=document.getElementById('tq'),tniv=document.getElementById('tniv'),tjud=document.getElementById('tjud'),tsel=document.getElementById('tsel'),tst=document.getElementById('tst');
+ tjud.innerHTML='<option value="">Toate județele</option>'+Object.keys(J).sort((a,b)=>J[a].n.localeCompare(J[b].n,'ro')).map(k=>`<option value="${k}">${esc(J[k].n)}</option>`).join('');
+ tsel.innerHTML='<option value="">Toate sectoarele</option>'+IPD.SEC.map(s=>`<option value="${s[0]}">${esc(s[1])}</option>`).join('');
+ let page=150,sk2=6,sdir=1;
+ const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+ R.forEach(r=>r.q=norm(r[6]+' '+r[5]+' '+r[3]+' '+(r[4]&&J[r[4]]?J[r[4]].n:'')+' '+(APTN[r[3]]||'')));
+ const who=r=>r[0]==='C'?(APTN[r[3]]||r[3]):(r[4]&&J[r[4]]?'Local · '+J[r[4]].n:'Local');
+ function trender(){const t=norm(tq.value.trim());
+  let L=R.filter(r=>(!t||r.q.includes(t))&&(!tniv.value||r[0]===tniv.value)&&(!tjud.value||r[4]===tjud.value)&&(!tsel.value||r[11]===tsel.value)&&(!tst.value||r[8]===tst.value));
+  L.sort((a,b)=>{const pa=a[6][0]==='(',pb=b[6][0]==='(';if(pa!==pb)return pa?1:-1;const x=sk2===11?SECN[a[11]]:sk2===3?who(a):a[sk2],y=sk2===11?SECN[b[11]]:sk2===3?who(b):b[sk2];return String(x).localeCompare(String(y),'ro')*sdir});
+  document.getElementById('tcount').textContent=`${fN(L.length)} rezultate${L.length>page?`, afișate primele ${fN(page)}`:''}`;
+  document.querySelector('#ttab tbody').innerHTML=L.slice(0,page).map(r=>`<tr data-ip="${R.indexOf(r)}" tabindex="0"><td>${esc(r[6])}</td><td>${esc(who(r))}</td><td class="hide-s"><i class="dot" style="--c:${SCOL[r[11]]};margin-right:6px"></i>${esc(SECN[r[11]])}</td><td><span class="badge" style="--c:${STN[r[8]][1]}">${esc(r[8]==='op'?'Activă':r[9]||STN[r[8]][0])}</span></td><td class="hide-s">${esc(r[2])}</td></tr>`).join('');
+  document.getElementById('tmore').style.display=L.length>page?'':'none';}
+ [tq,tniv,tjud,tsel,tst].forEach(el=>el.addEventListener(el===tq?'input':'change',()=>{page=150;trender()}));
+ document.getElementById('tmore').addEventListener('click',()=>{page+=150;trender()});
+ document.getElementById('treset').addEventListener('click',()=>{tq.value='';[tniv,tjud,tsel,tst].forEach(s=>s.value='');page=150;trender()});
+ document.querySelectorAll('#ttab th').forEach(th=>th.addEventListener('click',()=>{const k=+th.dataset.k;sdir=sk2===k?-sdir:1;sk2=k;document.querySelectorAll('#ttab th').forEach(x=>x.removeAttribute('aria-sort'));th.setAttribute('aria-sort','x');trender()}));
+ document.getElementById('tsec').addEventListener('click',e=>{const d=e.target.closest('[data-sec]');if(!d)return;tsel.value=d.dataset.sec;page=150;trender();tq.scrollIntoView({behavior:'smooth',block:'center'})});
+ trender();
+ document.getElementById('tcsv').addEventListener('click',e=>{e.preventDefault();const qv=v=>/[;"\n]/.test(String(v))?'"'+String(v).replace(/"/g,'""')+'"':v;
+  const csv='﻿nivel;nr_crt;lista;autoritate_tutelara;judet;cui;denumire;stare;status;caen;sector\n'+R.map(r=>[r[0]==='C'?'central':'local',r[1],r[2],r[3],r[4]&&J[r[4]]?J[r[4]].n:'',r[5],r[6],r[7]===1?'ACTIV':r[7]===0?'INACTIV':'NECUNOSCUT',r[9],r[10],SECN[r[11]]].map(qv).join(';')).join('\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='intreprinderi-publice.csv';a.click()});
+ function openIP(i){const r=R[i];const B=document.getElementById('dB');B.style.background='rgba(255,255,255,.14)';B.innerHTML=`<i class="dot" style="--c:${STN[r[8]][1]}"></i>${esc(STN[r[8]][0])}`;
+  document.getElementById('dT').textContent=r[6];document.getElementById('dS').textContent=r[0]==='C'?'Întreprindere centrală · '+(APTN[r[3]]||r[3]):'Întreprindere locală'+(r[4]&&J[r[4]]?' · județul '+J[r[4]].n:'');
+  document.getElementById('dM').innerHTML=`<path d="${G.ro}" fill="rgba(255,255,255,.1)" stroke="rgba(255,255,255,.5)" stroke-width="5"/>`+(r[4]&&J[r[4]]?`<path d="${J[r[4]].d}" fill="${SCOL[r[11]]}" stroke="#fff" stroke-width="3"/>`:'');
+  document.getElementById('dBody').innerHTML=`<div class="kv" style="margin-top:0"><div><b>${esc(r[5]||'—')}</b><span>CUI</span></div><div><b>${esc(r[10]||'—')}</b><span>cod CAEN</span></div><div><b>${esc(r[2])}</b><span>lista</span></div><div><b>${r[1]}</b><span>nr. în lista ${r[0]==='C'?'centrală':'locală'}</span></div></div>
+   <p style="margin:0 0 8px"><b>Sector:</b> ${esc(SECN[r[11]])}<br><b>Stare:</b> ${r[7]===1?'activă':r[7]===0?'inactivă':'necunoscută'}${r[9]?' · '+esc(r[9]):''}</p>
+   <p class="note" style="margin:0">Sursa: Lista unică a întreprinderilor publice care aplică OMFP 2873/2016, publicată de Ministerul Finanțelor la 21.10.2026. Datele financiare individuale sunt în bilanțurile depuse la ANAF, după CUI.</p>`;
+  if(!dlg.open)dlg.showModal();}
+ document.querySelector('#ttab tbody').addEventListener('click',e=>{const tr=e.target.closest('tr');if(tr)openIP(+tr.dataset.ip)});
+ document.querySelector('#ttab tbody').addEventListener('keydown',e=>{const tr=e.target.closest('tr');if(tr&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openIP(+tr.dataset.ip)}});
+ window.__IPR=R;}
+
+/* ---------- Eficiență ---------- */
+{// ang: angajați; ven, ch, profit, dat: mld lei; an: anul cifrelor; t: P profitabilă, L cu pierderi, X lichidare
+ const EF=[
+  {id:'H2O',ang:3554,ven:9.758,ch:6.262,profit:3.34,an:'2025',t:'P'},
+  {id:'SNG',ang:5809,ven:8.03,ch:4.88,profit:3.346,an:'2025, grup',t:'P'},
+  {id:'SNN',ang:2377,ven:5.633,profit:2.4,an:'2025',t:'P'},
+  {id:'EL',ven:12.165,profit:1.22,an:'2025',t:'P'},
+  {id:'TEL',ven:5.5,profit:0.36,an:'2025',t:'P'},
+  {id:'CNAB',ang:1500,ven:1.6,profit:0.79,an:'2025',t:'P'},
+  {id:'POSTA',ang:20154,ven:1.7,profit:0.071,an:'ultimul an publicat',t:'P'},
+  {id:'CEO',ang:7950,ven:3.47,profit:-1.112,an:'2025',t:'L',dupa:6157},
+  {id:'CFR',ang:23666,profit:-0.432,dat:1.8,an:'2025',t:'L'},
+  {id:'CFRC',ang:10192,ven:3.3,profit:-0.043,dat:1.2,an:'2025; datorii 2023',t:'L'},
+  {id:'MTRX',ang:4973,ven:1.263,profit:-0.312,an:'2025',t:'L'},
+  {id:'TAROM',ang:1085,ven:1.1,profit:-0.288,dat:0.93,an:'2025; angajați 2024',t:'L'},
+  {id:'CFRM',ang:3100,profit:-0.329,dat:4.7,an:'ultimul an publicat',t:'X'},
+  {id:'RSV',ang:14200,an:'2023',t:'P'},
+  {id:'RORX',dat:0.847,an:'2026',t:'L'}];
+ EF.forEach(e=>{const c=byId(e.id);e.n=c.n;e.stat=c.stat;e.vpa=e.ven&&e.ang?e.ven*1e6/e.ang:null;e.ppa=e.profit!=null&&e.ang?e.profit*1e6/e.ang:null});
+ const sum=(L,k)=>L.reduce((a,e)=>a+(e[k]||0),0);
+ const withAng=EF.filter(e=>e.ang),P=EF.filter(e=>e.profit>0),Lo=EF.filter(e=>e.profit<0);
+ document.getElementById('efacts').innerHTML=[
+  [fN0(sum(withAng,'ang')),'angajați în companiile din tabel','unde numărul e public'],
+  [f1(sum(P,'profit'))+' mld','profit net la cele '+P.length+' companii profitabile','2025 sau ultimul an'],
+  [f1(-sum(Lo,'profit'))+' mld','pierderi la cele '+Lo.length+' companii cu pierderi','CE Oltenia singură: 1,11 mld'],
+  [f1(sum(EF,'dat'))+' mld','datorii raportate la CFR Marfă, CFR, CFR Călători, TAROM, Romaero','CFR Marfă: 4,7 mld']
+ ].map(f=>`<div class="card fact"><b>${f[0]}</b><span>${f[1]}</span><small>${f[2]}</small></div>`).join('');
+ function fN0(v){return Math.round(v).toLocaleString('ro-RO')}
+ let ek='profit',ed=-1;const etb=document.querySelector('#etab tbody');
+ const m=v=>v==null?'<span style="color:var(--mute)">—</span>':f1(v);
+ function erender(){const L=[...EF].sort((a,b)=>ek==='n'?a.n.localeCompare(b.n,'ro')*-ed:((b[ek]??-1e9)-(a[ek]??-1e9))*-ed);
+  etb.innerHTML=L.map(e=>`<tr data-open="${e.id}"><td>${esc(e.n)}<div style="font-size:12px;color:var(--mute)">${esc(e.an)}</div></td><td class="n">${e.ang?fN0(e.ang):m(null)}</td><td class="n">${m(e.ven)}</td><td class="n hide-s">${m(e.ch)}</td><td class="n" style="color:${e.profit<0?'var(--neg)':e.profit>0?'var(--pos)':''}">${e.profit!=null?sg(e.profit):m(null)}</td><td class="n">${e.vpa?fN0(e.vpa):m(null)}</td><td class="n hide-s" style="color:${e.ppa<0?'var(--neg)':''}">${e.ppa!=null?fN0(e.ppa):m(null)}</td><td class="n">${m(e.dat)}</td></tr>`).join('')}
+ document.querySelectorAll('#etab th').forEach(th=>th.addEventListener('click',()=>{const k=th.dataset.k;ed=ek===k?-ed:-1;ek=k;document.querySelectorAll('#etab th').forEach(x=>x.removeAttribute('aria-sort'));th.setAttribute('aria-sort','x');erender()}));
+ erender();
+ const V=EF.filter(e=>e.vpa).sort((a,b)=>b.vpa-a.vpa),vmx=V[0].vpa;
+ document.getElementById('evpa').innerHTML=V.map(e=>`<div class="hb" data-open="${e.id}" style="cursor:pointer"><span>${esc(e.n)}</span><span class="t"><i style="left:0;width:${e.vpa/vmx*100}%;background:${e.t==='P'?'var(--pos)':'var(--neg)'}"></i></span><span class="v">${fN0(e.vpa)}</span></div>`).join('');
+ const both=EF.filter(e=>e.ang&&e.ven),tA=sum(both,'ang'),tV=sum(both,'ven'),pA=sum(both.filter(e=>e.t==='P'),'ang'),pV=sum(both.filter(e=>e.t==='P'),'ven');
+ document.getElementById('emix').innerHTML=[['Angajați',pA/tA,fN0(pA),fN0(tA-pA)],['Venituri',pV/tV,f1(pV)+' mld',f1(tV-pV)+' mld']].map(x=>`<div style="margin-bottom:14px"><div style="display:flex;justify-content:space-between;font-weight:600;font-size:14px"><span>${x[0]}</span></div><div class="stack" style="height:20px;margin:6px 0"><i style="width:${x[1]*100}%;background:var(--pos)"></i><i style="width:${(1-x[1])*100}%;background:var(--neg)"></i></div><div style="display:flex;justify-content:space-between;font-size:13px;color:var(--mute)"><span>profitabile ${x[2]} (${Math.round(x[1]*100)}%)</span><span>cu pierderi ${x[3]}</span></div></div>`).join('')+`<p class="note" style="margin:0">Doar companiile cu ambele cifre publice (${both.length}). Companiile cu pierderi au ${Math.round((1-pA/tA)*100)}% din oameni și aduc ${Math.round((1-pV/tV)*100)}% din venituri.</p>`;
+
+ // ---- proiecție
+ const A0={g:3,r:25,a:4,pay:70,y0:2026};
+ const AS=[['g','Creșterea anuală a profitului la companiile profitabile (guvernanță, listări, investiții)',0,8,1,'%'],
+  ['r','Cât din pierdere elimină restructurarea în fiecare an',0,50,5,'%'],
+  ['a','Reducerea anuală a personalului în companiile cu pierderi (pensionări, posturi administrative)',0,10,1,'%'],
+  ['pay','Cât din profit merge la dividende',30,90,10,'%']];
+ const A={...A0};
+ document.getElementById('eass').innerHTML=AS.map(([k,l,mn,mx,st,u])=>`<label style="display:block;margin-bottom:14px;font-size:14px">${esc(l)}<span style="display:flex;align-items:center;gap:12px;margin-top:4px"><input type="range" data-a="${k}" min="${mn}" max="${mx}" step="${st}" value="${A[k]}" style="flex:1;min-height:0;padding:0;accent-color:var(--acc)"><b data-av="${k}" style="min-width:4ch;text-align:right">${A[k]}${u}</b></span></label>`).join('')+
+  `<p class="note" style="margin:0">Fixe în model: CFR Marfă se lichidează în 2027 (pierderea dispare, ${fN0(3100)} de posturi ies din calcul); CE Oltenia coboară la ${fN0(6157)} de angajați în 2026, după disponibilizările anunțate. Fără reformă: profitul și pierderile rămân la nivelul din 2025.</p>`;
+ const YRS=[2025,2026,2027,2028,2029,2030,2031,2032];
+ function model(){const out={base:[],ref:[],angB:[],angR:[],divB:[],divR:[]};
+  YRS.forEach((y,i)=>{let pB=0,pR=0,aB=0,aR=0,dB=0,dR=0;
+   EF.forEach(e=>{if(e.profit==null&&!e.ang)return;const pr=e.profit||0;
+    // fără reformă
+    pB+=pr;if(pr>0)dB+=pr*A.pay/100*e.stat/100;
+    // cu reformă
+    let v;if(e.t==='P')v=pr*Math.pow(1+A.g/100,i);else if(e.t==='X')v=y>=2027?0:pr;else v=pr*Math.pow(1-A.r/100,i);
+    pR+=v;if(v>0)dR+=v*A.pay/100*e.stat/100;
+    if(e.t!=='P'&&e.ang){aB+=e.ang;let n=e.ang;if(e.t==='X')n=y>=2027?0:n;else{if(e.dupa&&y>=2026)n=e.dupa;n=n*Math.pow(1-A.a/100,Math.max(0,i-(e.dupa?1:0)))}aR+=n}});
+   out.base.push(pB);out.ref.push(pR);out.angB.push(aB/1000);out.angR.push(aR/1000);out.divB.push(dB);out.divR.push(dR)});
+  return out}
+ function chart(el,s1,s2,u){const W=560,H=280,l=46,r=16,t=30,b=30;const all=[...s1,...s2,0],mx=Math.max(...all)*1.04,mn=Math.min(...all);const span=(mx-mn)||1;
+  const x=i=>l+i*(W-l-r)/(YRS.length-1),y=v=>t+(mx-v)/span*(H-t-b);
+  const ticks=[];const st=Math.pow(10,Math.floor(Math.log10(span/4)));const step=[1,2,5,10].map(k=>k*st).find(k=>span/k<=6);for(let v=Math.ceil(mn/step)*step;v<=mx+1e-9;v+=step)ticks.push(v);
+  let h=ticks.map(v=>`<line x1="${l}" x2="${W-r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" ${Math.abs(v)<1e-9?'stroke-width="1.5" stroke="var(--mute)"':''}/><text x="${l-8}" y="${y(v)+4}" text-anchor="end" font-size="12" fill="var(--mute)">${v.toLocaleString('ro-RO',{maximumFractionDigits:1})}</text>`).join('');
+  h+=YRS.map((yy,i)=>`<text x="${x(i)}" y="${H-8}" text-anchor="middle" font-size="12" fill="var(--mute)">${yy}</text>`).join('');
+  const line=(s,c,d)=>`<path d="${s.map((v,i)=>(i?'L':'M')+x(i).toFixed(1)+','+y(v).toFixed(1)).join('')}" fill="none" stroke="${c}" stroke-width="2.5" ${d?'stroke-dasharray="6 5"':''}/>`+s.map((v,i)=>`<circle cx="${x(i)}" cy="${y(v)}" r="3" fill="${c}"><title>${YRS[i]}: ${v.toLocaleString('ro-RO',{maximumFractionDigits:2})} ${u}</title></circle>`).join('');
+  h+=line(s1,'var(--mute)',true)+line(s2,'var(--acc)');
+  const lx=x(YRS.length-1);h+=`<text x="${lx-4}" y="${y(s2[s2.length-1])-9}" text-anchor="end" font-size="12" font-weight="700" fill="var(--acc)">cu reformă</text><text x="${lx-4}" y="${y(s1[s1.length-1])+(s1[s1.length-1]>s2[s2.length-1]?-9:17)}" text-anchor="end" font-size="12" fill="var(--mute)">fără reformă</text>`;
+  document.getElementById(el).innerHTML=h}
+ function eupd(){const o=model(),n=YRS.length-1;chart('ech1',o.base,o.ref,'mld lei');chart('ech2',o.angB,o.angR,'mii');
+  const cum=(s,b)=>s.slice(1).reduce((a,v,i)=>a+v-b[i+1],0);
+  document.getElementById('ekv').innerHTML=[[sg(o.ref[n])+' mld',`rezultat net în 2032 (azi ${sg(o.base[0])})`],[sg(cum(o.ref,o.base))+' mld','rezultat în plus, cumulat 2026–2032'],[f1(o.divR[n])+' mld',`dividende către stat în 2032 (fără reformă: ${f1(o.divB[n])})`],[fN0((o.angB[n]-o.angR[n])*1000),'posturi mai puține în companiile cu pierderi']].map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('');
+  document.getElementById('enote').textContent=`Reducerea de personal vine mai ales din plecări naturale și din CFR Marfă; în model nu există costuri de restructurare (plăți compensatorii, ecologizarea minelor), care pot consuma 1–2 ani din câștig.`}
+ document.getElementById('eass').addEventListener('input',e=>{const k=e.target.dataset.a;if(!k)return;A[k]=+e.target.value;document.querySelector(`[data-av="${k}"]`).textContent=A[k]+'%';eupd()});
+ document.getElementById('ereset').addEventListener('click',()=>{Object.assign(A,A0);document.querySelectorAll('#eass input').forEach(i=>{i.value=A[i.dataset.a];document.querySelector(`[data-av="${i.dataset.a}"]`).textContent=A[i.dataset.a]+'%'});eupd()});
+ eupd();
+
+ // ---- câte întreprinderi ar rămâne
+ const R=window.__IPR;document.getElementById('eN').textContent=R.length.toLocaleString('ro-RO');
+ const isAct=r=>r[8]==='op'||r[8]==='pauza';
+ const steps=[
+  {k:'ies',n:'Se radiază cele în faliment, lichidare sau dizolvare',f:r=>r[8]==='iesire'||r[8]==='nec'},
+  {k:'ins',n:'Insolvențele se închid (lichidare sau vânzare)',f:r=>r[8]==='insolv'},
+  {k:'pau',n:'Cele cu activitatea întreruptă se închid',f:r=>r[8]==='pauza'},
+  {k:'apa',n:'Firmele comunale de apă intră în operatorul regional al județului',f:null},
+  {k:'cer',n:'Institutele de cercetare se grupează în 5 rețele (sănătate, energie, materiale, agro, mediu)',f:null},
+  {k:'rsv',n:'Parcurile naționale Romsilva trec în administrația Romsilva, ca direcții',f:r=>r[0]==='C'&&/ROMSILVA ADMIN|ROMSILVA MUZEUL|ROMSILVA DIRECTIA/.test(r[6])}];
+ const on=new Set(steps.map(s=>s.k));
+ function wf(){let alive=R.filter(r=>r);const rows=[[ 'Lista de azi',alive.length,0]];
+  steps.forEach(s=>{if(!on.has(s.k)){rows.push([s.n,alive.length,0,s.k,true]);return}let rm=[];
+   if(s.k==='apa'){const byJ={};alive.filter(r=>r[0]==='L'&&r[11]==='apa'&&isAct(r)).forEach(r=>(byJ[r[4]]??=[]).push(r));
+    Object.values(byJ).forEach(L=>{const reg=L.find(r=>/COMPANIA|APA CANAL SA|AQUA|APAVITAL|APASERV|SECOM|RAJA|APAVIL|AQUATIM|APA PROD|APA SERV|ECOAQUA|HIDRO PRAHOVA|URBAN SA|ACET|VITAL SA|AQUABIS|APAREGIO|EURO APAVOL/.test(r[6])&&/SA\b|S\.A\./.test(r[6]))||L[0];rm.push(...L.filter(r=>r!==reg))})}
+   else if(s.k==='cer'){const L=alive.filter(r=>r[0]==='C'&&r[11]==='cerc'&&isAct(r)&&r[3]==='MEDC');rm=L.slice(5)}
+   else rm=alive.filter(s.f);
+   const set=new Set(rm);alive=alive.filter(r=>!set.has(r));rows.push([s.n,alive.length,rm.length,s.k,false])});
+  const mx=R.length;
+  document.getElementById('ewf').innerHTML=rows.map((x,i)=>`<div class="hb" style="grid-template-columns:minmax(0,1fr) minmax(90px,38%) 64px;align-items:center;padding:6px 0;${x[4]?'opacity:.45':''}"><span style="font-size:14px">${i?`<label style="display:inline-flex;gap:8px;align-items:flex-start;cursor:pointer"><input type="checkbox" data-st="${x[3]}" ${x[4]?'':'checked'} style="width:18px;height:18px;min-height:0;margin-top:2px;accent-color:var(--acc)"><span>${esc(x[0])}${x[2]?` <b style="color:var(--neg)">−${x[2].toLocaleString('ro-RO')}</b>`:''}</span></label>`:`<b>${esc(x[0])}</b>`}</span><span class="t"><i style="left:0;width:${x[1]/mx*100}%;background:${i===rows.length-1?'var(--acc)':'#0f1b2d'}"></i></span><span class="v"><b>${x[1].toLocaleString('ro-RO')}</b></span></div>`).join('')+
+   `<p class="note">Rămân ${rows[rows.length-1][1].toLocaleString('ro-RO')} de întreprinderi, din ${R.length.toLocaleString('ro-RO')}. Operatorul regional de apă e cel care există deja în fiecare județ (de exemplu Apă Canal Sibiu, Compania de Apă Arad); unde nu e clar care e, am păstrat prima companie din listă. Restul companiilor locale (transport, termoficare, salubritate, ocoale silvice) rămân la primării și consilii județene.</p>`;}
+ document.getElementById('ewf').addEventListener('change',e=>{const k=e.target.dataset.st;if(!k)return;e.target.checked?on.add(k):on.delete(k);wf()});
+ wf();}
+
 /* ---------- Rutare ---------- */
-const V=['statistici','strategice','structura','harta','comasari','propuneri','noi','bursa'];
+const V=['statistici','toate','eficienta','strategice','structura','harta','comasari','propuneri','noi','bursa'];
 function route(){const v=V.includes(location.hash.slice(1))?location.hash.slice(1):'statistici';
  document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
  document.querySelectorAll('nav.tabs a').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))}
