@@ -2,7 +2,7 @@
 
 Hartă interactivă a principalelor companii de stat: ce sunt, cui aparțin, care sunt strategice și care nu, unde au sediile și punctele de lucru, cât câștigă sau pierd, cât valorează cele listate la bursă și care s-ar putea comasa.
 
-**Site: [mihaiandreicut.github.io/stat-stat](https://mihaiandreicut.github.io/stat-stat/)** · [Statistici](https://mihaiandreicut.github.io/stat-stat/#statistici) · [Strategice sau nu](https://mihaiandreicut.github.io/stat-stat/#strategice) · [Pe ministere](https://mihaiandreicut.github.io/stat-stat/#structura) · [Hartă](https://mihaiandreicut.github.io/stat-stat/#harta) · [Comasări](https://mihaiandreicut.github.io/stat-stat/#comasari) · [Propuneri](https://mihaiandreicut.github.io/stat-stat/#propuneri) · [Bursă](https://mihaiandreicut.github.io/stat-stat/#bursa)
+**Site: [mihaiandreicut.github.io/stat-stat](https://mihaiandreicut.github.io/stat-stat/)** · [Statistici](https://mihaiandreicut.github.io/stat-stat/#statistici) · [Strategice sau nu](https://mihaiandreicut.github.io/stat-stat/#strategice) · [Pe ministere](https://mihaiandreicut.github.io/stat-stat/#structura) · [Hartă](https://mihaiandreicut.github.io/stat-stat/#harta) · [Comasări](https://mihaiandreicut.github.io/stat-stat/#comasari) · [Propuneri](https://mihaiandreicut.github.io/stat-stat/#propuneri) · [Noile companii](https://mihaiandreicut.github.io/stat-stat/#noi) · [Bursă](https://mihaiandreicut.github.io/stat-stat/#bursa)
 
 | | |
 |---|---|
@@ -27,7 +27,7 @@ Capturile sunt din 3 decembrie 2026.
 
 ## Ce e în proiect
 
-O singură pagină, `index.html`, cu șapte vederi (legături directe prin `#statistici`, `#strategice`, `#structura`, `#harta`, `#comasari`, `#propuneri`, `#bursa`):
+O singură pagină, `index.html`, cu opt vederi (legături directe prin `#statistici`, `#strategice`, `#structura`, `#harta`, `#comasari`, `#propuneri`, `#noi`, `#bursa`):
 
 - **Statistici** — cifrele oficiale despre tot portofoliul (AMEPIP, raportul Guvernului) și analiza celor 37 de companii: câte sunt strategice, unde se face profitul, cine câștigă și cine pierde, mixul pe ministere, valoarea de bursă a pachetelor statului.
 - **Strategice sau nu** — grila Guvernului din decembrie 2025 (strategic esențial, necesar dar ineficient, comercial, neviabil, suprapus), aplicată fiecărei companii. Încadrările din raportul-pilot de reformă (aprilie 2026) sunt marcate „oficial”; restul sunt ale autorului, după aceleași criterii.
@@ -35,6 +35,7 @@ O singură pagină, `index.html`, cu șapte vederi (legături directe prin `#sta
 - **Hartă** — sediile și principalele puncte de lucru (centrale, fabrici, mine și saline, porturi, sucursale regionale), colorate după minister sau după clasificare.
 - **Comasări** — scorul de suprapunere tematică pentru fiecare pereche de companii controlate de stat (domeniu 10%, resursă sau mod 50%, funcție 40%), cu prag reglabil și verdict argumentat pentru fiecare pereche peste 50%.
 - **Propuneri** — ce s-ar putea face cu fiecare dintre cele 37 de companii: păstrare și investiții, listare de pachete minoritare, comasare, reorganizare, restructurare, investiție financiară, vânzare sau închidere, cu motivul pentru fiecare. Sunt propunerile autorului, pornind de la clasificare, de la comasări și de la raportul-pilot al Guvernului.
+- **Noile companii** — cele zece companii care rezultă din comasări și reorganizări, cu numele propus, din ce se formează, ce conțin, acționariatul și primii pași: Aeroporturile României, Drumurile Naționale ale României, Grupul Aerospațial Român, Oltenia Energie, Tranziția Jiu–Oltenia, Termoficare București, Romarm Grup, Romsilva și Lemn Romsilva, CFR SA extinsă; plus portofoliul central de 26 de companii după reformă.
 - **Bursă** — companiile cu acționariat de stat listate la BVB: participația statului, capitalizarea, valoarea pachetului statului, profitul 2025, P/E și lista de listări analizate de Guvern.
 
 Fiecare companie are o fișă (dialog) cu clasificarea și motivul ei, cifrele, punctele de lucru și o hartă mică.

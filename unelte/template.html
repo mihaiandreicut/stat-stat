@@ -122,7 +122,7 @@ footer{padding:36px 0 48px}footer ol{font-size:13px;color:var(--mute);padding-le
 
 <main class="wrap">
 <nav class="tabs" aria-label="Vederi">
-<a href="#statistici" data-v="statistici">Statistici</a><a href="#strategice" data-v="strategice">Strategice sau nu</a><a href="#structura" data-v="structura">Pe ministere</a><a href="#harta" data-v="harta">Hartă</a><a href="#comasari" data-v="comasari">Comasări</a><a href="#propuneri" data-v="propuneri">Propuneri</a><a href="#bursa" data-v="bursa">Bursă</a>
+<a href="#statistici" data-v="statistici">Statistici</a><a href="#strategice" data-v="strategice">Strategice sau nu</a><a href="#structura" data-v="structura">Pe ministere</a><a href="#harta" data-v="harta">Hartă</a><a href="#comasari" data-v="comasari">Comasări</a><a href="#propuneri" data-v="propuneri">Propuneri</a><a href="#noi" data-v="noi">Noile companii</a><a href="#bursa" data-v="bursa">Bursă</a>
 </nav>
 
 <section class="view" id="v-statistici">
@@ -178,6 +178,16 @@ footer{padding:36px 0 48px}footer ol{font-size:13px;color:var(--mute);padding-le
 <div class="facts" id="pfacts"></div>
 <div class="card pad" style="margin-bottom:16px"><h3>Pe scurt</h3><div class="stack" id="pbar" style="height:22px;margin:12px 0 8px"></div><div id="pleg" style="display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px"></div></div>
 <div class="g2" id="pcols"></div>
+</section>
+
+<section class="view" id="v-noi">
+<h2>Noile companii</h2>
+<p class="sub">Cum ar arăta companiile care rezultă din comasări și reorganizări: numele propus, din ce se formează, ce conțin, cine le deține și primii pași. Numele sunt de lucru, propuse de mine.</p>
+<div class="g2" id="ncards"></div>
+<h2 style="margin-top:30px">Portofoliul central după reformă</h2>
+<p class="sub" id="nsub"></p>
+<div class="card scroll"><table id="ntab"><thead><tr><th>Companie</th><th>Minister</th><th class="hide-s">Se formează din</th><th>Ce se întâmplă</th></tr></thead><tbody></tbody></table></div>
+<p class="note" id="nout"></p>
 </section>
 
 <section class="view" id="v-bursa">
@@ -430,8 +440,65 @@ document.getElementById('cands').innerHTML=CANDS.map(c=>`<div class="card cand">
   return `<div class="card col" style="--c:${ACT[k].c};overflow:hidden"><div class="pad" style="padding-bottom:6px"><h3>${esc(ACT[k].n)}<span>${L.length} ${L.length===1?'companie':'companii'}</span></h3><p class="note" style="margin:2px 0 0">${esc(ACT[k].d)}</p></div>`+
   L.map(c=>`<button class="row" data-open="${c.id}"><span><b>${esc(c.n)}</b> <span class="badge" style="--c:${CLS[c.cls].c};font-size:11px;padding:1px 8px">${esc(CLS[c.cls].n)}</span></span><span class="v">${pv(c)}</span><span class="s" style="color:var(--ink);font-size:14px">${esc(c.plan)}</span></button>`).join('')+'</div>'}).join('');}
 
+/* ---------- Noile companii ---------- */
+{const NEW=[
+ {n:'Aeroporturile României SA',k:'Holding (comasare)',a:'COM',din:['CNAB','TSR'],sed:'Otopeni',min:'Transporturi',
+  c:['Filiala Aeroportul Henri Coandă (Otopeni)','Filiala Aeroportul Băneasa','Filiala Aeroportul Timișoara','Serviciile comune: achiziții, securitate, IT, dezvoltarea rutelor'],
+  ac:'Statul prin Ministerul Transporturilor, apoi un pachet minoritar la bursă. Fondul Proprietatea primește acțiuni în holding pentru cei 20% de la Timișoara.',
+  p:['Evaluarea Aeroportului Timișoara și schimbul de acțiuni cu Fondul Proprietatea','Transformarea CNAB în holding, cu fiecare aeroport ca filială cu buget și tarife proprii','Ușă deschisă pentru aeroporturile județene care vor să intre, prin schimb de acțiuni','IPO pentru 15–20% după rezolvarea litigiului CNAB']},
+ {n:'Drumurile Naționale ale României SA',k:'Companie unică (comasare)',a:'COM',din:['CNAIR','CNIR'],sed:'București',min:'Transporturi',
+  c:['Divizia Administrare și Întreținere: cele 7 direcții regionale (DRDP) și centrele de întreținere','Divizia Investiții Mari, la Brașov: autostrăzile și drumurile expres noi (echipa fostei CNIR)','Divizia Taxare: rovinieta, taxa de pod și sistemul de taxare electronică','O singură unitate de achiziții și un singur registru al proiectelor'],
+  ac:'Integral de stat, prin Ministerul Transporturilor.',
+  p:['Oprirea litigiului pe transferul proiectelor și o singură listă de priorități','Fuziune prin absorbție, cu păstrarea echipelor de proiect și a contractelor în curs','Contract de performanță pe kilometri dați în folosință și starea drumurilor']},
+ {n:'Grupul Aerospațial Român SA',k:'Grup (comasare)',a:'COM',din:['IAR','RORX','AVCR'],sed:'Ghimbav',min:'Economie',
+  c:['IAR Brașov ca societate-mamă: elicoptere Puma și mentenanța lor','Divizia București (fosta Romaero): mentenanță de avioane mari, aerostructuri pentru exporturi','Divizia Craiova (fostele Avioane Craiova): avionul de antrenament IAR-99 și modernizarea lui','Un singur birou de contracte cu Ministerul Apărării și cu partenerii străini'],
+  ac:'Statul majoritar, prin Ministerul Economiei; acționarii minoritari ai IAR și Romaero primesc acțiuni în grup. Rămâne listat la BVB.',
+  p:['Ieșirea Romaero din insolvență, pe planul confirmat de instanță','Evaluarea celor trei companii și schimbul de acțiuni aprobat de acționari','Comasarea capacităților care se suprapun și vânzarea activelor nefolosite']},
+ {n:'Oltenia Energie SA',k:'Companie reorganizată',a:'REO',din:['CEO'],sed:'Târgu Jiu',min:'Energie',
+  c:['Grupurile pe lignit care funcționează până la data de închidere','Proiectele noi pe amplasamentele existente: centrale pe gaze la Turceni și Ișalnița, parcuri fotovoltaice pe haldele ecologizate','Minele de lignit necesare grupurilor rămase'],
+  ac:'Integral de stat, prin Ministerul Energiei.',
+  p:['Mutarea unităților care se închid în Tranziția Jiu–Oltenia','Finanțarea proiectelor noi din planul de restructurare aprobat de Comisia Europeană']},
+ {n:'Tranziția Jiu–Oltenia SA',k:'Companie nouă (reorganizare)',a:'INC',din:['CEVJ','CEO'],sed:'Petroșani',min:'Energie',
+  c:['Grupurile și minele de lignit ale CE Oltenia care se închid','Toate activitățile CE Valea Jiului: minele Lupeni și Livezeni, centrala Paroșeni','Ecologizarea terenurilor și a haldelor','Recalificarea și mutarea personalului, cu fonduri din Fondul pentru o Tranziție Justă'],
+  ac:'Integral de stat, prin Ministerul Energiei; companie cu durată limitată.',
+  p:['Calendar public de închidere pe fiecare unitate','Fiecare angajat cu un plan: pensionare, recalificare sau post în Oltenia Energie','Terenurile ecologizate trec la autoritățile locale sau la proiecte noi de energie']},
+ {n:'Termoficare București SA',k:'Companie unică (reorganizare)',a:'REO',din:['ELCEN'],sed:'București',min:'Primăria Capitalei',
+  c:['Centralele ELCEN: CET Vest, Sud, Progresu, Grozăvești','Rețeaua de distribuție a Termoenergetica','Un singur dispecerat de la producție la apartament'],
+  ac:'Primăria Capitalei majoritar; Ministerul Energiei poate rămâne minoritar până la finalizarea investițiilor în rețea.',
+  p:['Transferul ELCEN de la Ministerul Energiei la Primărie, cu datoriile istorice clarificate','Fuziunea cu Termoenergetica','Investiții în rețea, unde se pierde cea mai mare parte din căldură']},
+ {n:'Romarm Grup SA',k:'Grup reorganizat',a:'REO',din:['ROMARM'],sed:'București',min:'Economie',
+  c:['Divizia Armament ușor: Uzina Mecanică Cugir (listată în 2027–2028)','Divizia Muniție și explozivi: Sadu, Mija, Plopeni, Pirochim Victoria','Divizia Vehicule și sisteme grele: Moreni, Arsenal Reșița, Tohan Zărnești','Management unic, contracte multianuale cu Armata, parteneriate pentru transfer de tehnologie'],
+  ac:'Integral de stat la nivel de grup; Uzina Cugir cu un pachet minoritar la bursă.',
+  p:['Fuziunea filialelor mici în cele trei divizii','Contracte-cadru pe 5–10 ani cu Ministerul Apărării','IPO pentru Uzina Cugir']},
+ {n:'Romsilva – Administrația Pădurilor Statului',k:'Regie (reorganizare)',a:'REO',din:['RSV'],sed:'București',min:'Mediu',
+  c:['Administrarea fondului forestier al statului: paza, amenajamentele, regenerarea','Ariile protejate și parcurile naționale','Direcțiile silvice județene'],
+  ac:'Integral de stat, ca serviciu public.',
+  p:['Separarea activităților comerciale într-o societate separată','Finanțarea serviciului public din buget și din vânzarea masei lemnoase, prin licitații transparente']},
+ {n:'Lemn Romsilva SA',k:'Companie nouă (reorganizare)',a:'REO',din:['RSV'],sed:'București',min:'Mediu',
+  c:['Exploatarea lemnului din pădurile statului','Pepinierele și producția de material săditor','Vânzarea lemnului și a produselor din lemn'],
+  ac:'De stat la început; poate atrage parteneri privați.',
+  p:['Preluarea activităților comerciale de la Romsilva','Contabilitate separată și profit propriu']},
+ {n:'CFR SA (extinsă)',k:'Companie (absorbție)',a:'RES',din:['CFR'],sed:'București',min:'Transporturi',
+  c:['Infrastructura feroviară: 7 sucursale regionale','Telecomunicații CFR, absorbită','Tipografica Filaret, absorbită'],
+  ac:'Integral de stat.',
+  p:['Absorbția filialelor mici, cum a decis deja Guvernul','Contract de performanță pe viteză, întârzieri și starea liniilor']}];
+ document.getElementById('ncards').innerHTML=NEW.map(N=>{const a=ACT[N.a];return `<div class="card pad" style="border-top:5px solid ${a.c}"><span class="badge" style="--c:${a.c}">${esc(N.k)}</span>
+  <h3 style="font-size:20px;margin:10px 0 2px">${esc(N.n)}</h3><p class="note" style="margin:0 0 10px">Sediu: ${esc(N.sed)} · ${esc(MIN[N.min]?MIN[N.min].n:N.min)}</p>
+  <p class="eticheta" style="font-size:13px;font-weight:600;color:var(--mute);margin:0 0 4px">Se formează din</p><div>${N.din.map(id=>{const c=byId(id);return `<button class="chip" style="--c:${CLS[c.cls].c}" data-open="${id}"><i class="dot"></i>${esc(c.n)}</button>`}).join('')}</div>
+  <p style="font-size:13px;font-weight:600;color:var(--mute);margin:6px 0 4px">Ce conține</p><ul style="margin:0 0 10px;padding-left:20px;font-size:15px">${N.c.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+  <p style="font-size:13px;font-weight:600;color:var(--mute);margin:0 0 4px">Acționariat</p><p style="margin:0 0 10px;font-size:15px">${esc(N.ac)}</p>
+  <p class="why" style="--c:${a.c};font-size:14px"><b>Primii pași:</b> ${N.p.map(esc).join(' · ')}</p></div>`}).join('');
+ // portofoliul final
+ const REN={CNAB:'Aeroporturile României SA',CNAIR:'Drumurile Naționale ale României SA',IAR:'Grupul Aerospațial Român SA',CEO:'Oltenia Energie SA (+ filiala Tranziția Jiu–Oltenia)',ROMARM:'Romarm Grup SA',RSV:'Romsilva (+ Lemn Romsilva SA)',CFR:'CFR SA (extinsă)'};
+ const DIN={CNAB:['CNAB','TSR'],CNAIR:['CNAIR','CNIR'],IAR:['IAR','RORX','AVCR'],CEO:['CEO','CEVJ']};
+ const OUTN={CFRM:'lichidată',UNIF:'restructurată 2 ani, apoi lichidată dacă pierde',RRC:'pachet vândut',ATB:'pachet vândut treptat',MTRX:'transferat la Primăria Capitalei',ELCEN:'transferat la Primăria Capitalei (Termoficare București)',TSR:'intră în Aeroporturile României',CNIR:'intră în Drumurile Naționale',RORX:'intră în Grupul Aerospațial',AVCR:'intră în Grupul Aerospațial',CEVJ:'intră în Tranziția Jiu–Oltenia'};
+ const FIN=C.filter(c=>!OUTN[c.id]).sort((a,b)=>Object.keys(MIN).indexOf(a.min)-Object.keys(MIN).indexOf(b.min));
+ document.getElementById('nsub').textContent=`Din ${C.length} de companii rămân ${FIN.length} în portofoliul central. Cele cu nume nou sunt marcate cu albastru.`;
+ document.querySelector('#ntab tbody').innerHTML=FIN.map(c=>`<tr data-open="${c.id}"><td>${REN[c.id]?`<b style="color:#2563eb">${esc(REN[c.id])}</b>`:esc(c.n)}</td><td>${esc(c.min)}</td><td class="hide-s">${(DIN[c.id]||[c.id]).map(id=>esc(byId(id).n)).join(' + ')}</td><td><span class="badge" style="--c:${ACT[c.act].c}">${esc(ACT[c.act].n)}</span></td></tr>`).join('');
+ document.getElementById('nout').textContent='Ies din portofoliul central: '+Object.entries(OUTN).map(([id,t])=>byId(id).n+' ('+t+')').join('; ')+'.';}
+
 /* ---------- Rutare ---------- */
-const V=['statistici','strategice','structura','harta','comasari','propuneri','bursa'];
+const V=['statistici','strategice','structura','harta','comasari','propuneri','noi','bursa'];
 function route(){const v=V.includes(location.hash.slice(1))?location.hash.slice(1):'statistici';
  document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
  document.querySelectorAll('nav.tabs a').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))}
